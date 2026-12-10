@@ -1,0 +1,5 @@
+﻿id,category,style,question,pass,fact_score,verdict_expected,verdict_got,verdict_ok,halluc_ids,tool_ok,tools_called,intent,mode,fallback,fallback_reason,elapsed_ms,missing_facts,expected_facts,sql_result,answer,error
+pkg-01,package,,Which known vulnerabilities affect path-to-regexp@0.1.10?,,,,,,,,,,,,,,,"[[""GHSA-37ch-88jc-xwx2"", ""GHSA-rhx6-c78j-4q9w""]]","[[""GHSA-37ch-88jc-xwx2"", ""HIGH"", ""0.1.13""], [""GHSA-rhx6-c78j-4q9w"", ""HIGH"", ""0.1.12""]]",,"HTTPStatusError: Server error '500 Internal Server Error' for url 'http://127.0.0.1:8003/api/chat'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
+mnt-01,maintainer,,Who maintains the npm package extract-zip?,,,,,,,,,,,,,,,"[""malept"", ""maxogden""]","[[""malept""], [""maxogden""]]",,"HTTPStatusError: Server error '500 Internal Server Error' for url 'http://127.0.0.1:8003/api/chat'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"

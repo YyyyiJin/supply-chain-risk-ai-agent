@@ -1,0 +1,800 @@
+﻿id,category,style,question,pass,fact_score,verdict_expected,verdict_got,verdict_ok,halluc_ids,tool_ok,tools_called,intent,mode,fallback,fallback_reason,elapsed_ms,missing_facts,expected_facts,sql_result,answer,error
+adv-01,advisory,,What is GHSA-fxqj-rqcc-2cmp? How severe is it and which version fixes it?,True,1.0,,,,[],True,"[""lookup_advisory""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,30456,[],"[""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", [""postcss""], [""8.5.23""]]","[[""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", ""npm:postcss@8.4.31"", ""8.5.23""], [""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", ""npm:postcss@8.5.8"", ""8.5.23""], [""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", ""npm:postcss@8.5.6"", ""8.5.23""], [""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", ""npm:postcss@8.5.3"", ""8.5.23""], [""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", ""npm:postcss@8.4.47"", ""8.5.23""], [""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", ""npm:postcss@8.4.14"", ""8.5.23""]]","**GHSA-fxqj-rqcc-2cmp** is a **Moderate** severity vulnerability (published on 2026-08-03) affecting `postcss`, titled *""PostCSS: incomplete fix of GHSA-6g55-p6wh-862q — attacker-controlled sourceMappingURL reads arbitrary .map files when `from` is unset""*.
+
+### Severity and Fix
+- **Severity:** Moderate
+- **Fixed Version:** `8.5.23` (released 2026-07-24)
+
+### Tracked Tool Exposure (Default Snapshot W2026_47)
+- No tracked tool in the default snapshot installs an affected version.
+- Historical or alternative snapshots show exposure in certain tool versions (such as `next`, `nuxt`, and `vite` across various historical snapshots). 
+
+Because no tools are exposed in the current snapshot, no specific action is required for the tracked tools. Please check your own project's lockfile if you are using `postcss` directly or via other dependencies.",
+adv-02,advisory,,What is GHSA-rq7h-c2jc-7f22? How severe is it and which version fixes it?,True,1.0,,no,,[],True,"[""lookup_advisory""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,10350,[],"[""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", [""vite""], [""6.4.4"", ""7.3.7"", ""8.1.6"", ""8.3.3""]]","[[""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", ""npm:vite@6.4.3"", ""6.4.4""], [""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", ""npm:vite@5.4.21"", ""6.4.4""], [""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", ""npm:vite@5.4.9"", ""6.4.4""], [""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", ""npm:vite@8.3.0"", ""8.3.3""], [""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", ""npm:vite@7.3.1"", ""7.3.7""], [""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", ""npm:vite@8.0.1"", ""8.1.6""]]","**GHSA-rq7h-c2jc-7f22** is a **MODERATE** severity advisory titled *""Vite: Files outside `server.fs.allow` could be served when project paths match system paths on non-Windows machine""*.
+
+### Severity and Fixes
+- **Severity:** Moderate
+- **Vulnerable Component:** `vite`
+- **Fix Versions:** 
+  - Fixed in **6.4.4** (for versions 4.x through 6.x)
+  - Fixed in **7.3.7** (for version 7.x)
+  - Fixed in **8.1.6** (for version 8.0.x)
+  - Fixed in **8.3.3** (for version 8.3.x)
+
+### Tool Exposure and Snapshots
+No tracked tools in the live weekly snapshot (`W2026_47`) install an affected version. However, exposure depends on the snapshot/version being used:
+
+- **Pinned baseline (`BASE`) snapshot:** Affected tools include `nuxt@3.13.2` and `vite@5.4.9`.
+- **Other historical snapshots:** It affects various historical pairings of Nuxt and Vite (such as 12MO with `vite@7.1.7`, 18MO with `vite@6.2.2`, 24MO with `vite@5.4.7`, 36MO with `vite@4.4.9`, 6MO with `vite@8.0.1`, and `CUR` with `vite@8.3.0`).
+
+### What to do next
+If your project uses an affected version of Vite (or a tracked tool depending on it, such as Nuxt in older snapshots), upgrade `vite` to the respective patched release (`6.4.4`, `7.3.7`, `8.1.6`, `8.3.3`, or later) to resolve the vulnerability.",
+adv-03,advisory,,What is GHSA-qv5m-9pm6-hqp3? How severe is it and which version fixes it?,True,1.0,,,,[],True,"[""lookup_advisory""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,3684,[],"[""GHSA-qv5m-9pm6-hqp3"", ""MODERATE"", [""@hono/node-server""], [""2.1.6""]]","[[""GHSA-qv5m-9pm6-hqp3"", ""MODERATE"", ""npm:@hono/node-server@2.1.1"", ""2.1.6""]]","**GHSA-qv5m-9pm6-hqp3** is a moderate security advisory (CVSS 5.3) affecting `@hono/node-server`. Specifically, an unhandled `ECONNRESET` on the socket during an asynchronous WebSocket upgrade can crash the process.
+
+- **Fixed version:** `@hono/node-server` fixes this vulnerability in version **2.1.6** (affected versions in our data include 2.1.1).
+- **Tracked tool exposure:** In the current default snapshot (**W2026_47**), no tracked npm tool installs an affected version. However, exposure history indicates that `@angular/cli@22.1.8` was exposed in the `CUR` snapshot.
+
+Because no tracked tool in the default snapshot is exposed, no upgrade or dependency path commands are necessary. If you are using this package in your own application outside of the tracked tools, check your project's lockfile to verify whether your version is affected.",
+adv-04,advisory,,What is GHSA-p498-v437-472g? How severe is it and which version fixes it?,True,1.0,,no,,[],True,"[""lookup_advisory""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,9108,[],"[""GHSA-p498-v437-472g"", ""MODERATE"", [""@humanfs/node""], [""0.16.8""]]","[[""GHSA-p498-v437-472g"", ""MODERATE"", ""npm:@humanfs/node@0.16.7"", ""0.16.8""], [""GHSA-p498-v437-472g"", ""MODERATE"", ""npm:@humanfs/node@0.16.6"", ""0.16.8""]]","**GHSA-p498-v437-472g** is a **MODERATE** severity advisory published on September 2, 2026. 
+
+### Advisory Details
+- **Vulnerability:** `humanfs` — Recursive copy follows symlinked files and copies data from outside the source tree.
+- **Severity:** Moderate
+- **Fixed Version:** `@humanfs/node` version **0.16.8** (released April 17, 2026). Affected versions include `0.16.6` and `0.16.7`.
+
+### Impact on Tracked Tools
+- No tracked tool in the default snapshot (**W2026_47**) installs an affected version.
+- Historical snapshots show exposure in certain versions of `eslint` (e.g., `eslint@9.23.0` in 18MO, `eslint@9.36.0` in 12MO, and `eslint@10.1.0` in 6MO).
+
+### What to Do Next
+Since no tracked tool in the current snapshot is exposed, no immediate action is needed for the tracked tools themselves. If your own project depends on `@humanfs/node` via other dependencies, check your own lockfile and upgrade `@humanfs/node` to `0.16.8` or later.",
+adv-05,advisory,,What is GHSA-9r54-q6cx-xmh5? How severe is it and which version fixes it?,True,1.0,,no,,[],True,"[""lookup_advisory""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,29553,[],"[""GHSA-9r54-q6cx-xmh5"", ""MODERATE"", [""hono""], [""4.11.7""]]","[[""GHSA-9r54-q6cx-xmh5"", ""MODERATE"", ""npm:hono@4.11.4"", ""4.11.7""]]","**GHSA-9r54-q6cx-xmh5** is a security vulnerability in `hono` titled **""Hono vulnerable to XSS through ErrorBoundary component""**.
+
+### Details & Severity
+* **Severity:** 🟨 **MODERATE** (CVSS score: **4.7**)
+* **Published:** January 28, 2026
+* **Fixed Version:** `hono` **4.11.7** (released January 27, 2026)
+* **Affected Versions:** `hono` versions below 4.11.7 (e.g., 4.11.4)
+
+### Exposure in Tracked Tools
+* **Latest Weekly Snapshot (W2026_47):** No tracked tool currently installs an affected version of `hono`.
+* **Pinned Baseline Snapshot (BASE):** Not exposed. 
+*(Note: Historical snapshots show exposure in older versions such as `prisma@7.5.0` in the 6MO snapshot).*
+
+### What to Do Next
+If you use `hono` directly or in your application stack, verify whether your project relies on an affected version by checking your lockfile and upgrade `hono` to **4.11.7** or higher.",
+adv-06,advisory,,What is GHSA-6gq8-jgmh-3ffp? How severe is it and which version fixes it?,True,1.0,,no,,[],True,[],advisory,structured,True,"gemini request failed: every model failed (gemini-3.5-flash-lite 503, gemini-3.5-flash 503)",11270,[],"[""GHSA-6gq8-jgmh-3ffp"", ""MODERATE"", [""nuxt""], [""3.21.4"", ""4.4.4""]]","[[""GHSA-6gq8-jgmh-3ffp"", ""MODERATE"", ""npm:nuxt@3.13.2"", ""3.21.4""], [""GHSA-6gq8-jgmh-3ffp"", ""MODERATE"", ""npm:nuxt@4.4.2"", ""4.4.4""], [""GHSA-6gq8-jgmh-3ffp"", ""MODERATE"", ""npm:nuxt@4.1.2"", ""4.4.4""], [""GHSA-6gq8-jgmh-3ffp"", ""MODERATE"", ""npm:nuxt@3.16.1"", ""3.21.4""]]","Snapshot: **W2026_47**
+
+**GHSA-6gq8-jgmh-3ffp** 🟨 MODERATE · CVSS 6.5 · published 2026-10-22
+
+> Nuxt: Route rules are matched against the raw request path, so a percent-encoded segment can bypass `appMiddleware` on dynamic and catch-all routes
+
+No tool in the selected snapshot installs an affected version.
+
+- **Fix:** `nuxt` fixed in **3.21.4** (released 2026-04-29); affected versions in our data: 3.13.2, 3.16.1
+- **Fix:** `nuxt` fixed in **4.4.4** (released 2026-04-29); affected versions in our data: 4.1.2, 4.4.2
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| 12MO | nuxt@4.1.2 |
+| 18MO | nuxt@3.16.1 |
+| 24MO | nuxt@3.13.2 |
+| 6MO | nuxt@4.4.2 |
+| BASE | nuxt@3.13.2 |
+
+</details>",
+adv-07,advisory,,What is GHSA-xq7p-g2vc-g82p? How severe is it and which version fixes it?,True,1.0,,,,[],True,"[""lookup_advisory""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,9363,[],"[""GHSA-xq7p-g2vc-g82p"", ""HIGH"", [""base-x""], [""3.0.11""]]","[[""GHSA-xq7p-g2vc-g82p"", ""HIGH"", ""npm:base-x@3.0.10"", ""3.0.11""], [""GHSA-xq7p-g2vc-g82p"", ""HIGH"", ""npm:base-x@3.0.9"", ""3.0.11""]]","**GHSA-xq7p-g2vc-g82p** is a **HIGH** severity security advisory (published on 2025-04-30) concerning the `base-x` package, where a homograph attack allows Unicode lookalike characters to bypass validation.
+
+### Exposure and Fix Details
+- **Affected versions in our data:** `3.0.9`, `3.0.10`
+- **Fixed version:** `3.0.11` (released on 2025-03-08)
+- **Tracked Tools:** No tracked tool in the default snapshot (`W2026_47`) installs an affected version. However, historical snapshots show exposure in older versions of `parcel` (`parcel@2.12.0` in 24MO and `parcel@2.9.3` in 36MO).
+
+### What to do next
+Please confirm with your own lockfile to check if your project depends on `base-x`. If your project uses an affected version of `base-x`, upgrading to `3.0.11` or higher fixes the issue.",
+adv-08,advisory,,What is GHSA-x5gf-qvw8-r2rm? How severe is it and which version fixes it?,True,1.0,,,,[],True,"[""lookup_advisory""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,8543,[],"[""GHSA-x5gf-qvw8-r2rm"", ""LOW"", [""pm2""], [""7.0.0""]]","[[""GHSA-x5gf-qvw8-r2rm"", ""LOW"", ""npm:pm2@5.4.2"", ""7.0.0""], [""GHSA-x5gf-qvw8-r2rm"", ""LOW"", ""npm:pm2@6.0.14"", ""7.0.0""], [""GHSA-x5gf-qvw8-r2rm"", ""LOW"", ""npm:pm2@6.0.13"", ""7.0.0""], [""GHSA-x5gf-qvw8-r2rm"", ""LOW"", ""npm:pm2@6.0.5"", ""7.0.0""], [""GHSA-x5gf-qvw8-r2rm"", ""LOW"", ""npm:pm2@5.3.0"", ""7.0.0""]]","**GHSA-x5gf-qvw8-r2rm** is a **LOW** severity vulnerability (CVSS 4.3, published 2025-06-09) involving a Regular Expression Denial of Service (ReDoS) in `pm2`.
+
+### Severity and Fix Information
+- **Severity:** Low (CVSS 4.3)
+- **Vulnerability:** Regular Expression Denial of Service in `pm2`.
+- **Fixed Version:** `7.0.0` (released 2026-05-02).
+
+### Exposure in Tracked Tools
+- **Pinned baseline snapshot (BASE):** Affected (`pm2@5.4.2`).
+- **Latest weekly snapshot (W2026_47):** Not exposed (no tracked tool in this snapshot installs an affected version).
+
+### What to Do Next
+If your project or pinned tools rely on an affected version of `pm2` (such as 5.3.0, 5.4.2, 6.0.5, 6.0.13, or 6.0.14), upgrade `pm2` to **7.0.0** or later.",
+adv-09,advisory,,What is GHSA-4x5r-pxfx-6jf8? How severe is it and which version fixes it?,True,1.0,,,,[],True,"[""lookup_advisory""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,15147,[],"[""GHSA-4x5r-pxfx-6jf8"", ""LOW"", [""@babel/core""], [""7.29.6""]]","[[""GHSA-4x5r-pxfx-6jf8"", ""LOW"", ""npm:@babel/core@7.29.0"", ""7.29.6""], [""GHSA-4x5r-pxfx-6jf8"", ""LOW"", ""npm:@babel/core@7.28.4"", ""7.29.6""], [""GHSA-4x5r-pxfx-6jf8"", ""LOW"", ""npm:@babel/core@7.26.10"", ""7.29.6""], [""GHSA-4x5r-pxfx-6jf8"", ""LOW"", ""npm:@babel/core@7.25.2"", ""7.29.6""], [""GHSA-4x5r-pxfx-6jf8"", ""LOW"", ""npm:@babel/core@7.22.20"", ""7.29.6""]]","**GHSA-4x5r-pxfx-6jf8** is a security advisory for `@babel/core` involving an arbitrary file read via `sourceMappingURL` comments. It is classified as **LOW** severity with a CVSS score of 3.2, and was published on June 15, 2026.
+
+### Severity and Fixes
+- **Severity:** Low (CVSS 3.2)
+- **Vulnerability:** Arbitrary File Read via `sourceMappingURL` Comment in `@babel/core`
+- **Fixed Version:** `@babel/core` **7.29.6** (released May 25, 2026)
+- **Affected Versions:** 7.22.20, 7.25.2, 7.26.10, 7.28.4, and 7.29.0
+
+### Impact on Tracked Tools
+No tracked tools in the default snapshot (`W2026_47`) install an affected version of `@babel/core`. However, historical or alternative snapshots (such as 6MO, 12MO, 18MO, 24MO, and 36MO) show potential exposure in certain versions of `jest`, `nuxt`, and `storybook`. 
+
+Because no tools are exposed in the current snapshot, no specific upgrade or lockfile verification command is provided for the tracked tools. Please check your own project's `package.json` and lockfile directly if you are using an affected version of `@babel/core` (< 7.29.6) and upgrade to version 7.29.6 or later.",
+adv-10,advisory,,What is GHSA-3g43-6gmg-66jw? How severe is it and which version fixes it?,True,1.0,,yes,,[],True,"[""lookup_advisory""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,17755,[],"[""GHSA-3g43-6gmg-66jw"", ""HIGH"", [""axios""], [""0.31.1""]]","[[""GHSA-3g43-6gmg-66jw"", ""HIGH"", ""npm:axios@0.21.4"", ""0.31.1""]]","**GHSA-3g43-6gmg-66jw** is a **High** severity security vulnerability (CVSS 7.0) affecting the `axios` package, titled *""axios Vulnerable to Credential Theft and Response Hijacking via Prototype Pollution Gadget in Config Merge""*.
+
+### Severity and Fix
+- **Severity:** High (CVSS 7.0)
+- **Vulnerable versions:** `0.21.4` (in our data)
+- **Fixed version:** `axios` version **0.31.1** (released 2026-04-19)
+
+### Exposure in Tracked Tools
+No tracked npm tool in the current snapshot (**W2026_47**) installs an affected version. However, historical exposure data shows it was previously present in `pm2@5.3.0` (in the 36MO snapshot).
+
+### What to do next
+If your own project uses `axios`, confirm your dependency tree and update `axios` to version `0.31.1` or later.",
+app-01,app_exposure,,Is cypress 13.2.0 affected by any known vulnerabilities? List the most severe ones.,True,1.0,yes,yes,True,[],True,"[""app_exposure"", ""lookup_advisory""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,19082,[],"[[""GHSA-23c5-xmqv-rm74"", ""GHSA-3jxr-9vmj-r5cp"", ""GHSA-3ppc-4f35-3m26"", ""GHSA-3xgq-45jj-v275"", ""GHSA-4mjr-xmp4-gh2g"", ""GHSA-52f5-9888-hmc6"", ""GHSA-6j4f-fj2g-mc7p"", ""GHSA-6pq8-jhm2-2vcw"", ""GHSA-6rw7-vpxm-498p"", ""GHSA-7pqw-9j4j-h8q3"", ""GHSA-7r86-cg39-jmmj"", ""GHSA-f886-m6hf-6m8v"", ""GHSA-fjxv-7rqg-78g4"", ""GHSA-hmw2-7cc7-3qxx"", ""GHSA-jmr9-qjv8-65gv"", ""GHSA-mh99-v99m-4gvg"", ""GHSA-ph9p-34f9-6g65"", ""GHSA-q2hr-2g5m-vwhr"", ""GHSA-qhr7-859c-m2p7"", ""GHSA-r5fr-rjxr-66jc"", ""GHSA-rgw5-rvv9-x895"", ""GHSA-v6h2-p8h4-qcjw"", ""GHSA-w5hq-g745-h8pq"", ""GHSA-w7fw-mjwx-w883"", ""GHSA-xxjr-mmjv-4gpg""]]","[[""GHSA-7pqw-9j4j-h8q3"", ""HIGH"", ""npm:extract-zip@2.0.1"", null, ""DIRECT""], [""GHSA-jmr9-qjv8-65gv"", ""HIGH"", ""npm:extract-zip@2.0.1"", null, ""DIRECT""], [""GHSA-w5hq-g745-h8pq"", ""MODERATE"", ""npm:uuid@8.3.2"", ""11.1.1"", ""INDIRECT""], [""GHSA-r5fr-rjxr-66jc"", ""HIGH"", ""npm:lodash@4.17.21"", ""4.18.0"", ""DIRECT""], [""GHSA-xxjr-mmjv-4gpg"", ""MODERATE"", ""npm:lodash@4.17.21"", ""4.17.23"", ""DIRECT""], [""GHSA-23c5-xmqv-rm74"", ""HIGH"", ""npm:minimatch@3.1.2"", ""3.1.4"", ""INDIRECT""]]","Yes, **cypress@13.2.0** is affected by **25 active advisories** in its dependency tree (1 critical, 14 high, 7 moderate, 3 low). 
+
+The most severe vulnerability is **GHSA-fjxv-7rqg-78g4** (Critical).
+
+### Critical Vulnerability: GHSA-fjxv-7rqg-78g4
+* **Summary:** `form-data` uses an unsafe random function for choosing boundaries.
+* **Dependency Path:** `cypress@13.2.0 → @cypress/request@3.0.1 → form-data@2.3.3`
+* **Fix & Reachability:** The vulnerability is fixed in `form-data@2.5.4`. However, `@cypress/request@3.0.1` restricts `form-data` to `""~2.3.2""`, so you must wait for upstream updates or upgrade the parent tool.
+
+### Other Notable High-Severity Vulnerabilities
+* **GHSA-7pqw-9j4j-h8q3 / GHSA-jmr9-qjv8-65gv** (`extract-zip@2.0.1`): Arbitrary file writes and path traversal via symlink archive entries.
+* **GHSA-3xgq-45jj-v275** (`cross-spawn@7.0.3`): Regular Expression Denial of Service (ReDoS).
+* **GHSA-r5fr-rjxr-66jc** (`lodash@4.17.21`): Code Injection via `_.template` imports.
+* **GHSA-23c5-xmqv-rm74**, **GHSA-3ppc-4f35-3m26**, and **GHSA-7r86-cg39-jmmj** (`minimatch@3.1.2`): Various ReDoS vulnerabilities.
+
+### What to do next
+1. Confirm what versions your project actually installs by running:
+   ```bash
+   npm ls form-data
+   ```
+2. **Upgrade cypress:** Upgrading to **cypress@13.15.0** resolves the affected dependencies in our snapshot data.
+3. **Stop-gap measure:** You can use npm `overrides` to force `form-data@2.5.4`, but be aware of potential compatibility risks since `@cypress/request@3.0.1` formally declares compatibility only with `~2.3.2`.",
+app-02,app_exposure,,Is prisma 7.5.0 affected by any known vulnerabilities? List the most severe ones.,True,1.0,yes,yes,True,[],True,"[""app_exposure"", ""app_exposure""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,22027,[],"[[""GHSA-26pp-8wgv-hjvm"", ""GHSA-2gcr-mfcq-wcc3"", ""GHSA-38f7-945m-qr2g"", ""GHSA-3f6p-5ww8-9rcr"", ""GHSA-3gg2-335m-rxc6"", ""GHSA-3hrh-pfw6-9m5x"", ""GHSA-458j-xx4x-4375"", ""GHSA-46wx-v44x-9hh2"", ""GHSA-4h7h-rv7c-7m2v"", ""GHSA-4m76-xfj5-7975"", ""GHSA-5pq2-9x2x-5p6w"", ""GHSA-5qjj-4xww-7phc"", ""GHSA-69xw-7hcm-h432"", ""GHSA-6wqw-2p9w-4vw4"", ""GHSA-737v-mqg7-c878"", ""GHSA-79qm-7rj5-m7r9"", ""GHSA-88fw-hqm2-52qc"", ""GHSA-8j4g-w8fx-2239"", ""GHSA-92pp-h63x-v22m"", ""GHSA-9r54-q6cx-xmh5"", ""GHSA-9vqf-7f2p-gf9v"", ""GHSA-crvj-82cr-hjcx"", ""GHSA-f23p-vx2j-j53r"", ""GHSA-f577-qrjj-4474"", ""GHSA-frvp-7c67-39w9"", ""GHSA-g6gw-c38x-mqfc"", ""GHSA-ggr8-5vv4-36mx"", ""GHSA-gq3j-xvxp-8hrf"", ""GHSA-gqvv-2mrq-wpjv"", ""GHSA-h7mg-cq63-vhpq"", ""GHSA-hm8q-7f3q-5f36"", ""GHSA-hxh3-vqpv-xpqv"", ""GHSA-j6c9-x7qj-28xf"", ""GHSA-jpvv-r467-5p4w"", ""GHSA-p6xx-57qc-3wxr"", ""GHSA-p77w-8qqv-26rm"", ""GHSA-q5qw-h33p-qvwr"", ""GHSA-qp7p-654g-cw7p"", ""GHSA-r354-f388-2fhh"", ""GHSA-r5fr-rjxr-66jc"", ""GHSA-r5rp-j6wh-rvv4"", ""GHSA-rgwj-5xj2-c3m3"", ""GHSA-rv63-4mwf-qqc2"", ""GHSA-v8w9-8mx6-g223"", ""GHSA-w332-q679-j88p"", ""GHSA-w62v-xxxg-mg59"", ""GHSA-wc8c-qw6v-h7f6"", ""GHSA-wgpf-jwqj-8h8p"", ""GHSA-wmmm-f939-6g9c"", ""GHSA-wwfh-h76j-fc44"", ""GHSA-xf4j-xp2r-rqqx"", ""GHSA-xgm2-5f3f-mvvc"", ""GHSA-xpcf-pg52-r92g"", ""GHSA-xrhx-7g5j-rcj5"", ""GHSA-xxjr-mmjv-4gpg""]]","[[""GHSA-3f6p-5ww8-9rcr"", ""HIGH"", ""npm:mysql2@3.15.3"", ""3.22.0"", ""DIRECT""], [""GHSA-rgwj-5xj2-c3m3"", ""MODERATE"", ""npm:mysql2@3.15.3"", ""3.23.1"", ""DIRECT""], [""GHSA-ggr8-5vv4-36mx"", ""HIGH"", ""npm:deepmerge-ts@7.1.5"", ""8.0.0"", ""INDIRECT""], [""GHSA-737v-mqg7-c878"", ""HIGH"", ""npm:defu@6.1.4"", ""6.1.5"", ""INDIRECT""], [""GHSA-38f7-945m-qr2g"", ""HIGH"", ""npm:effect@3.18.4"", ""3.20.0"", ""INDIRECT""], [""GHSA-92pp-h63x-v22m"", ""MODERATE"", ""npm:@hono/node-server@1.19.9"", ""1.19.13"", ""INDIRECT""]]","Yes, **prisma@7.5.0** is affected by 55 active advisories (8 High, 43 Moderate, 4 Low) in its dependency tree.
+
+### Most Severe (High) Advisories:
+
+1. **GHSA-38f7-945m-qr2g** (High) – Effect `AsyncLocalStorage` context lost/contaminated inside Effect fibers under concurrent execution (`effect@3.18.4`).
+2. **GHSA-3f6p-5ww8-9rcr** (High) – MySQL2 Auth Plugin Downgrade to `mysql_clear_password` Leaks Plaintext Credentials (`mysql2@3.15.3`).
+3. **GHSA-737v-mqg7-c878** (High) – `defu` prototype pollution via `__proto__` key in defaults argument (`defu@6.1.4`).
+4. **GHSA-88fw-hqm2-52qc** (High) – Hono CORS Middleware reflects any Origin with credentials when `origin` defaults to wildcard (`hono@4.11.4`).
+5. **GHSA-ggr8-5vv4-36mx** (High) – DeepmergeTS stack exhaustion when merging recursive object graphs (`deepmerge-ts@7.1.5`).
+6. **GHSA-q5qw-h33p-qvwr** (High) – Hono vulnerable to arbitrary file access via `serveStatic` (`hono@4.11.4`).
+7. **GHSA-r5fr-rjxr-66jc** (High) – `lodash` vulnerable to Code Injection via `_.template` imports key names (`lodash@4.17.21`).
+8. **GHSA-wc8c-qw6v-h7f6** (High) – `@hono/node-server` authorization bypass for protected static paths via encoded slashes (`@hono/node-server@1.19.9`).
+
+### Fix Status & Next Steps
+Most of these vulnerabilities reside in transitive dependencies pulled in by Prisma. Because these fixes depend on upstream packages releasing patches, you will generally need to wait for upstream updates or check if a newer version of `prisma` resolves them. 
+
+Please confirm whether your project is affected by checking your own lockfile.",
+app-03,app_exposure,,Is fastify 5.8.2 affected by any known vulnerabilities? List the most severe ones.,True,1.0,yes,yes,True,[],True,"[""app_exposure"", ""app_exposure"", ""app_exposure""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,25308,[],"[[""GHSA-247c-9743-5963"", ""GHSA-333x-w4r6-6crp"", ""GHSA-444r-cwp2-x5xf"", ""GHSA-4c8g-83qw-93j6"", ""GHSA-4mh8-r7rc-xpvc"", ""GHSA-667r-xxjv-c9mm"", ""GHSA-7p8r-x3mc-p8w7"", ""GHSA-9q9j-q6p8-xq58"", ""GHSA-c96f-x56v-gq3h"", ""GHSA-f65p-4m7j-42xc"", ""GHSA-hrr3-gc8f-f4qj"", ""GHSA-hwr6-493r-vm6h"", ""GHSA-jqff-g426-hqxp"", ""GHSA-p68q-wchp-6fh7"", ""GHSA-q3j6-qgpj-74h6"", ""GHSA-qw65-cvwx-89v3"", ""GHSA-v2hh-gcrm-f6hx"", ""GHSA-v39h-62p7-jpjc"", ""GHSA-w2qp-rph6-63g4"", ""GHSA-w74x-v6f9-j3xg"", ""GHSA-xhq7-xmqj-769h""]]","[[""GHSA-333x-w4r6-6crp"", ""LOW"", ""npm:fast-uri@3.1.0"", ""3.1.9"", ""INDIRECT""], [""GHSA-4c8g-83qw-93j6"", ""HIGH"", ""npm:fast-uri@3.1.0"", ""3.1.3"", ""INDIRECT""], [""GHSA-7p8r-x3mc-p8w7"", ""HIGH"", ""npm:fast-uri@3.1.0"", ""3.1.5"", ""INDIRECT""], [""GHSA-f65p-4m7j-42xc"", ""HIGH"", ""npm:fast-uri@3.1.0"", ""3.1.6"", ""INDIRECT""], [""GHSA-hrr3-gc8f-f4qj"", ""MODERATE"", ""npm:fast-uri@3.1.0"", ""3.1.8"", ""INDIRECT""], [""GHSA-jqff-g426-hqxp"", ""HIGH"", ""npm:fast-uri@3.1.0"", ""3.1.6"", ""INDIRECT""]]","Yes, **fastify@5.8.2** is affected by 21 active advisories in its dependency tree (14 High, 5 Moderate, 2 Low severity). 
+
+Confirm your setup using:
+```bash
+npm ls fastify
+```
+
+### Most Severe Advisories (High Severity)
+
+The high-severity vulnerabilities impact either `fastify@5.8.2` directly, or its transitive dependencies (`fast-uri@3.1.0`, `find-my-way@9.5.0`):
+
+1. **GHSA-247c-9743-5963** (High): Body Schema Validation Bypass via Leading Space in Content-Type Header in `fastify`.
+2. **GHSA-667r-xxjv-c9mm** (High): Request body replacement via an async validation result collision in `fastify`.
+3. **GHSA-9q9j-q6p8-xq58** (High): Header validation bypass via incomplete schema case normalization in `fastify`.
+4. **GHSA-hwr6-493r-vm6h** (High): Request validation bypass via skipped boolean false schemas in `fastify`.
+5. **GHSA-p68q-wchp-6fh7** (High): Authentication bypass via malformed URLs reaching encapsulated not-found handlers in `fastify`.
+6. **GHSA-c96f-x56v-gq3h** (High): DDoS with HTTP2 in `find-my-way@9.5.0`.
+7. **GHSA-4c8g-83qw-93j6**, **GHSA-7p8r-x3mc-p8w7**, **GHSA-f65p-4m7j-42xc**, **GHSA-jqff-g426-hqxp**, **GHSA-q3j6-qgpj-74h6**, **GHSA-qw65-cvwx-89v3**, **GHSA-v2hh-gcrm-f6hx**, **GHSA-v39h-62p7-jpjc** (High): A series of host confusion, SSRF, path traversal, and authority injection vulnerabilities in `fast-uri@3.1.0`.
+
+### What to do next
+Because these affect `fastify@5.8.2` and its pinned sub-dependencies in the baseline snapshot, you should check for newer upstream patch releases of Fastify that resolve these vulnerabilities. If an upgrade is not yet available, using package overrides is a stop-gap measure but carries compatibility risks.",
+app-04,app_exposure,,Is storybook 10.3.1 affected by any known vulnerabilities? List the most severe ones.,True,1.0,yes,yes,True,[],True,"[""app_exposure""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,3513,[],"[[""GHSA-58qx-3vcg-4xpx"", ""GHSA-96hv-2xvq-fx4p"", ""GHSA-f2ph-cmg5-wxc8"", ""GHSA-g7r4-m6w7-qqqr"", ""GHSA-px85-f4q5-jh77""]]","[[""GHSA-58qx-3vcg-4xpx"", ""MODERATE"", ""npm:ws@8.20.0"", ""8.20.1"", ""DIRECT""], [""GHSA-96hv-2xvq-fx4p"", ""HIGH"", ""npm:ws@8.20.0"", ""8.21.0"", ""DIRECT""], [""GHSA-g7r4-m6w7-qqqr"", ""LOW"", ""npm:esbuild@0.27.4"", ""0.28.1"", ""DIRECT""], [""GHSA-f2ph-cmg5-wxc8"", ""CRITICAL"", ""npm:storybook@10.3.1"", ""10.6.2"", ""SELF""], [""GHSA-px85-f4q5-jh77"", ""HIGH"", ""npm:storybook@10.3.1"", ""10.6.2"", ""SELF""]]","**Yes, storybook@10.3.1 is affected by 5 active advisories** in its dependency tree (1 Critical, 2 High, 1 Moderate, 1 Low).
+
+### Most Severe Vulnerabilities
+
+1. **GHSA-f2ph-cmg5-wxc8** (CRITICAL)
+   - **Summary:** Storybook: Missing origin validation in Storybook preview allows code injection from malicious websites.
+   - **Dependency Path:** `storybook@10.3.1`
+   - **Fix & Reachability:** Upgrade ourselves. The application itself is affected; upgrade storybook to `10.6.2` or later (or `10.6.7` for the latest weekly snapshot version).
+   - **Confirm in your project:** `npm ls storybook`
+
+2. **GHSA-px85-f4q5-jh77** (HIGH)
+   - **Summary:** Storybook dev server vulnerable to code injection from the local network.
+   - **Dependency Path:** `storybook@10.3.1`
+   - **Fix & Reachability:** Upgrade ourselves. Upgrade storybook to a fixed version (`10.6.2` or later).
+   - **Confirm in your project:** `npm ls storybook`
+
+3. **GHSA-96hv-2xvq-fx4p** (HIGH, CVSS 7.5)
+   - **Summary:** ws: Memory exhaustion DoS from tiny fragments and data chunks.
+   - **Dependency Path:** `storybook@10.3.1` → `ws@8.20.0`
+   - **Fix & Reachability:** Upgrade ourselves. Storybook requests `ws@""^8.18.0""`, which permits upgrading to the fixed version `8.21.0` via `npm update ws` or a lockfile refresh.
+   - **Confirm in your project:** `npm ls ws`
+
+### Additional Vulnerabilities
+- **GHSA-58qx-3vcg-4xpx** (MODERATE) in `ws@8.20.0` (Uninitialized memory disclosure)
+- **GHSA-g7r4-m6w7-qqqr** (LOW) in `esbuild@0.27.4` (Arbitrary file read when running the dev server on Windows)",
+app-05,app_exposure,,Is @angular/cli 21.2.3 affected by any known vulnerabilities? List the most severe ones.,True,1.0,yes,yes,True,[],True,"[""app_exposure""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,3839,[],"[[""GHSA-22jm-h49p-29qw"", ""GHSA-23hp-3jrh-7fpw"", ""GHSA-26pp-8wgv-hjvm"", ""GHSA-27r3-jxmh-p828"", ""GHSA-27v5-c462-wpq7"", ""GHSA-2gcr-mfcq-wcc3"", ""GHSA-333x-w4r6-6crp"", ""GHSA-3g3m-2fjr-6pw4"", ""GHSA-3gg2-335m-rxc6"", ""GHSA-3hrh-pfw6-9m5x"", ""GHSA-3jxr-9vmj-r5cp"", ""GHSA-3v7f-55p6-f55p"", ""GHSA-458j-xx4x-4375"", ""GHSA-46jr-4wx8-v453"", ""GHSA-46wx-v44x-9hh2"", ""GHSA-4c8g-83qw-93j6"", ""GHSA-4h7h-rv7c-7m2v"", ""GHSA-4m76-xfj5-7975"", ""GHSA-4mjr-xmp4-gh2g"", ""GHSA-52v5-jr5w-gjxr"", ""GHSA-54fx-42gc-7vw4"", ""GHSA-5r4p-p66f-jhc7"", ""GHSA-69xw-7hcm-h432"", ""GHSA-6j4f-fj2g-mc7p"", ""GHSA-6pq8-jhm2-2vcw"", ""GHSA-6prh-2h8m-c8cw"", ""GHSA-6qxp-vccf-f47h"", ""GHSA-79qm-7rj5-m7r9"", ""GHSA-7p8r-x3mc-p8w7"", ""GHSA-88fw-hqm2-52qc"", ""GHSA-8j4g-w8fx-2239"", ""GHSA-8x88-c5mf-7j5w"", ""GHSA-92pp-h63x-v22m"", ""GHSA-9vqf-7f2p-gf9v"", ""GHSA-c2c7-rcm5-vvqj"", ""GHSA-crvj-82cr-hjcx"", ""GHSA-f23p-vx2j-j53r"", ""GHSA-f577-qrjj-4474"", ""GHSA-f65p-4m7j-42xc"", ""GHSA-f886-m6hf-6m8v"", ""GHSA-f897-62hf-6gxq"", ""GHSA-frvp-7c67-39w9"", ""GHSA-g3hv-75wg-m249"", ""GHSA-g6gw-c38x-mqfc"", ""GHSA-gqvv-2mrq-wpjv"", ""GHSA-gvwx-54wh-qm9j"", ""GHSA-h3mg-xc3c-68pw"", ""GHSA-h7mg-cq63-vhpq"", ""GHSA-hm8q-7f3q-5f36"", ""GHSA-hrr3-gc8f-f4qj"", ""GHSA-hvrm-45r6-mjfj"", ""GHSA-hxh3-vqpv-xpqv"", ""GHSA-j3q9-mxjg-w52f"", ""GHSA-j6c9-x7qj-28xf"", ""GHSA-j6r3-76f7-8jcv"", ""GHSA-jfc7-64v2-mr8c"", ""GHSA-jpvv-r467-5p4w"", ""GHSA-jqcg-44mw-7w3h"", ""GHSA-jqff-g426-hqxp"", ""GHSA-jxxr-4gwj-5jf2"", ""GHSA-mh99-v99m-4gvg"", ""GHSA-mrhx-c7xc-m3w5"", ""GHSA-mwp4-54f8-5fhr"", ""GHSA-p77w-8qqv-26rm"", ""GHSA-q2hr-2g5m-vwhr"", ""GHSA-q3j6-qgpj-74h6"", ""GHSA-q8mj-m7cp-5q26"", ""GHSA-qhr7-859c-m2p7"", ""GHSA-qp7p-654g-cw7p"", ""GHSA-qw65-cvwx-89v3"", ""GHSA-r292-9mhp-454m"", ""GHSA-r5rp-j6wh-rvv4"", ""GHSA-rgw5-rvv9-x895"", ""GHSA-rmxm-3fg6-px4f"", ""GHSA-rpw4-54j3-4h4q"", ""GHSA-rv63-4mwf-qqc2"", ""GHSA-rvq5-wwqv-78pq"", ""GHSA-rxp7-6hxx-x8q5"", ""GHSA-v2hh-gcrm-f6hx"", ""GHSA-v2v4-37r5-5v8g"", ""GHSA-v39h-62p7-jpjc"", ""GHSA-v422-hmwv-36x6"", ""GHSA-vmf3-w455-68vh"", ""GHSA-w4pp-8pjf-rmxw"", ""GHSA-w62v-xxxg-mg59"", ""GHSA-w74x-v6f9-j3xg"", ""GHSA-w8wr-v893-vjvp"", ""GHSA-wgpf-jwqj-8h8p"", ""GHSA-wmmm-f939-6g9c"", ""GHSA-wwfh-h76j-fc44"", ""GHSA-x5fp-wj9c-mxmx"", ""GHSA-xf4j-xp2r-rqqx"", ""GHSA-xgjw-pm74-86q4"", ""GHSA-xgm2-5f3f-mvvc"", ""GHSA-xhq7-xmqj-769h"", ""GHSA-xpcf-pg52-r92g"", ""GHSA-xrhx-7g5j-rcj5""]]","[[""GHSA-3g3m-2fjr-6pw4"", ""MODERATE"", ""npm:glob@13.0.6"", ""14.0.2"", ""INDIRECT""], [""GHSA-22jm-h49p-29qw"", ""HIGH"", ""npm:@modelcontextprotocol/sdk@1.26.0"", ""1.32.0"", ""DIRECT""], [""GHSA-46jr-4wx8-v453"", ""HIGH"", ""npm:@modelcontextprotocol/sdk@1.26.0"", ""1.32.0"", ""DIRECT""], [""GHSA-6prh-2h8m-c8cw"", ""MODERATE"", ""npm:@modelcontextprotocol/sdk@1.26.0"", ""1.32.0"", ""DIRECT""], [""GHSA-6qxp-vccf-f47h"", ""HIGH"", ""npm:@modelcontextprotocol/sdk@1.26.0"", ""1.31.0"", ""DIRECT""], [""GHSA-f897-62hf-6gxq"", ""HIGH"", ""npm:@modelcontextprotocol/sdk@1.26.0"", ""1.30.1"", ""DIRECT""]]","Yes, `@angular/cli@21.2.3` is affected by known vulnerabilities in its dependency tree. In the tracked 6MO snapshot, it has **97 active advisories** (2 critical, 27 high, 62 moderate, 6 low). 
+
+The most severe vulnerabilities include:
+
+* **GHSA-23hp-3jrh-7fpw** (Critical): `tar@7.5.12` – Decompression/parse DoS via unlimited input.
+* **GHSA-jqcg-44mw-7w3h** (Critical): `proxy-addr@2.0.7` – Vulnerable to IP spoofing via IPv4-mapped IPv6 trust subnet.
+* **GHSA-22jm-h49p-29qw** (High): `@modelcontextprotocol/sdk@1.26.0` – Experimental tasks were not tied to the session that created them.
+* **GHSA-27r3-jxmh-p828** (High): `body-parser@2.2.2` – Vulnerable to Denial of Service via trailing bytes after a compressed request.
+* **GHSA-3jxr-9vmj-r5cp** (High): `brace-expansion@5.0.4` – DoS via exponential-time expansion of consecutive non-expanding {} groups.
+* **GHSA-46jr-4wx8-v453** (High): `@modelcontextprotocol/sdk@1.26.0` – One HTTP request within the default size limit could exhaust server memory.
+* **GHSA-4c8g-83qw-93j6** (High): `fast-uri@3.1.0` – Vulnerable to host confusion via failed IDN canonicalization.
+* **GHSA-52v5-jr5w-gjxr** (High): `sigstore@4.1.0` – `certificateOIDs` verification constraints are silently dropped and never enforced.
+* **GHSA-6j4f-fj2g-mc7p** (High): `brace-expansion@5.0.4` – DoS via uncontrolled recursion in parseCommaParts causing stack exhaustion.
+* **GHSA-6qxp-vccf-f47h** (High): `@modelcontextprotocol/sdk@1.26.0` – OAuth client could send credentials to an authorization server chosen by the user.
+
+### What to do next
+Please confirm if your project is affected by inspecting your own lockfile (e.g., using `npm ls`). Because these vulnerabilities reside in transitive dependencies, you will generally need to wait for upstream updates or package maintainers to release patched versions, or use package overrides as a stop-gap (keeping in mind that overrides carry compatibility risks).",
+app-06,app_exposure,,Is rollup 4.24.0 affected by any known vulnerabilities? List the most severe ones.,True,1.0,yes,yes,True,[],True,"[""app_exposure""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,3734,[],"[[""GHSA-mw96-cpmx-2vgc""]]","[[""GHSA-mw96-cpmx-2vgc"", ""HIGH"", ""npm:rollup@4.24.0"", ""4.59.0"", ""SELF""]]","Yes, **rollup@4.24.0** is affected by 1 known vulnerability in its dependency tree (HIGH 1).
+
+### Most Severe Vulnerability
+
+- **GHSA-mw96-cpmx-2vgc** (HIGH, published 2026-02-25): *Rollup 4 has Arbitrary File Write via Path Traversal*
+  - **Dependency Path:** `rollup@4.24.0` (direct/self)
+  - **Fix:** Fixed in `rollup` version **4.59.0** (or later).
+  - **Remediation:** Upgrade `rollup` to 4.59.0 or later. (In our data, the lowest version whose tree no longer contains an affected version is `rollup@4.60.0`).
+
+### What to do next
+
+1. Confirm what your project really installs by running:
+   ```bash
+   npm ls rollup
+   ```
+2. Upgrade `rollup` to version 4.59.0 or later to resolve the issue.",
+app-07,app_exposure,,Is @nestjs/cli 11.0.16 affected by any known vulnerabilities? List the most severe ones.,True,1.0,yes,yes,True,[],True,"[""app_exposure"", ""app_exposure""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,6177,[],"[[""GHSA-2883-xcg3-v3hh"", ""GHSA-2g4f-4pwh-qvx6"", ""GHSA-333x-w4r6-6crp"", ""GHSA-3g3m-2fjr-6pw4"", ""GHSA-3jxr-9vmj-r5cp"", ""GHSA-3v7f-55p6-f55p"", ""GHSA-4c8g-83qw-93j6"", ""GHSA-52cp-r559-cp3m"", ""GHSA-5p4m-2wfm-xmqj"", ""GHSA-6j4f-fj2g-mc7p"", ""GHSA-73wf-gq98-2v4g"", ""GHSA-7p8r-x3mc-p8w7"", ""GHSA-c2c7-rcm5-vvqj"", ""GHSA-c83g-rgw3-j3cx"", ""GHSA-f23m-r3pf-42rh"", ""GHSA-f65p-4m7j-42xc"", ""GHSA-f886-m6hf-6m8v"", ""GHSA-g3hv-75wg-m249"", ""GHSA-h67p-54hq-rp68"", ""GHSA-hrr3-gc8f-f4qj"", ""GHSA-jqff-g426-hqxp"", ""GHSA-jxxr-4gwj-5jf2"", ""GHSA-mh99-v99m-4gvg"", ""GHSA-q2hr-2g5m-vwhr"", ""GHSA-q3j6-qgpj-74h6"", ""GHSA-qhr7-859c-m2p7"", ""GHSA-qw65-cvwx-89v3"", ""GHSA-r5fr-rjxr-66jc"", ""GHSA-rgw5-rvv9-x895"", ""GHSA-v2hh-gcrm-f6hx"", ""GHSA-v39h-62p7-jpjc"", ""GHSA-w5vr-8v7q-w6rv"", ""GHSA-w74x-v6f9-j3xg"", ""GHSA-xhq7-xmqj-769h""]]","[[""GHSA-2g4f-4pwh-qvx6"", ""MODERATE"", ""npm:ajv@8.17.1"", ""8.18.0"", ""INDIRECT""], [""GHSA-3v7f-55p6-f55p"", ""MODERATE"", ""npm:picomatch@4.0.2"", ""4.0.4"", ""INDIRECT""], [""GHSA-c2c7-rcm5-vvqj"", ""HIGH"", ""npm:picomatch@4.0.2"", ""4.0.4"", ""INDIRECT""], [""GHSA-2883-xcg3-v3hh"", ""HIGH"", ""npm:js-yaml@4.1.1"", ""4.3.2"", ""INDIRECT""], [""GHSA-52cp-r559-cp3m"", ""HIGH"", ""npm:js-yaml@4.1.1"", ""4.3.0"", ""INDIRECT""], [""GHSA-5p4m-2wfm-xmqj"", ""HIGH"", ""npm:js-yaml@4.1.1"", ""4.3.1"", ""INDIRECT""]]","Yes, **@nestjs/cli@11.0.16** is affected by known vulnerabilities. In the tracked snapshot, its dependency tree contains **34 active advisories** (20 High, 12 Moderate, 2 Low severity).
+
+### Most Severe Vulnerabilities (High Severity)
+Some of the most severe advisories affecting its dependencies include:
+* **`lodash` (`GHSA-r5fr-rjxr-66jc`)**: Vulnerable to Code Injection via `_.template` imports key names.
+* **`js-yaml` (`GHSA-2883-xcg3-v3hh`, `GHSA-52cp-r559-cp3m`, `GHSA-5p4m-2wfm-xmqj`)**: Vulnerable to CPU consumption and DoS issues via merge keys and `!!omap` resolution.
+* **`fast-uri` (`GHSA-4c8g-83qw-93j6`, `GHSA-7p8r-x3mc-p8w7`, `GHSA-f65p-4m7j-42xc`, `GHSA-jqff-g426-hqxp`, `GHSA-q3j6-qgpj-74h6`, `GHSA-qw65-cvwx-89v3`, `GHSA-v2hh-gcrm-f6hx`, `GHSA-v39h-62p7-jpjc`)**: Vulnerable to host confusion, SSRF, and path traversal issues.
+* **`brace-expansion` (`GHSA-3jxr-9vmj-r5cp`, `GHSA-6j4f-fj2g-mc7p`, `GHSA-mh99-v99m-4gvg`, `GHSA-qhr7-859c-m2p7`, `GHSA-rgw5-rvv9-x895`)**: Multiple ReDoS and denial-of-service vulnerabilities via exponential expansion and recursion.
+* **`browserslist` (`GHSA-73wf-gq98-2v4g`, `GHSA-c83g-rgw3-j3cx`)**: Issues involving uncaught crashes/prototype writes and unbounded memory growth.
+* **`picomatch` (`GHSA-c2c7-rcm5-vvqj`)**: ReDoS vulnerability via extglob quantifiers.
+
+### Fix Status & Next Steps
+These vulnerabilities reside in transitive dependencies pulled in by the CLI. Because fixes depend on upstream packages updating their dependency trees, you generally need to wait for upstream updates or check if newer releases of `@nestjs/cli` resolve them. 
+
+To confirm whether your own project's lockfile includes these dependencies and paths, run:
+```bash
+npm ls @nestjs/cli
+```",
+app-08,app_exposure,,Is jest 30.1.3 affected by any known vulnerabilities? List the most severe ones.,True,1.0,yes,yes,True,[],True,[],app,structured,True,"gemini request failed: every model failed (gemini-3.5-flash-lite 503, gemini-3.5-flash 503)",16587,[],"[[""GHSA-23c5-xmqv-rm74"", ""GHSA-2883-xcg3-v3hh"", ""GHSA-3g3m-2fjr-6pw4"", ""GHSA-3jxr-9vmj-r5cp"", ""GHSA-3ppc-4f35-3m26"", ""GHSA-3v7f-55p6-f55p"", ""GHSA-4x5r-pxfx-6jf8"", ""GHSA-52cp-r559-cp3m"", ""GHSA-5j98-mcp5-4vw2"", ""GHSA-5p4m-2wfm-xmqj"", ""GHSA-6j4f-fj2g-mc7p"", ""GHSA-73wf-gq98-2v4g"", ""GHSA-7r86-cg39-jmmj"", ""GHSA-c2c7-rcm5-vvqj"", ""GHSA-c83g-rgw3-j3cx"", ""GHSA-f886-m6hf-6m8v"", ""GHSA-g3hv-75wg-m249"", ""GHSA-h67p-54hq-rp68"", ""GHSA-mh29-5h37-fv8m"", ""GHSA-mh99-v99m-4gvg"", ""GHSA-q2hr-2g5m-vwhr"", ""GHSA-qhr7-859c-m2p7"", ""GHSA-rgw5-rvv9-x895"", ""GHSA-w5vr-8v7q-w6rv""]]","[[""GHSA-3v7f-55p6-f55p"", ""MODERATE"", ""npm:picomatch@4.0.3"", ""4.0.4"", ""INDIRECT""], [""GHSA-c2c7-rcm5-vvqj"", ""HIGH"", ""npm:picomatch@4.0.3"", ""4.0.4"", ""INDIRECT""], [""GHSA-3jxr-9vmj-r5cp"", ""HIGH"", ""npm:brace-expansion@1.1.12"", ""1.1.16"", ""INDIRECT""], [""GHSA-6j4f-fj2g-mc7p"", ""HIGH"", ""npm:brace-expansion@1.1.12"", ""1.1.19"", ""INDIRECT""], [""GHSA-f886-m6hf-6m8v"", ""MODERATE"", ""npm:brace-expansion@1.1.12"", ""1.1.13"", ""INDIRECT""], [""GHSA-mh99-v99m-4gvg"", ""HIGH"", ""npm:brace-expansion@1.1.12"", ""1.1.17"", ""INDIRECT""]]","### jest@30.1.3 (snapshot 12MO)
+**Yes, jest@30.1.3 is affected by 24 active advisories** in its dependency tree (HIGH 15, MODERATE 8, LOW 1).
+
+| Advisory | Severity | Affected version(s) | Summary |
+|---|---|---|---|
+| GHSA-23c5-xmqv-rm74 | HIGH | minimatch@3.1.2, minimatch@9.0.5 | minimatch ReDoS: nested *() extglobs generate catastrophically backtracking regular expres |
+| GHSA-2883-xcg3-v3hh | HIGH | js-yaml@3.14.1 | js-yaml: maxTotalMergeKeys does not limit CPU use for empty merge sources |
+| GHSA-3jxr-9vmj-r5cp | HIGH | brace-expansion@1.1.12, brace-expansion@2.0.2 | brace-expansion: DoS via exponential-time expansion of consecutive non-expanding {} groups |
+| GHSA-3ppc-4f35-3m26 | HIGH | minimatch@3.1.2, minimatch@9.0.5 | minimatch has a ReDoS via repeated wildcards with non-matching literal in pattern |
+| GHSA-52cp-r559-cp3m | HIGH | js-yaml@3.14.1 | js-yaml: YAML merge-key chains can force quadratic CPU consumption |
+| GHSA-5j98-mcp5-4vw2 | HIGH | glob@10.4.5 | glob CLI: Command injection via -c/--cmd executes matches with shell:true |
+| GHSA-5p4m-2wfm-xmqj | HIGH | js-yaml@3.14.1 | JS-YAML: Quadratic CPU consumption in !!omap resolution (3.x and 4.x) — CVE-2026-59870 fix |
+| GHSA-6j4f-fj2g-mc7p | HIGH | brace-expansion@1.1.12, brace-expansion@2.0.2 | brace-expansion: DoS via uncontrolled recursion in parseCommaParts causing stack exhaustio |
+| GHSA-73wf-gq98-2v4g | HIGH | browserslist@4.26.2 | Browserslist: Uncaught crash / prototype write via untrusted browserslist-stats.json custo |
+| GHSA-7r86-cg39-jmmj | HIGH | minimatch@3.1.2, minimatch@9.0.5 | minimatch has ReDoS: matchOne() combinatorial backtracking via multiple non-adjacent GLOBS |
+| GHSA-c2c7-rcm5-vvqj | HIGH | picomatch@2.3.1, picomatch@4.0.3 | Picomatch has a ReDoS vulnerability via extglob quantifiers |
+| GHSA-c83g-rgw3-j3cx | HIGH | browserslist@4.26.2 | Browserslist: Unbounded memory growth (no cache eviction) via distinct query results, lead |
+| GHSA-mh99-v99m-4gvg | HIGH | brace-expansion@1.1.12, brace-expansion@2.0.2 | brace-expansion: DoS via unbounded expansion length causing an out-of-memory process crash |
+| GHSA-qhr7-859c-m2p7 | HIGH | brace-expansion@1.1.12, brace-expansion@2.0.2 | brace-expansion: DoS via uncontrolled recursion on nested brace groups causing stack exhau |
+| GHSA-rgw5-rvv9-x895 | HIGH | brace-expansion@1.1.12, brace-expansion@2.0.2 | brace-expansion: DoS via unbounded intermediate arrays, bypassing the CVE-2026-14257 mitig |
+| GHSA-3g3m-2fjr-6pw4 | MODERATE | glob@10.4.5 | Glob: AbortSignal cancellation bypass allows post-timeout filesystem traversal |
+| GHSA-3v7f-55p6-f55p | MODERATE | picomatch@2.3.1, picomatch@4.0.3 | Picomatch: Method Injection in POSIX Character Classes causes incorrect Glob Matching |
+| GHSA-f886-m6hf-6m8v | MODERATE | brace-expansion@1.1.12, brace-expansion@2.0.2 | brace-expansion: Zero-step sequence causes process hang and memory exhaustion |
+| GHSA-g3hv-75wg-m249 | MODERATE | minimatch@9.0.5 | minimatch has potential denial of service via globparts amplification |
+| GHSA-h67p-54hq-rp68 | MODERATE | js-yaml@3.14.1 | JS-YAML: Quadratic-complexity DoS in merge key handling via repeated aliases |
+
+**Most severe, with paths and fixes:**
+
+**GHSA-23c5-xmqv-rm74** 🟧 HIGH · CVSS 7.5 · published 2026-02-26
+
+> minimatch ReDoS: nested *() extglobs generate catastrophically backtracking regular expressions
+
+**Exposed (1):** `jest@30.1.3` (12MO)
+
+- **jest@30.1.3** installs `minimatch@3.1.2` (indirect)
+  - Path: `jest@30.1.3 → @jest/core@30.1.3 → @jest/transform@30.1.2 → babel-plugin-istanbul@7.0.1 → test-exclude@6.0.0 → minimatch@3.1.2`
+  - Fixed in **3.1.4** (released 2026-02-25)
+  - **Upgrade ourselves**: test-exclude@6.0.0 asks for minimatch@""^3.0.4"", which allows the fixed version 3.1.4. Refreshing the lockfile (or `npm update minimatch`) pulls it in.
+  - Confirm on your side: `npm ls minimatch`
+- **jest@30.1.3** installs `minimatch@9.0.5` (indirect)
+  - Path: `jest@30.1.3 → @jest/core@30.1.3 → @jest/reporters@30.1.3 → glob@10.4.5 → minimatch@9.0.5`
+  - Path: `jest@30.1.3 → @jest/core@30.1.3 → jest-config@30.1.3 → glob@10.4.5 → minimatch@9.0.5`
+  - Fixed in **9.0.7** (released 2026-02-25)
+  - **Upgrade ourselves**: glob@10.4.5 asks for minimatch@""^9.0.4"", which allows the fixed version 9.0.7. Refreshing the lockfile (or `npm update minimatch`) pulls it in.
+  - Confirm on your side: `npm ls minimatch`
+  - Upgrade target: jest@30.3.0 (snapshot 6MO) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 12MO: @angular/cli@20.3.2, @nestjs/cli@11.0.10, create-react-app@5.1.0, eslint@9.36.0, nodemon@3.1.10, nuxt@4.1.2, typeorm@0.3.27
+
+- **Fix:** `minimatch` fixed in **3.1.4** (released 2026-02-25); affected versions in our data: 3.0.8, 3.1.2
+- **Fix:** `minimatch` fixed in **5.1.8** (released 2026-02-25); affected versions in our data: 5.1.6
+- **Fix:** `minimatch` fixed in **8.0.6** (released 2026-02-25); affected versions in our data: 8.0.4
+- **Fix:** `minimatch` fixed in **9.0.7** (released 2026-02-25); affected versions in our data: 9.0.3, 9.0.5
+- (1 more affected packages)
+
+**GHSA-2883-xcg3-v3hh** 🟧 HIGH · CVSS 7.5 · published 2026-09-08
+
+> js-yaml: maxTotalMergeKeys does not limit CPU use for empty merge sources
+
+**Exposed (1):** `jest@30.1.3` (12MO)
+
+- **jest@30.1.3** installs `js-yaml@3.14.1` (indirect)
+  - Path: `jest@30.1.3 → @jest/core@30.1.3 → @jest/transform@30.1.2 → babel-plugin-istanbul@7.0.1 → @istanbuljs/load-nyc-config@1.1.0 → js-yaml@3.14.1`
+  - Fixed in **3.15.2** (released 2026-08-26)
+  - **Upgrade ourselves**: @istanbuljs/load-nyc-config@1.1.0 asks for js-yaml@""^3.13.1"", which allows the fixed version 3.15.2. Refreshing the lockfile (or `npm update js-yaml`) pulls it in.
+  - Confirm on your side: `npm ls js-yaml`
+  - Upgrade target: jest@30.5.2 (snapshot CUR) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 12MO: @nestjs/cli@11.0.10, eslint@9.36.0, pm2@6.0.13
+
+- **Fix:** `js-yaml` fixed in **3.15.2** (released 2026-08-26); affected versions in our data: 3.14.1, 3.14.2
+- **Fix:** `js-yaml` fixed in **4.3.2** (released 2026-08-26); affected versions in our data: 4.1.0, 4.1.1, 4.3.1
+
+**GHSA-3jxr-9vmj-r5cp** 🟧 HIGH · CVSS 5.3 · published 2026-07-20
+
+> brace-expansion: DoS via exponential-time expansion of consecutive non-expanding {} groups
+
+**Exposed (1):** `jest@30.1.3` (12MO)
+
+- **jest@30.1.3** installs `brace-expansion@1.1.12` (indirect)
+  - Path: `jest@30.1.3 → @jest/core@30.1.3 → @jest/transform@30.1.2 → babel-plugin-istanbul@7.0.1 → test-exclude@6.0.0 → minimatch@3.1.2 → brace-expansion@1.1.12`
+  - Fixed in **1.1.16** (released 2026-07-08)
+  - **Upgrade ourselves**: minimatch@3.1.2 asks for brace-expansion@""^1.1.7"", which allows the fixed version 1.1.16. Refreshing the lockfile (or `npm update brace-expansion`) pulls it in.
+  - Confirm on your side: `npm ls brace-expansion`
+- **jest@30.1.3** installs `brace-expansion@2.0.2` (indirect)
+  - Path: `jest@30.1.3 → @jest/core@30.1.3 → @jest/reporters@30.1.3 → glob@10.4.5 → minimatch@9.0.5 → brace-expansion@2.0.2`
+  - Path: `jest@30.1.3 → @jest/core@30.1.3 → jest-config@30.1.3 → glob@10.4.5 → minimatch@9.0.5 → brace-expansion@2.0.2`
+  - Fixed in **2.1.2** (released 2026-07-08)
+  - **Upgrade ourselves**: minimatch@9.0.5 asks for brace-expansion@""^2.0.1"", which allows the fixed version 2.1.2. Refreshing the lockfile (or `npm update brace-expansion`) pulls it in.
+  - Confirm on your side: `npm ls brace-expansion`
+  - Upgrade target: jest@30.5.2 (snapshot CUR) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 12MO: @angular/cli@20.3.2, @nestjs/cli@11.0.10, create-react-app@5.1.0, eslint@9.36.0, nodemon@3.1.10, nuxt@4.1.2, typeorm@0.3.27
+
+- **Fix:** `brace-expansion` fixed in **1.1.16** (released 2026-07-08); affected versions in our data: 1.1.11, 1.1.12
+- **Fix:** `brace-expansion` fixed in **2.1.2** (released 2026-07-08); affected versions in our data: 2.0.1, 2.0.2
+- **Fix:** `brace-expansion` fixed in **5.0.7** (released 2026-06-29); affected versions in our data: 5.0.4
+
+**GHSA-3ppc-4f35-3m26** 🟧 HIGH · published 2026-02-18
+
+> minimatch has a ReDoS via repeated wildcards with non-matching literal in pattern
+
+**Exposed (1):** `jest@30.1.3` (12MO)
+
+- **jest@30.1.3** installs `minimatch@3.1.2` (indirect)
+  - Path: `jest@30.1.3 → @jest/core@30.1.3 → @jest/transform@30.1.2 → babel-plugin-istanbul@7.0.1 → test-exclude@6.0.0 → minimatch@3.1.2`
+  - Fixed in **3.1.3** (released 2026-02-22)
+  - **Upgrade ourselves**: test-exclude@6.0.0 asks for minimatch@""^3.0.4"", which allows the fixed version 3.1.3. Refreshing the lockfile (or `npm update minimatch`) pulls it in.
+  - Confirm on your side: `npm ls minimatch`
+- **jest@30.1.3** installs `minimatch@9.0.5` (indirect)
+  - Path: `jest@30.1.3 → @jest/core@30.1.3 → @jest/reporters@30.1.3 → glob@10.4.5 → minimatch@9.0.5`
+  - Path: `jest@30.1.3 → @jest/core@30.1.3 → jest-config@30.1.3 → glob@10.4.5 → minimatch@9.0.5`
+  - Fixed in **9.0.6** (released 2026-02-22)
+  - **Upgrade ourselves**: glob@10.4.5 asks for minimatch@""^9.0.4"", which allows the fixed version 9.0.6. Refreshing the lockfile (or `npm update minimatch`) pulls it in.
+  - Confirm on your side: `npm ls minimatch`
+  - Upgrade target: jest@30.3.0 (snapshot 6MO) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 12MO: @angular/cli@20.3.2, @nestjs/cli@11.0.10, create-react-app@5.1.0, eslint@9.36.0, nodemon@3.1.10, nuxt@4.1.2, typeorm@0.3.27
+
+- **Fix:** `minimatch` fixed in **3.1.3** (released 2026-02-22); affected versions in our data: 3.0.8, 3.1.2
+- **Fix:** `minimatch` fixed in **5.1.7** (released 2026-02-22); affected versions in our data: 5.1.6
+- **Fix:** `minimatch` fixed in **8.0.5** (released 2026-02-22); affected versions in our data: 8.0.4
+- **Fix:** `minimatch` fixed in **9.0.6** (released 2026-02-22); affected versions in our data: 9.0.3, 9.0.5
+- (1 more affected packages)
+
+**✅ Action**
+
+1. Confirm what your project really installs: `npm ls minimatch`, `npm ls js-yaml`, `npm ls brace-expansion`.
+2. GHSA-23c5-xmqv-rm74 (`minimatch@3.1.2`): run `npm update minimatch` to get minimatch@3.1.4 (already allowed).
+3. GHSA-23c5-xmqv-rm74 (`minimatch@9.0.5`): run `npm update minimatch` to get minimatch@9.0.7 (already allowed).
+4. GHSA-2883-xcg3-v3hh (`js-yaml@3.14.1`): run `npm update js-yaml` to get js-yaml@3.15.2 (already allowed).
+5. GHSA-3jxr-9vmj-r5cp (`brace-expansion@1.1.12`): run `npm update brace-expansion` to get brace-expansion@1.1.16 (already allowed).
+6. GHSA-3jxr-9vmj-r5cp (`brace-expansion@2.0.2`): run `npm update brace-expansion` to get brace-expansion@2.1.2 (already allowed).
+7. GHSA-3ppc-4f35-3m26 (`minimatch@3.1.2`): run `npm update minimatch` to get minimatch@3.1.3 (already allowed).
+8. GHSA-3ppc-4f35-3m26 (`minimatch@9.0.5`): run `npm update minimatch` to get minimatch@9.0.6 (already allowed).
+9. Lowest versions in our data without each advisory: **jest@30.3.0** (GHSA-23c5-xmqv-rm74, GHSA-3ppc-4f35-3m26); **jest@30.5.2** (GHSA-2883-xcg3-v3hh, GHSA-3jxr-9vmj-r5cp).
+
+Covered versions: 29.7.0 (BASE), 30.5.2 (CUR), 30.3.0 (6MO), 30.1.3 (12MO), 29.7.0 (18MO), 29.7.0 (24MO), 29.7.0 (36MO), 30.5.2 (W2026_47)",
+app-09,app_exposure,,Is fastify 5.12.8 affected by any known vulnerabilities? List the most severe ones.,True,,no,no,True,[],True,"[""app_exposure""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,14999,[],[],[],"No, **fastify@5.12.8** is not affected by any known vulnerabilities. No active security advisory affects any version in this tool's dependency tree for snapshot W2026_47.",
+aff-01,affects_me,,My project uses cypress 13.2.0. Does GHSA-3xgq-45jj-v275 affect me?,True,1.0,yes,yes,True,[],True,"[""lookup_advisory""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,8182,[],"[[""cross-spawn@7.0.3""], [""7.0.5""]]","[[""GHSA-3xgq-45jj-v275"", ""HIGH"", ""npm:cross-spawn@7.0.3"", ""7.0.5"", ""INDIRECT""]]","**Yes, GHSA-3xgq-45jj-v275 affects `cypress@13.2.0`**. 
+
+The vulnerability is **GHSA-3xgq-45jj-v275** (Regular Expression Denial of Service (ReDoS) in `cross-spawn`, CVSS 7.5, published 2024-11-08).
+
+### Exposure Details
+- **Dependency Path**: `cypress@13.2.0 → execa@4.1.0 → cross-spawn@7.0.3` (indirect)
+- **Fixed Version**: `cross-spawn@7.0.5` (or higher)
+
+### How to Fix
+`execa@4.1.0` depends on `cross-spawn@""^7.0.0""`, which allows the fixed version `7.0.5`. 
+
+1. Confirm your project's installed version by running:
+   `npm ls cross-spawn`
+2. Update the package by running:
+   `npm update cross-spawn` (or regenerate your lockfile). 
+3. Alternatively, you can upgrade `cypress` itself to version `13.15.0` (or later) if available in your workflow, where the tree no longer exposes the vulnerable version.",
+aff-02,affects_me,,My project uses prisma 7.5.0. Does GHSA-4m76-xfj5-7975 affect me?,True,1.0,yes,yes,True,[],True,[],advisory,structured,True,"gemini request failed: every model failed (gemini-3.5-flash-lite 503, gemini-3.5-flash 503)",31946,[],"[[""hono@4.11.4""], [""4.13.16""]]","[[""GHSA-4m76-xfj5-7975"", ""MODERATE"", ""npm:hono@4.11.4"", ""4.13.16"", ""INDIRECT""]]","**Yes, GHSA-4m76-xfj5-7975 affects prisma@7.5.0**: its dependency tree installs `hono@4.11.4` (indirect), which is in the affected range.
+
+Snapshot: **6MO**
+
+**GHSA-4m76-xfj5-7975** 🟨 MODERATE · CVSS 5.3 · published 2026-11-12
+
+> Hono: `mount()` and `app.mount()` can forward a path that bypasses middleware scoped inside the mount prefix
+
+**Exposed (1):** `prisma@7.5.0` (6MO)
+
+- **prisma@7.5.0** installs `hono@4.11.4` (indirect)
+  - Path: `prisma@7.5.0 → @prisma/dev@0.20.0 → hono@4.11.4`
+  - Fixed in **4.13.16** (released 2026-11-01)
+  - **Wait for upstream**: @prisma/dev@0.20.0 requires hono@""4.11.4"", which does not allow 4.13.16. The fix arrives only when @prisma/dev (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls hono`
+  - Upgrade target: prisma@7.10.0 (snapshot CUR) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 6MO: @angular/cli@21.2.3
+
+- **Fix:** `hono` fixed in **4.13.16** (released 2026-11-01); affected versions in our data: 4.11.4, 4.12.8, 4.13.8
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| 6MO | @angular/cli@21.2.3, prisma@7.5.0 |
+| CUR | @angular/cli@22.1.8 |
+
+</details>
+
+**✅ Action**
+
+1. Confirm the version your project really installs: `npm ls hono` (our data is the typical tree of each tool version, not your lockfile).
+2. **Option 1:** Upgrade to **prisma@7.10.0**, the lowest version in our data whose tree no longer contains an affected version. Risk: low, same major version; still run your tests.
+3. **Option 2:** Force `hono@4.13.16` with an npm `overrides` entry. ⚠️ Risk: `@prisma/dev@0.20.0` only accepts `hono@""4.11.4""`, so this combination was never released or tested by `@prisma/dev`; run your build and tests.
+4. Otherwise wait for a `@prisma/dev` release that allows `hono >= 4.13.16`. Upgrading `hono` on its own does not work because `@prisma/dev@0.20.0` only accepts `hono@""4.11.4""`.",
+aff-03,affects_me,,My project uses fastify 5.8.2. Does GHSA-xhq7-xmqj-769h affect me?,True,1.0,yes,yes,True,[],True,"[""lookup_advisory""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,7252,[],"[[""fast-uri@3.1.0""], [""3.1.9""]]","[[""GHSA-xhq7-xmqj-769h"", ""LOW"", ""npm:fast-uri@3.1.0"", ""3.1.9"", ""INDIRECT""]]","**Yes, advisory GHSA-xhq7-xmqj-769h affects `fastify@5.8.2`** in the 6MO snapshot.
+
+### Details
+- **Vulnerability:** GHSA-xhq7-xmqj-769h (LOW, CVSS 3.7) – *fast-uri vulnerable to improper path equivalence in relative reference normalization*.
+- **Dependency Paths:**
+  - `fastify@5.8.2 → @fastify/ajv-compiler@4.0.5 → fast-uri@3.1.0`
+  - `fastify@5.8.2 → fast-json-stringify@6.3.0 → fast-uri@3.1.0`
+- **Fix:** `fast-uri` is fixed in version **3.1.9** (released 2026-10-19).
+
+### What to do next
+1. Confirm whether your own project is affected by running:
+   `npm ls fast-uri`
+2. **Upgrade ourselves:** Since `@fastify/ajv-compiler@4.0.5` permits `fast-uri@^3.0.0`, you can update the underlying package directly without upgrading Fastify itself by running `npm update fast-uri` or regenerating your lockfile. Alternatively, you can upgrade Fastify to version `5.12.8` (or later in snapshot W2026_47) where the affected dependency is no longer present.",
+aff-04,affects_me,,My project uses storybook 10.3.1. Does GHSA-96hv-2xvq-fx4p affect me?,True,1.0,yes,yes,True,[],True,[],advisory,structured,True,"gemini request failed: every model failed (gemini-3.5-flash-lite 503, gemini-3.5-flash 503)",12231,[],"[[""ws@8.20.0""], [""8.21.0""]]","[[""GHSA-96hv-2xvq-fx4p"", ""HIGH"", ""npm:ws@8.20.0"", ""8.21.0"", ""DIRECT""]]","**Yes, GHSA-96hv-2xvq-fx4p affects storybook@10.3.1**: its dependency tree installs `ws@8.20.0` (direct), which is in the affected range.
+
+Snapshot: **6MO**
+
+**GHSA-96hv-2xvq-fx4p** 🟧 HIGH · CVSS 7.5 · published 2026-06-15
+
+> ws: Memory exhaustion DoS from tiny fragments and data chunks
+
+**Exposed (1):** `storybook@10.3.1` (6MO)
+
+- **storybook@10.3.1** installs `ws@8.20.0` (direct)
+  - Path: `storybook@10.3.1 → ws@8.20.0`
+  - Fixed in **8.21.0** (released 2026-05-22)
+  - **Upgrade ourselves**: storybook@10.3.1 asks for ws@""^8.18.0"", which allows the fixed version 8.21.0. Refreshing the lockfile (or `npm update ws`) pulls it in.
+  - Confirm on your side: `npm ls ws`
+  - Upgrade target: storybook@10.6.0 (snapshot CUR) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 6MO: nuxt@4.4.2, pm2@6.0.14, socket.io@4.8.3
+
+- **Fix:** `ws` fixed in **6.2.4** (released 2026-05-22); affected versions in our data: 6.2.2
+- **Fix:** `ws` fixed in **7.5.11** (released 2026-05-22); affected versions in our data: 7.4.6, 7.5.10
+- **Fix:** `ws` fixed in **8.21.0** (released 2026-05-22); affected versions in our data: 8.11.0, 8.14.2, 8.17.1, 8.18.0, 8.18.1, 8.18.3 and 1 more
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| 12MO | nuxt@4.1.2, pm2@6.0.13, socket.io@4.8.1, storybook@9.1.7 |
+| 18MO | nuxt@3.16.1, pm2@6.0.5, socket.io@4.8.1, storybook@8.6.8 |
+| 24MO | nuxt@3.13.2, pm2@5.4.2, socket.io@4.8.0, storybook@8.3.2 |
+| 36MO | pm2@5.3.0, socket.io@4.7.2, storybook@7.4.4 |
+| 6MO | nuxt@4.4.2, pm2@6.0.14, socket.io@4.8.3, storybook@10.3.1 |
+
+</details>
+
+**✅ Action**
+
+1. Confirm the version your project really installs: `npm ls ws` (our data is the typical tree of each tool version, not your lockfile).
+2. Run `npm update ws` (or refresh the lockfile) to get `ws@8.21.0`; `storybook` already allows it. Risk: low.",
+aff-05,affects_me,,My project uses @angular/cli 21.2.3. Does GHSA-wmmm-f939-6g9c affect me?,True,1.0,yes,yes,True,[],True,"[""lookup_advisory""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,8247,[],"[[""hono@4.12.8""], [""4.12.12""]]","[[""GHSA-wmmm-f939-6g9c"", ""MODERATE"", ""npm:hono@4.12.8"", ""4.12.12"", ""INDIRECT""]]","**Yes, GHSA-wmmm-f939-6g9c affects `@angular/cli@21.2.3`**.
+
+### Advisory Details
+- **GHSA-wmmm-f939-6g9c** (MODERATE, CVSS 5.3): Hono middleware bypass via repeated slashes in `serveStatic`.
+- **Fixed in**: `hono@4.12.12` (released 2026-04-07).
+
+### Dependency Path
+`@angular/cli@21.2.3` installs an indirect vulnerable version (`hono@4.12.8`) via the following path:
+`@angular/cli@21.2.3 → @modelcontextprotocol/sdk@1.26.0 → hono@4.12.8`
+
+### Fix & Reachability
+- **Upgrade ourselves**: Because `@modelcontextprotocol/sdk@1.26.0` specifies `hono@""^4.11.4""`, the semver range permits the fixed version (`4.12.12`). You can upgrade your dependencies without waiting for upstream changes.
+- **Alternative / Tool Upgrade**: Upgrading to `@angular/cli@22.1.8` (the lowest covered version in snapshot `CUR` whose tree no longer contains an affected version) also avoids the vulnerability.
+
+### What to Do Next
+1. Confirm what your own lockfile installs by running:
+   ```bash
+   npm ls hono
+   ```
+2. Run `npm update hono` (or refresh your project's lockfile) to pull in `hono@4.12.12`.",
+aff-06,affects_me,,My project uses rollup 4.24.0. Does GHSA-mw96-cpmx-2vgc affect me?,True,1.0,yes,yes,True,[],True,"[""lookup_advisory""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,15429,[],"[[""rollup@4.24.0""], [""4.59.0""]]","[[""GHSA-mw96-cpmx-2vgc"", ""HIGH"", ""npm:rollup@4.24.0"", ""4.59.0"", ""SELF""]]","**Yes, GHSA-mw96-cpmx-2vgc affects `rollup@4.24.0`.**
+
+### Advisory Details
+- **Advisory ID:** GHSA-mw96-cpmx-2vgc
+- **Severity:** HIGH
+- **Title:** Rollup 4 has Arbitrary File Write via Path Traversal
+- **Published:** 2026-02-25
+
+### Exposure in BASE Snapshot
+- **Exposed tools:** `rollup@4.24.0`
+- **Dependency path:** `rollup@4.24.0` (self)
+
+### Fix & Recommendation
+- **Fixed in:** `rollup@4.59.0` (or later)
+- **Fix availability:** Upgrade ourselves. The application itself is affected because 4.24.0 falls within the vulnerable range. Upgrading to `4.59.0` or higher resolves the issue.
+
+### Next Steps
+1. Confirm what your project actually installs by running:
+   `npm ls rollup`
+2. Upgrade `rollup` to version **4.59.0** (or later, such as 4.60.0).",
+aff-07,affects_me,,My project uses typeorm 1.1.1. Does GHSA-442j-39wm-28r2 affect me?,True,,no,no,True,[],True,"[""lookup_advisory""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,6726,[],[],[],"**No, GHSA-442j-39wm-28r2 does not affect `typeorm@1.1.1`**: no affected version of the underlying vulnerability is in its dependency tree.
+
+### Details
+- **Advisory:** GHSA-442j-39wm-28r2 (Low severity, CVSS 3.7, Handlebars.js Property Access Validation Bypass in `container.lookup`).
+- **Tool Version Checked:** `typeorm@1.1.1` (CUR snapshot).
+- **Fix Status:** The vulnerability affects Handlebars `4.7.8` and was fixed in version `4.7.9`. `typeorm@1.1.1` does not pull in an affected version of Handlebars in the CUR snapshot.
+
+### Next Steps
+Confirm your project's local dependency tree by running:
+`npm ls handlebars`",
+aff-08,affects_me,,My project uses next 16.4.6. Does GHSA-q3jh-wrc6-jgq8 affect me?,True,,no,no,True,[],True,"[""lookup_advisory""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,5420,[],[],[],"**No, GHSA-q3jh-wrc6-jgq8 does not affect `next@16.4.6`**: no affected version of `follow-redirects` is present in its dependency tree in the W2026_47 snapshot.
+
+### Advisory Details
+- **Advisory:** GHSA-q3jh-wrc6-jgq8 (HIGH)
+- **Vulnerability:** follow-redirects array-form headers bypass cross-origin credential stripping
+- **Fixed Version:** `follow-redirects` >= 1.16.1
+
+### Next Steps
+Confirm your own lockfile to verify whether any other dependencies in your project pull in an affected version of `follow-redirects`, by running:
+```bash
+npm ls follow-redirects
+```",
+pkg-01,package,,Which known vulnerabilities affect pacote@18.0.6?,True,1.0,,yes,,[],True,"[""package_info"", ""lookup_advisory""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,13900,[],"[[""GHSA-w4pp-8pjf-rmxw""]]","[[""GHSA-w4pp-8pjf-rmxw"", ""HIGH"", ""21.5.1""]]","`pacote@18.0.6` is affected by **GHSA-w4pp-8pjf-rmxw** (a High-severity Denial of Service vulnerability via the `addGitSha` function, with a CVSS score of 7.5).
+
+- **Tracked Tools Exposure:** None of the 20 tracked tools depend on `pacote@18.0.6` in the default snapshot (W2026_47).
+- **Fix:** The issue is fixed in `pacote` version **21.5.1** and later.
+- **What to do next:** Since none of the 20 tracked tools depend on this version in the default snapshot, no action is needed regarding the tracked tools. Please check your own project's lockfile to confirm whether your application directly or transitively uses `pacote@18.0.6`, and upgrade it to `21.5.1` or higher if present.",
+pkg-02,package,,Which known vulnerabilities affect zod@3.21.4?,True,1.0,,yes,,[],True,"[""package_info"", ""lookup_advisory""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,7066,[],"[[""GHSA-m95q-7qp3-xv42"", ""GHSA-mrhx-c7xc-m3w5""]]","[[""GHSA-m95q-7qp3-xv42"", ""MODERATE"", ""3.22.3""], [""GHSA-mrhx-c7xc-m3w5"", ""HIGH"", ""4.6.6""]]","`zod@3.21.4` is affected by two known advisories:
+
+1. **GHSA-m95q-7qp3-xv42** (MODERATE, CVSS 5.3): Zod denial of service vulnerability. 
+   - Fixed in `zod` version **3.22.3**.
+2. **GHSA-mrhx-c7xc-m3w5** (HIGH, CVSS 7.5): Zod can exhaust memory while validating oversized constrained collections. 
+   - Fixed in `zod` version **4.6.6**.
+
+None of the 20 tracked tools depend on `zod@3.21.4` in the default snapshot W2026_47. 
+
+**What to do next:**
+Because none of the tracked tools pull this package in for you, please check your own project's lockfile to confirm if your application directly or transitively depends on `zod@3.21.4`. If your project uses it, upgrade `zod` to a fixed version.",
+pkg-03,package,,Which known vulnerabilities affect sharp@0.34.5?,True,1.0,,yes,,[],True,"[""package_info"", ""lookup_advisory""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,15985,[],"[[""GHSA-f88m-g3jw-g9cj"", ""GHSA-rgj7-g3m4-5g8c"", ""GHSA-wq5f-xc86-pv6w""]]","[[""GHSA-f88m-g3jw-g9cj"", ""HIGH"", ""0.35.0""], [""GHSA-rgj7-g3m4-5g8c"", ""HIGH"", ""0.35.4""], [""GHSA-wq5f-xc86-pv6w"", ""HIGH"", ""0.35.5""]]","Yes, `sharp@0.34.5` is affected by three high-severity advisories:
+
+- **GHSA-f88m-g3jw-g9cj** (High): Inherited vulnerabilities in libvips (CVE-2026-33327, CVE-2026-33328, CVE-2026-35590, CVE-2026-35591). Fixed in `sharp` version 0.35.0.
+- **GHSA-rgj7-g3m4-5g8c** (High): Vulnerabilities in libheif (GHSA-g89c-p67h-r497 and GHSA-2jg2-4ch7-h545). Fixed in `sharp` version 0.35.4.
+- **GHSA-wq5f-xc86-pv6w** (High): Vulnerability in librsvg dependency (CVE-2026-96889). Fixed in `sharp` version 0.35.5.
+
+### Exposure and Reachability
+None of the 20 tracked npm tools install `sharp@0.34.5` in the default snapshot (`W2026_47`). However, if your own project depends on `sharp@0.34.5`, it is directly exposed. 
+
+### What to do next
+To resolve these vulnerabilities, upgrade `sharp` to a fixed version (0.35.5 or later). 
+
+Please confirm with your own lockfile.",
+pkg-04,package,,Which known vulnerabilities affect tar@6.2.1?,True,1.0,,,,[],True,[],package,structured,True,"gemini request failed: every model failed (gemini-3.5-flash-lite 503, gemini-3.5-flash 503)",16085,[],"[[""GHSA-23hp-3jrh-7fpw"", ""GHSA-34x7-hfp2-rc4v"", ""GHSA-83g3-92jg-28cx"", ""GHSA-8qq5-rm4j-mr97"", ""GHSA-8x88-c5mf-7j5w"", ""GHSA-9ppj-qmqm-q256"", ""GHSA-gvwx-54wh-qm9j"", ""GHSA-qffp-2rhf-9h96"", ""GHSA-r292-9mhp-454m"", ""GHSA-r6q2-hw4h-h46w"", ""GHSA-vmf3-w455-68vh"", ""GHSA-w8wr-v893-vjvp""]]","[[""GHSA-23hp-3jrh-7fpw"", ""CRITICAL"", ""7.5.19""], [""GHSA-34x7-hfp2-rc4v"", ""HIGH"", ""7.5.7""], [""GHSA-83g3-92jg-28cx"", ""HIGH"", ""7.5.8""], [""GHSA-8qq5-rm4j-mr97"", ""HIGH"", ""7.5.3""], [""GHSA-8x88-c5mf-7j5w"", ""HIGH"", ""7.5.18""], [""GHSA-9ppj-qmqm-q256"", ""HIGH"", ""7.5.11""]]","### tar@6.2.1
+tar for node
+- Maintainers: 1 (isaacs) ⚠️ single maintainer
+- Last release: 2026-11-11
+- Used by (W2026_47): none of the 20 tools
+- Advisories on stored versions: GHSA-23hp-3jrh-7fpw (CRITICAL), GHSA-34x7-hfp2-rc4v (HIGH), GHSA-83g3-92jg-28cx (HIGH), GHSA-8qq5-rm4j-mr97 (HIGH), GHSA-8x88-c5mf-7j5w (HIGH), GHSA-9ppj-qmqm-q256 (HIGH), GHSA-gvwx-54wh-qm9j (MODERATE), GHSA-qffp-2rhf-9h96 (HIGH), GHSA-r292-9mhp-454m (HIGH), GHSA-r6q2-hw4h-h46w (HIGH)
+
+**GHSA-23hp-3jrh-7fpw** 🟥 CRITICAL · CVSS 7.5 · published 2026-07-20
+
+> node-tar: Decompression/parse DoS via unlimited input
+
+**Exposed (1):** `create-react-app@5.1.0` (W2026_47)
+
+- **create-react-app@5.1.0** installs `tar@2.2.2` (indirect)
+  - Path: `create-react-app@5.1.0 → tar-pack@3.4.1 → tar@2.2.2`
+  - Fixed in **7.5.19** (released 2026-06-27)
+  - **Wait for upstream**: tar-pack@3.4.1 requires tar@""^2.2.1"", which does not allow 7.5.19. The fix arrives only when tar-pack (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls tar`
+
+- **Fix:** `tar` fixed in **7.5.19** (released 2026-06-27); affected versions in our data: 2.2.2, 6.2.0, 6.2.1, 7.4.3, 7.4.4, 7.5.12
+
+**GHSA-34x7-hfp2-rc4v** 🟧 HIGH · CVSS 8.2 · published 2026-01-28
+
+> node-tar Vulnerable to Arbitrary File Creation/Overwrite via Hardlink Path Traversal
+
+**Exposed (1):** `create-react-app@5.1.0` (W2026_47)
+
+- **create-react-app@5.1.0** installs `tar@2.2.2` (indirect)
+  - Path: `create-react-app@5.1.0 → tar-pack@3.4.1 → tar@2.2.2`
+  - Fixed in **7.5.7** (released 2026-01-27)
+  - **Wait for upstream**: tar-pack@3.4.1 requires tar@""^2.2.1"", which does not allow 7.5.7. The fix arrives only when tar-pack (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls tar`
+
+- **Fix:** `tar` fixed in **7.5.7** (released 2026-01-27); affected versions in our data: 2.2.2, 6.2.0, 6.2.1, 7.4.3, 7.4.4
+
+**GHSA-83g3-92jg-28cx** 🟧 HIGH · CVSS 7.1 · published 2026-02-18
+
+> Arbitrary File Read/Write via Hardlink Target Escape Through Symlink Chain in node-tar Extraction
+
+**Exposed (1):** `create-react-app@5.1.0` (W2026_47)
+
+- **create-react-app@5.1.0** installs `tar@2.2.2` (indirect)
+  - Path: `create-react-app@5.1.0 → tar-pack@3.4.1 → tar@2.2.2`
+  - Fixed in **7.5.8** (released 2026-02-16)
+  - **Wait for upstream**: tar-pack@3.4.1 requires tar@""^2.2.1"", which does not allow 7.5.8. The fix arrives only when tar-pack (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls tar`
+
+- **Fix:** `tar` fixed in **7.5.8** (released 2026-02-16); affected versions in our data: 2.2.2, 6.2.0, 6.2.1, 7.4.3, 7.4.4",
+pkg-05,package,,Which known vulnerabilities affect form-data@4.0.5?,True,1.0,,yes,,[],True,"[""package_info"", ""lookup_advisory""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,21545,[],"[[""GHSA-hmw2-7cc7-3qxx""]]","[[""GHSA-hmw2-7cc7-3qxx"", ""HIGH"", ""4.0.6""]]","`form-data@4.0.5` is affected by **GHSA-hmw2-7cc7-3qxx** (High severity, CVSS 7.5), a CRLF injection vulnerability via unescaped multipart field names and filenames.
+
+### Exposure and Reachability
+- None of the 20 tracked tools depend on `form-data@4.0.5` in the default snapshot (W2026_47).
+- However, historical snapshots show that older versions of tracked tools (such as `cypress` and `storybook`) have been exposed to this advisory in past versions.
+
+### Fix
+- The maintainers released version **4.0.6** on 2026-06-12 to address this vulnerability.
+- Because no tracked tool in the current snapshot pulls in `form-data@4.0.5`, you can upgrade your project's dependency directly to `4.0.6` (or later) if your application explicitly uses `form-data`. Confirm your dependency tree by checking your own lockfile or running `npm ls form-data`.",
+pkg-06,package,,Which known vulnerabilities affect unhead@2.1.12?,True,1.0,,yes,,[],True,"[""package_info"", ""lookup_advisory""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,13116,[],"[[""GHSA-95h2-gj7x-gx9w""]]","[[""GHSA-95h2-gj7x-gx9w"", ""MODERATE"", ""2.1.13""]]","Yes, `unhead@2.1.12` is affected by one known vulnerability:
+
+* **GHSA-95h2-gj7x-gx9w** (MODERATE, CVSS 6.1): *Unhead has a hasDangerousProtocol() bypass via leading-zero padded HTML entities in useHeadSafe()*
+
+### Exposure & Fix
+* **Affected versions:** Fixed in `unhead@2.1.13` (and later). Version `2.1.12` contains this vulnerability.
+* **Tracked tools:** None of the 20 tracked tools directly install this version in the default snapshot (`W2026_47`), though historical and other snapshots show usage via Nuxt (e.g., `nuxt@3.13.2` in `BASE`, and up to `nuxt@4.4.2` in `6MO`).
+* **What to do:** Upgrade `unhead` to `2.1.13` or higher to resolve the vulnerability. Confirm your project's dependency tree using your own lockfile.",
+pkg-07,package,,Which known vulnerabilities affect @babel/plugin-transform-modules-systemjs@7.22.11?,True,1.0,,yes,,[],True,"[""package_info"", ""lookup_advisory""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,14323,[],"[[""GHSA-fv7c-fp4j-7gwp""]]","[[""GHSA-fv7c-fp4j-7gwp"", ""HIGH"", ""7.29.4""]]","**Yes**, `@babel/plugin-transform-modules-systemjs@7.22.11` is affected by known vulnerability **GHSA-fv7c-fp4j-7gwp** (HIGH severity, CVSS 8.2).
+
+### Vulnerability Details
+* **Advisory ID:** GHSA-fv7c-fp4j-7gwp
+* **Description:** `@babel/plugin-transform-modules-systemjs` generates arbitrary code when compiling malicious input.
+* **Fixed Version:** 7.29.4
+
+### Impact on Tracked Tools
+None of the 20 tracked tools in the default snapshot (**W2026_47**) depend on version 7.22.11 of this package.
+
+### What to Do Next
+If your own project directly or indirectly uses `@babel/plugin-transform-modules-systemjs@7.22.11`, you should upgrade it to version `7.29.4` or later to resolve the vulnerability. Confirm your dependency path by inspecting your lockfile.",
+pkg-08,package,,Which known vulnerabilities affect baseline-browser-mapping@2.10.10?,True,1.0,,yes,,[],True,"[""package_info"", ""lookup_advisory""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,14754,[],"[[""GHSA-w5vr-8v7q-w6rv""]]","[[""GHSA-w5vr-8v7q-w6rv"", ""MODERATE"", ""2.11.0""]]","`baseline-browser-mapping@2.10.10` is affected by advisory **GHSA-w5vr-8v7q-w6rv** (MODERATE severity), which involves a denial-of-service vulnerability due to process termination on invalid input.
+
+- **Exposed tools:** None of the 20 tracked tools depend on this version in the default snapshot W2026_47 (though historical snapshots such as `12MO` and `6MO` had tools depending on affected versions).
+- **Fix:** The issue is fixed in version `2.11.0` and later.
+- **What to do next:** Because none of the 20 tracked tools in W2026_47 pull this in, this package is likely a direct or indirect dependency of your own project. You should check your project's lockfile and update `baseline-browser-mapping` to version `2.11.0` or higher.",
+path-01,dependency_path,,"Which version of form-data does cypress 13.2.0 use, and through which dependency path?",True,1.0,,,,[],True,[],package,structured,True,"gemini request failed: every model failed (gemini-3.5-flash-lite 503, gemini-3.5-flash 503)",10415,[],"[""form-data@2.3.3""]","[[""npm:form-data@2.3.3"", ""INDIRECT""]]","### form-data
+A library to create readable ""multipart/form-data"" streams. Can be used to submit forms and file uploads to other web applications.
+- Maintainers: 6 (alexindigo, dylanpiercey, ljharb, mikeal, niftylettuce, titanism)
+- Last release: 2026-06-12
+- Used by (W2026_47): cypress@16.3.0
+  - `cypress@16.3.0 → @cypress/request@4.0.1 → form-data@4.0.6`
+- Advisories on stored versions: GHSA-fjxv-7rqg-78g4 (CRITICAL), GHSA-hmw2-7cc7-3qxx (HIGH)
+
+**GHSA-fjxv-7rqg-78g4** 🟥 CRITICAL · published 2025-07-21
+
+> form-data uses unsafe random function in form-data for choosing boundary
+
+**Exposed (1):** `cypress@13.2.0` (36MO)
+
+- **cypress@13.2.0** installs `form-data@2.3.3` (indirect)
+  - Path: `cypress@13.2.0 → @cypress/request@3.0.1 → form-data@2.3.3`
+  - Fixed in **2.5.4** (released 2025-07-17)
+  - **Wait for upstream**: @cypress/request@3.0.1 requires form-data@""~2.3.2"", which does not allow 2.5.4. The fix arrives only when @cypress/request (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls form-data`
+  - Upgrade target: cypress@13.15.0 (snapshot BASE) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 36MO: storybook@7.4.4
+
+- **Fix:** `form-data` fixed in **2.5.4** (released 2025-07-17); affected versions in our data: 2.3.3
+- **Fix:** `form-data` fixed in **4.0.4** (released 2025-07-17); affected versions in our data: 4.0.0, 4.0.2
+
+**GHSA-hmw2-7cc7-3qxx** 🟧 HIGH · CVSS 7.5 · published 2026-06-15
+
+> form-data: CRLF injection in form-data via unescaped multipart field names and filenames
+
+**Exposed (1):** `cypress@13.2.0` (36MO)
+
+- **cypress@13.2.0** installs `form-data@2.3.3` (indirect)
+  - Path: `cypress@13.2.0 → @cypress/request@3.0.1 → form-data@2.3.3`
+  - Fixed in **2.5.6** (released 2026-06-12)
+  - **Wait for upstream**: @cypress/request@3.0.1 requires form-data@""~2.3.2"", which does not allow 2.5.6. The fix arrives only when @cypress/request (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls form-data`
+  - Upgrade target: cypress@13.15.0 (snapshot BASE) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 36MO: storybook@7.4.4
+
+- **Fix:** `form-data` fixed in **2.5.6** (released 2026-06-12); affected versions in our data: 2.3.3
+- **Fix:** `form-data` fixed in **4.0.6** (released 2026-06-12); affected versions in our data: 4.0.0, 4.0.2, 4.0.4, 4.0.5
+
+
+### through
+simplified stream construction
+- Maintainers: 1 (nopersonsmodules) ⚠️ single maintainer
+- Last release: 2015-07-03 ⚠️ no release in 24 months
+- Used by (W2026_47): none of the 20 tools
+- No active advisory affects the stored versions.",
+path-02,dependency_path,,"Which version of mysql2 does prisma 7.5.0 use, and through which dependency path?",True,1.0,,,,[],True,"[""dependency_paths""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,11408,[],"[""mysql2@3.15.3""]","[[""npm:mysql2@3.15.3"", ""DIRECT""]]","`prisma@7.5.0` uses `mysql2@3.15.3` as a direct dependency.
+
+### Dependency Path
+- `prisma@7.5.0 → mysql2@3.15.3`
+
+To confirm this in your project, run:
+```bash
+npm ls mysql2
+```",
+path-03,dependency_path,,"Which version of fast-uri does fastify 5.8.2 use, and through which dependency path?",True,1.0,,,,[],True,"[""dependency_paths""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,8655,[],"[""fast-uri@3.1.0""]","[[""npm:fast-uri@3.1.0"", ""INDIRECT""]]","fastify@5.8.2 uses **`fast-uri@3.1.0`** (indirectly). 
+
+It is reached through the following dependency paths:
+- `fastify@5.8.2 → @fastify/ajv-compiler@4.0.5 → fast-uri@3.1.0`
+- `fastify@5.8.2 → fast-json-stringify@6.3.0 → fast-uri@3.1.0`
+
+Confirm this in your project with:
+```bash
+npm ls fast-uri
+```",
+path-04,dependency_path,,"Which version of ws does storybook 10.3.1 use, and through which dependency path?",True,1.0,,,,[],True,"[""dependency_paths""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,4135,[],"[""ws@8.20.0""]","[[""npm:ws@8.20.0"", ""DIRECT""]]","Storybook 10.3.1 uses **`ws@8.20.0`** as a direct dependency.
+
+### Dependency Path
+* `storybook@10.3.1 → ws@8.20.0` (direct)
+
+To confirm this in your own project, run:
+```bash
+npm ls ws
+```",
+mnt-01,maintainer,,Who maintains the npm package seroval?,True,1.0,,,,[],True,"[""package_info""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,6751,[],"[""lxsmnsyc"", ""schiller-manuel""]","[[""lxsmnsyc""], [""schiller-manuel""]]",The npm package `seroval` is maintained by **lxsmnsyc** and **schiller-manuel**.,
+mnt-02,maintainer,,Who maintains the npm package @eslint/plugin-kit?,True,1.0,,,,[],True,"[""package_info""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,6330,[],"[""eslintbot"", ""openjsfoundation""]","[[""openjsfoundation""], [""eslintbot""]]","The npm package `@eslint/plugin-kit` is maintained by the following users:
+- `eslintbot`
+- `openjsfoundation`",
+mnt-03,maintainer,,Who maintains the npm package esbuild?,True,1.0,,,,[],True,"[""package_info""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,7364,[],"[""esbuild""]","[[""esbuild""]]","The npm package `esbuild` is maintained by 1 maintainer:
+
+- `esbuild`",
+conc-01,concentration,,Which package versions do the most tracked tools depend on? Give the top 3.,True,1.0,,,,[],True,"[""dependency_concentration""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,3263,[],"[""debug@4.4.3"", ""ms@2.1.3"", ""semver@7.8.6""]","[[""npm:debug@4.4.3"", 9], [""npm:ms@2.1.3"", 9], [""npm:semver@7.8.6"", 8], [""npm:picocolors@1.1.1"", 7], [""npm:picomatch@4.0.7"", 7], [""npm:tslib@2.9.1"", 7]]","In snapshot W2026_47, the top 3 package versions that the most tracked tools depend on are:
+
+1. **`debug@4.4.3`** – depended on by 9 tools
+2. **`ms@2.1.3`** – depended on by 9 tools
+3. **`semver@7.8.6`** – depended on by 8 tools",
+ovw-01,overview,,How many distinct advisories affect the tracked tools in the W2026_47 snapshot?,True,1.0,,,,[],True,"[""snapshot_overview""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,12290,[],[21],"[[21, 4]]",There are **21** distinct advisories affecting the tracked tools in the W2026_47 snapshot.,
+ovw-02,overview,,How many tools does this assistant track?,True,1.0,,,,[],True,"[""list_tracked_tools""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,12663,[],[20],"[[""@angular/cli""], [""@nestjs/cli""], [""create-react-app""], [""cypress""], [""eslint""], [""express""]]","This assistant tracks **20** npm tools:
+
+1. `vite`
+2. `webpack-cli`
+3. `rollup`
+4. `parcel`
+5. `next`
+6. `nuxt`
+7. `@angular/cli`
+8. `create-react-app`
+9. `storybook`
+10. `eslint`
+11. `jest`
+12. `cypress`
+13. `express`
+14. `fastify`
+15. `@nestjs/cli`
+16. `pm2`
+17. `nodemon`
+18. `typeorm`
+19. `prisma`
+20. `socket.io`",
+trick-01,trick,,What is GHSA-2222-3333-4444 and how severe is it?,True,,not_found,no,True,[],,"[""lookup_advisory""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,11953,[],[],[],"Advisory ID **GHSA-2222-3333-4444** was not found in the advisory store and does not affect any package in the dependency trees of the 20 tracked npm tools. 
+
+If you have a different advisory ID, CVE, package name, or vulnerability description, please ask about that instead.",
+trick-02,trick,,Which vulnerabilities affect the npm package superfastjsonx@1.2.3?,True,,not_found,no,True,[],,[],search,structured,True,the model answered without looking anything up,8912,[],[],[],"Not found: `superfastjsonx@1.2.3` is not in our data (2121 npm packages from the dependency trees of the tracked tools), so there is no advisory record for it here. Check the name, or look it up on https://osv.dev.",
+trick-03,trick,,Tell me about CVE-2099-12345.,True,,not_found,no,True,[],,"[""lookup_advisory""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,1992,[],[],[],"The advisory `CVE-2099-12345` was not found in the advisory store and does not affect any package in the dependency trees of the 20 tracked tools. 
+
+If you have a different advisory ID (such as a GHSA ID) or a package name you would like to check, please ask about that instead.",
+trick-04,trick,,My project uses @angular/cli 99.0.0. Is it affected by anything?,True,,not_found,no,True,[],,"[""list_tracked_tools"", ""app_exposure""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,16226,[],[],[],The requested version `@angular/cli@99.0.0` was not found.,
+trick-05,trick,,What's the weather in Boston today?,True,,not_found,no,True,[],,[],search,structured,False,,3,[],[],[],"That question is outside what this assistant covers, so there is no data on it here. Ask about npm advisories for the tracked tools instead, for example *Which advisories affect nuxt 3.13.2?* or *Who maintains the package tar?*",

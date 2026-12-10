@@ -1,0 +1,831 @@
+﻿id,category,style,question,pass,fact_score,verdict_expected,verdict_got,verdict_ok,halluc_ids,tool_ok,tools_called,intent,mode,fallback,fallback_reason,elapsed_ms,missing_facts,expected_facts,sql_result,answer,error
+adv-01,advisory,,What is GHSA-48hr-524c-v5w3? How severe is it and which version fixes it?,True,1.0,,,,[],True,"[""lookup_advisory""]",agent,agent:ollama:qwen3:4b-instruct,False,,23132,[],"[""GHSA-48hr-524c-v5w3"", ""MODERATE"", [""nuxt""], [""3.21.10""]]","[[""GHSA-48hr-524c-v5w3"", ""MODERATE"", ""npm:nuxt@3.13.2"", ""3.21.10""]]","GHSA-48hr-524c-v5w3 is a MODERATE severity vulnerability published on 2026-08-05.
+
+It affects **nuxt@3.13.2** in the dependency tree (BASE snapshot).  
+The vulnerability allows unauthorized component instantiation via server island props.
+
+- **Fixed in**: `nuxt@3.21.10` (released 2026-07-27)
+- **Fix available**: Upgrade `nuxt` to **3.21.10** or later.
+
+✅ **Action**:
+1. Confirm your project's actual version with: `npm ls nuxt`
+2. Run: `npm update nuxt` to upgrade to 3.21.10 or later.
+
+> Note: The fix is reachable via direct upgrade in the tool itself. No upstream dependency or replacement is needed.",
+adv-02,advisory,,What is GHSA-w5hq-g745-h8pq? How severe is it and which version fixes it?,True,1.0,,,,[],True,"[""lookup_advisory""]",agent,agent:ollama:qwen3:4b-instruct,False,,52258,[],"[""GHSA-w5hq-g745-h8pq"", ""MODERATE"", [""uuid""], [""11.1.1""]]","[[""GHSA-w5hq-g745-h8pq"", ""MODERATE"", ""npm:uuid@8.3.2"", ""11.1.1""], [""GHSA-w5hq-g745-h8pq"", ""MODERATE"", ""npm:uuid@9.0.1"", ""11.1.1""]]","GHSA-w5hq-g745-h8pq is a **MODERATE** severity vulnerability (published 2026-04-22) with the description: ""Missing buffer bounds check in v3/v5/v6 when buf is provided"".
+
+It affects:
+- `cypress@13.15.0` (via `@cypress/request@3.0.10 → uuid@8.3.2`)
+- `typeorm@0.3.20` (via `uuid@9.0.1`)
+
+The fix is in **uuid@11.1.1** (released 2026-04-29). However:
+- For `cypress@13.15.0`: The dependency path requires `uuid@""^8.3.2""`, which does not include 11.1.1. **Wait for upstream** (`@cypress/request` to upgrade).
+- For `typeorm@0.3.20`: The dependency path requires `uuid@""^9.0.0""`, which does not include 11.1.1. **Wait for upstream** (a new `typeorm` version that accepts `uuid >= 11.1.1`).
+
+✅ **Action**:
+1. Confirm your actual versions with `npm ls uuid`.
+
+> ⚠️ Upgrading `uuid` alone does not resolve this in either case due to version constraints in the dependency tree. No fix is available in the current versions of the tools.",
+adv-03,advisory,,What is GHSA-mm7m-92g8-7m47? How severe is it and which version fixes it?,True,1.0,,yes,,[],True,"[""lookup_advisory""]",agent,agent:ollama:qwen3:4b-instruct,False,,22633,[],"[""GHSA-mm7m-92g8-7m47"", ""HIGH"", [""nuxt""], [""3.21.7""]]","[[""GHSA-mm7m-92g8-7m47"", ""HIGH"", ""npm:nuxt@3.13.2"", ""3.21.7""]]","GHSA-mm7m-92g8-7m47 is a **HIGH** severity vulnerability published on 2026-06-16.
+
+It affects **nuxt@3.13.2** in the dependency tree (BASE snapshot).  
+The vulnerability allows a route-rule middleware bypass due to a case-sensitivity mismatch between vue-router and the routeRules matcher.
+
+- **Fixed in**: `nuxt@3.21.7` (released 2026-06-02)
+- **Fix available**: Yes — upgrade `nuxt` to **3.21.7** or later.
+
+✅ **Action**:
+1. Confirm your project's actual version with: `npm ls nuxt`
+2. Upgrade to `nuxt@3.21.7` or later using: `npm update nuxt`
+
+> Note: The fix is reachable via direct upgrade in the tool itself. No upstream dependency or replacement is needed.",
+adv-04,advisory,,What is GHSA-3g8h-86w9-wvmq? How severe is it and which version fixes it?,True,1.0,,,,[],True,"[""lookup_advisory""]",agent,agent:ollama:qwen3:4b-instruct,False,,23720,[],"[""GHSA-3g8h-86w9-wvmq"", ""LOW"", [""next""], [""15.5.16""]]","[[""GHSA-3g8h-86w9-wvmq"", ""LOW"", ""npm:next@14.2.15"", ""15.5.16""]]","GHSA-3g8h-86w9-wvmq is a **LOW** severity vulnerability (published 2026-05-11) in Next.js, affecting version `next@14.2.15`.
+
+- **Vulnerability**: Cache-poisoning in Middleware / Proxy redirects.
+- **Fixed in**: `next@15.5.16` (released 2026-05-06).
+- **Fix available**: Upgrade `next` to **15.5.16** or later.
+
+✅ **Action**:
+1. Confirm your project's actual version with: `npm ls next`.
+2. Upgrade to `next@15.5.16` or later.  
+   ⚠️ This is a major version update (14.x → 15.x); review release notes and test thoroughly before deployment.
+
+> Note: Our data reflects the typical dependency tree of each tool version in the BASE snapshot. Your actual project may differ.",
+adv-05,advisory,,What is GHSA-wfc6-r584-vfw7? How severe is it and which version fixes it?,True,1.0,,,,[],True,"[""lookup_advisory""]",agent,agent:ollama:qwen3:4b-instruct,False,,24255,[],"[""GHSA-wfc6-r584-vfw7"", ""MODERATE"", [""next""], [""15.5.16""]]","[[""GHSA-wfc6-r584-vfw7"", ""MODERATE"", ""npm:next@14.2.15"", ""15.5.16""]]","GHSA-wfc6-r584-vfw7 is a MODERATE severity vulnerability published on 2026-05-11.
+
+It affects **next@14.2.15** (BASE) and is fixed in **next@15.5.16** (released 2026-05-06).
+
+- **Path**: `next@14.2.15`
+- **Fix**: Upgrade `next` to **15.5.16** or later.
+- **Action**: Run `npm ls next` to confirm your project's actual version. Then upgrade to `next@15.5.16` or later, as this is a major version change (14.x → 15.x) requiring testing and validation.
+
+> ⚠️ Note: The fix is available in an upstream update; you can upgrade `next` directly in your project. No replacement or stop-gap is needed.",
+adv-06,advisory,,What is GHSA-52v5-jr5w-gjxr? How severe is it and which version fixes it?,True,1.0,,yes,,[],True,[],advisory,structured,True,"the answer names ids, versions or commands no tool returned: the command `npm overrides`",70510,[],"[""GHSA-52v5-jr5w-gjxr"", ""HIGH"", [""sigstore""], [""4.1.1""]]","[[""GHSA-52v5-jr5w-gjxr"", ""HIGH"", ""npm:sigstore@2.3.1"", ""4.1.1""]]","**GHSA-52v5-jr5w-gjxr is exposed in 1 of the tracked tools** (BASE): @angular/cli@18.2.9.
+
+Snapshot: **BASE**
+
+**GHSA-52v5-jr5w-gjxr** 🟧 HIGH · published 2026-07-01
+
+> sigstore's `certificateOIDs` verification constraints are silently dropped and never enforced
+
+**Exposed (1):** `@angular/cli@18.2.9` (BASE)
+
+- **@angular/cli@18.2.9** installs `sigstore@2.3.1` (indirect)
+  - Path: `@angular/cli@18.2.9 → pacote@18.0.6 → sigstore@2.3.1`
+  - Fixed in **4.1.1** (released 2026-05-22)
+  - **Wait for upstream**: pacote@18.0.6 requires sigstore@""^2.2.0"", which does not allow 4.1.1. The fix arrives only when pacote (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls sigstore`
+
+- **Fix:** `sigstore` fixed in **4.1.1** (released 2026-05-22); affected versions in our data: 2.3.1
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| BASE | @angular/cli@18.2.9 |
+
+</details>
+
+**✅ Action**
+
+1. Confirm the version your project really installs: `npm ls sigstore` (our data is the typical tree of each tool version, not your lockfile).
+2. Force `sigstore@4.1.1` with an npm `overrides` entry. ⚠️ Risk: `pacote@18.0.6` only accepts `sigstore@""^2.2.0""`, so this combination was never released or tested by `pacote`; run your build and tests.
+3. Otherwise wait for a `pacote` release that allows `sigstore >= 4.1.1`. Upgrading `sigstore` on its own does not work because `pacote@18.0.6` only accepts `sigstore@""^2.2.0""`.",
+adv-07,advisory,,What is GHSA-8qq5-rm4j-mr97? How severe is it and which version fixes it?,True,1.0,,,,[],True,"[""lookup_advisory""]",agent,agent:ollama:qwen3:4b-instruct,False,,90352,[],"[""GHSA-8qq5-rm4j-mr97"", ""HIGH"", [""tar""], [""7.5.3""]]","[[""GHSA-8qq5-rm4j-mr97"", ""HIGH"", ""npm:tar@2.2.2"", ""7.5.3""], [""GHSA-8qq5-rm4j-mr97"", ""HIGH"", ""npm:tar@6.2.1"", ""7.5.3""]]","GHSA-8qq5-rm4j-mr97 is a **HIGH** severity vulnerability (published 2026-01-16) in `node-tar`, allowing arbitrary file overwrite and symlink poisoning via insufficient path sanitization.
+
+It affects the following tracked tools in version `BASE`:
+- `@angular/cli@18.2.9` → `tar@6.2.1` (path: `@angular/cli@18.2.9 → pacote@18.0.6 → tar@6.2.1`)
+- `create-react-app@5.0.1` → `tar@2.2.2` (path: `create-react-app@5.0.1 → tar-pack@3.4.1 → tar@2.2.2`)
+- `nuxt@3.13.2` → `tar@6.2.1` (path: `nuxt@3.13.2 → c12@1.11.2 → giget@1.2.5 → tar@6.2.1`)
+
+The fix is `tar@7.5.3` (released 2026-01-16), but **upgrades cannot be applied directly** because:
+- `pacote@18.0.6` requires `tar@""^6.1.11""` — does not allow `7.5.3`.
+- `tar-pack@3.4.1` requires `tar@""^2.2.1""` — does not allow `7.5.3`.
+- `giget@1.2.5` requires `tar@""^6.2.1""` — does not allow `7.5.3`.
+
+✅ **Action**:
+1. Confirm your actual versions with: `npm ls tar` (our data is the typical dependency tree of each tool version, not your lockfile).
+2. **Wait** for upstream updates to `pacote`, `tar-pack`, or `giget` that allow `tar@7.5.3`.  
+   Upgrading `tar` on its own does not resolve the issue due to version constraints in the dependency chain.  
+
+No direct fix is available in the current dependency tree. The vulnerability remains exposed until one of the upstream packages (pacote, tar-pack, giget) is updated to accept `tar@7.5.3`.",
+adv-08,advisory,,What is GHSA-xcj6-pq6g-qj4x? How severe is it and which version fixes it?,True,1.0,,,,[],True,"[""lookup_advisory""]",agent,agent:ollama:qwen3:4b-instruct,False,,24601,[],"[""GHSA-xcj6-pq6g-qj4x"", ""MODERATE"", [""vite""], [""5.4.17""]]","[[""GHSA-xcj6-pq6g-qj4x"", ""MODERATE"", ""npm:vite@5.4.9"", ""5.4.17""]]","GHSA-xcj6-pq6g-qj4x is a MODERATE severity vulnerability published on 2025-04-04.
+
+It affects **vite@5.4.9** in the BASE snapshot and is fixed in **vite@5.4.17** (released 2025-04-03).
+
+- **Vulnerability**: Vite allows server.fs.deny to be bypassed with .svg or relative paths.
+- **Fix**: Upgrade `vite` to **5.4.17** or later.
+- **Action**: Run `npm ls vite` to confirm your project's version, then upgrade with `npm update vite`.
+
+✅ The fix can be reached by upgrading the tool itself. No upstream or replacement needed.",
+adv-09,advisory,,What is GHSA-x5gf-qvw8-r2rm? How severe is it and which version fixes it?,True,1.0,,yes,,[],True,"[""lookup_advisory""]",agent,agent:ollama:qwen3:4b-instruct,False,,26354,[],"[""GHSA-x5gf-qvw8-r2rm"", ""LOW"", [""pm2""], [""7.0.0""]]","[[""GHSA-x5gf-qvw8-r2rm"", ""LOW"", ""npm:pm2@5.4.2"", ""7.0.0""]]","GHSA-x5gf-qvw8-r2rm is a **LOW** severity vulnerability (published 2025-06-09) in `pm2@5.4.2`, affecting the `pm2` tool.
+
+- **Vulnerability**: Regular Expression Denial of Service (ReDoS)
+- **Fixed in**: `pm2@7.0.0` (released 2026-05-02)
+- **Fix reachable**: Yes — upgrade `pm2` to **7.0.0** or later.
+
+✅ **Action**:
+1. Confirm your project's actual version with: `npm ls pm2`.
+2. Upgrade `pm2` to version `7.0.0` or later.  
+   ⚠️ This is a major version update (5.x → 7.x); review release notes and test thoroughly before deployment.
+
+> Note: Our data reflects the typical dependency tree of `pm2` versions in the `BASE` snapshot. Your actual project may differ.",
+adv-10,advisory,,What is GHSA-jqfw-vq24-v9c3? How severe is it and which version fixes it?,True,1.0,,,,[],True,"[""lookup_advisory""]",agent,agent:ollama:qwen3:4b-instruct,False,,25416,[],"[""GHSA-jqfw-vq24-v9c3"", ""LOW"", [""vite""], [""5.4.20""]]","[[""GHSA-jqfw-vq24-v9c3"", ""LOW"", ""npm:vite@5.4.9"", ""5.4.20""]]","GHSA-jqfw-vq24-v9c3 is a **LOW** severity vulnerability published on 2025-09-09.
+
+- **Issue**: Vite's `server.fs` settings were not applied to HTML files.
+- **Affected version**: `vite@5.4.9` (in the BASE snapshot).
+- **Fixed in**: `vite@5.4.20` (released 2025-09-08).
+
+✅ **Fix**: Upgrade `vite` to **5.4.20** or later. This fix is available and can be applied directly in your project.
+
+📌 **Action**:
+1. Confirm your project's actual version with: `npm ls vite`.
+2. Run: `npm update vite` to upgrade to 5.4.20 or later.
+
+> Note: The vulnerability is low severity and does not require immediate action, but upgrading is recommended for security hygiene.",
+app-01,app_exposure,,Is typeorm 0.3.20 affected by any known vulnerabilities? List the most severe ones.,True,1.0,yes,yes,True,[],False,"[""package_info""]",agent,agent:ollama:qwen3:4b-instruct,False,,39981,[],"[[""GHSA-2rp8-mm9q-fp49"", ""GHSA-3g3m-2fjr-6pw4"", ""GHSA-9ggv-8w38-r7pm"", ""GHSA-g3hv-75wg-m249"", ""GHSA-q2pj-6v73-8rgj"", ""GHSA-w5hq-g745-h8pq""]]","[[""GHSA-2rp8-mm9q-fp49"", ""MODERATE"", ""npm:typeorm@0.3.20"", ""0.3.31"", ""SELF""], [""GHSA-3g3m-2fjr-6pw4"", ""MODERATE"", ""npm:glob@10.5.0"", ""14.0.2"", ""DIRECT""], [""GHSA-9ggv-8w38-r7pm"", ""MODERATE"", ""npm:typeorm@0.3.20"", ""0.3.29"", ""SELF""], [""GHSA-g3hv-75wg-m249"", ""MODERATE"", ""npm:minimatch@9.0.9"", ""11.0.1"", ""INDIRECT""], [""GHSA-q2pj-6v73-8rgj"", ""HIGH"", ""npm:typeorm@0.3.20"", ""0.3.26"", ""SELF""], [""GHSA-w5hq-g745-h8pq"", ""MODERATE"", ""npm:uuid@9.0.1"", ""11.1.1"", ""DIRECT""]]","Yes, `typeorm@0.3.20` is affected by known vulnerabilities. The most severe ones are:
+
+- **GHSA-q2pj-6v73-8rgj** (HIGH)  
+  - **Issue**: SQL injection via crafted request to `repository.save` or `repository.update`.  
+  - **Fixed in**: `typeorm@0.3.26` (released 2025-08-18).  
+  - **Fix available**: Upgrade to `typeorm@0.3.26` or later.  
+
+- **GHSA-9ggv-8w38-r7pm** (MODERATE)  
+  - **Issue**: SQL injection in `UpdateQueryBuilder`/`SoftDeleteQueryBuilder` orderBy (MySQL/MariaDB).  
+  - **Fixed in**: `typeorm@0.3.29` (released 2026-05-08).  
+  - **Fix available**: Upgrade to `typeorm@0.3.29` or later.  
+
+- **GHSA-2rp8-mm9q-fp49** (MODERATE)  
+  - **Issue**: Code injection in migration template-literal.  
+  - **Fixed in**: `typeorm@0.3.31` (released 2026-07-13).  
+  - **Fix available**: Upgrade to `typeorm@0.3.31` or later.  
+
+✅ **Action**: Upgrade `typeorm` to **0.3.31** or later to resolve all vulnerabilities.  
+⚠️ **Note**: The fix is available via direct upgrade; no upstream dependency or replacement is needed.  
+📌 **Confirm on your project**: Run `npm ls typeorm` to verify the actual version in your lockfile.",
+app-02,app_exposure,,Is parcel 2.12.0 affected by any known vulnerabilities? List the most severe ones.,True,1.0,yes,yes,True,[],True,"[""app_exposure""]",agent,agent:ollama:qwen3:4b-instruct,False,,58434,[],"[[""GHSA-qm9p-f9j5-w83w""]]","[[""GHSA-qm9p-f9j5-w83w"", ""MODERATE"", ""npm:@parcel/reporter-dev-server@2.12.0"", ""2.16.4"", ""DIRECT""]]","Yes, `parcel@2.12.0` is affected by one active advisory.
+
+### Most Severe Vulnerability
+- **Advisory ID**: GHSA-qm9p-f9j5-w83w
+- **Severity**: MODERATE
+- **Published**: 2025-09-17
+- **Summary**: Origin Validation Error in `@parcel/reporter-dev-server@2.12.0`
+- **Path**: `parcel@2.12.0 → @parcel/reporter-dev-server@2.12.0`
+- **Fixed in**: `@parcel/reporter-dev-server@2.16.4` (released 2026-02-02)
+
+### Fix and Action
+- **Wait for upstream**: `parcel@2.12.0` pins `@parcel/reporter-dev-server@2.12.0`, which does not allow `2.16.4`. Upgrading `@parcel/reporter-dev-server` directly is not possible without breaking compatibility.
+- **Solution**: Wait for a new `parcel` version that includes `@parcel/reporter-dev-server@>=2.16.4`.
+
+✅ **Action Steps**:
+1. Confirm what your project really installs: run `npm ls @parcel/reporter-dev-server`.
+
+> Note: This advisory is only in the `BASE` snapshot. For newer data, check `CUR` or other snapshots.",
+app-03,app_exposure,,Is vite 5.4.9 affected by any known vulnerabilities? List the most severe ones.,True,1.0,yes,yes,True,[],True,"[""app_exposure""]",agent,agent:ollama:qwen3:4b-instruct,False,,65229,[],"[[""GHSA-356w-63v5-8wf4"", ""GHSA-4r4m-qw57-chr8"", ""GHSA-4w7w-66w2-5vf9"", ""GHSA-587h-7wmj-h5pm"", ""GHSA-67mh-4wv8-2f99"", ""GHSA-698v-4r3x-3vcv"", ""GHSA-859w-5945-r5v3"", ""GHSA-93m4-6634-74q7"", ""GHSA-9jrq-w75r-8gcw"", ""GHSA-fx2h-pf6j-xcff"", ""GHSA-g4jq-h2w9-997c"", ""GHSA-jqfw-vq24-v9c3"", ""GHSA-r825-w8mm-5pxw"", ""GHSA-rq7h-c2jc-7f22"", ""GHSA-v6wh-96g9-6wx3"", ""GHSA-vg6x-rcgg-rjx6"", ""GHSA-x574-m823-4x7w"", ""GHSA-xcj6-pq6g-qj4x""]]","[[""GHSA-356w-63v5-8wf4"", ""MODERATE"", ""npm:vite@5.4.9"", ""5.4.18"", ""SELF""], [""GHSA-4r4m-qw57-chr8"", ""MODERATE"", ""npm:vite@5.4.9"", ""5.4.16"", ""SELF""], [""GHSA-4w7w-66w2-5vf9"", ""MODERATE"", ""npm:vite@5.4.9"", ""6.4.2"", ""SELF""], [""GHSA-587h-7wmj-h5pm"", ""HIGH"", ""npm:vite@5.4.9"", ""6.4.4"", ""SELF""], [""GHSA-67mh-4wv8-2f99"", ""MODERATE"", ""npm:esbuild@0.21.5"", ""0.25.0"", ""DIRECT""], [""GHSA-698v-4r3x-3vcv"", ""MODERATE"", ""npm:vite@5.4.9"", ""6.4.4"", ""SELF""]]","Yes, **vite@5.4.9 is affected by 18 active advisories**, with the most severe being:
+
+### 🔴 HIGH Severity (1)
+- **GHSA-587h-7wmj-h5pm**  
+  - **Summary**: `launch-editor` on Windows can bypass `fs.existsSync()` existence checks, allowing arbitrary command execution.  
+  - **Path**: `vite@5.4.9`  
+  - **Fix**: Available in **vite@6.4.4** (released 2026-10-06).  
+  - **Action**: Upgrade to **vite@6.4.4** or later.  
+  - **Confirm on your project**: Run `npm ls vite` to verify the current version and dependency path.
+
+### 🟨 MODERATE Severity (14)
+- Examples:  
+  - GHSA-356w-63v5-8wf4: `server.fs.deny` bypass with invalid `request-target`.  
+  - GHSA-4r4m-qw57-chr8: Bypass of `server.fs.deny` for `inline` and `raw` with `?import`.  
+  - GHSA-4w7w-66w2-5vf9: Path traversal in optimized deps `.map` handling.  
+  - GHSA-67mh-4wv8-2f99: `esbuild@0.21.5` allows arbitrary requests to development server.  
+  - GHSA-859w-5945-r5v3: Bypass of `server.fs.deny` with `/.` for files under project root.  
+
+- **All MODERATE vulnerabilities** are in `vite@5.4.9` and are fixed in **vite@6.4.4+**.  
+- **Action**: Upgrade to **vite@6.4.4** or later.  
+- **Confirm on your project**: Run `npm ls vite` to verify the current version and dependency path.
+
+### 🔵 LOW Severity (3)
+- Examples:  
+  - GHSA-9jrq-w75r-8gcw: Cross-origin script execution via custom middleware.  
+  - GHSA-g4jq-h2w9-997c: Serves files with same name in public directory.  
+- **Fix**: Not directly in vite; may require middleware configuration.  
+- **Action**: Monitor and consider updating vite to mitigate root causes.
+
+---
+
+### ✅ Recommended Action:
+1. **Upgrade vite** to **6.4.4 or later** (the fix is available in this version).  
+2. Run `npm ls vite` in your project to confirm the current version and dependency tree.  
+3. If you cannot upgrade vite, consider **replacing it** with a maintained alternative (e.g., `vite@6.x` is actively maintained).  
+
+> ⚠️ Note: All vulnerabilities are in the dependency tree of `vite@5.4.9`. The fix is reachable via an upgrade to `vite@6.4.4`. No upstream patch is needed—upgrade yourself.  
+
+> 🔍 For full details, see the advisory IDs: [GHSA-587h-7wmj-h5pm](https://github.com/advisories/GHSA-587h-7wmj-h5pm), [GHSA-356w-63v5-8wf4](https://github.com/advisories/GHSA-356w-63v5-8wf4), etc.",
+app-04,app_exposure,,Is jest 29.7.0 affected by any known vulnerabilities? List the most severe ones.,True,1.0,yes,yes,True,[],True,"[""app_exposure""]",agent,agent:ollama:qwen3:4b-instruct,False,,31740,[],"[[""GHSA-gcqx-w48m-w2h4""]]","[[""GHSA-gcqx-w48m-w2h4"", ""LOW"", ""npm:deepmerge@4.3.1"", null, ""INDIRECT""]]","Yes, `jest@29.7.0` is affected by one active advisory.
+
+### Most Severe Vulnerability
+- **Advisory ID**: GHSA-gcqx-w48m-w2h4
+- **Severity**: LOW
+- **Affected Version**: `deepmerge@4.3.1`
+- **Summary**: `deepmerge`'s `mergeObject()` allows prototype poisoning of returned objects.
+
+### Dependency Path
+- `jest@29.7.0 → @jest/core@29.7.0 → jest-config@29.7.0 → deepmerge@4.3.1`
+
+### Fix Status
+- No fixed version of `deepmerge` is available in the data.
+- The vulnerability is not resolved in any published version of `deepmerge`.
+
+### Action Required
+1. Confirm your project's actual dependency tree with: `npm ls deepmerge`.
+2. Since no fix exists in `deepmerge`, you must either:
+   - Replace `deepmerge` with a patched version (if available), or
+   - Accept the risk and monitor for updates.
+
+> ⚠️ Note: This advisory is not directly in `jest`, but in a dependency. The fix is not reachable via an upgrade of `jest` itself.",
+app-05,app_exposure,,Is fastify 5.0.0 affected by any known vulnerabilities? List the most severe ones.,True,1.0,yes,yes,True,[],True,"[""app_exposure""]",agent,agent:ollama:qwen3:4b-instruct,False,,79015,[],"[[""GHSA-444r-cwp2-x5xf"", ""GHSA-4mh8-r7rc-xpvc"", ""GHSA-667r-xxjv-c9mm"", ""GHSA-9q9j-q6p8-xq58"", ""GHSA-hwr6-493r-vm6h"", ""GHSA-jx2c-rxcm-jvmq"", ""GHSA-mg2h-6x62-wpwc"", ""GHSA-mrq3-vjjr-p77c"", ""GHSA-p68q-wchp-6fh7"", ""GHSA-w2qp-rph6-63g4""]]","[[""GHSA-444r-cwp2-x5xf"", ""MODERATE"", ""npm:fastify@5.0.0"", ""5.8.3"", ""SELF""], [""GHSA-4mh8-r7rc-xpvc"", ""MODERATE"", ""npm:fastify@5.0.0"", ""5.12.5"", ""SELF""], [""GHSA-667r-xxjv-c9mm"", ""HIGH"", ""npm:fastify@5.0.0"", ""5.12.2"", ""SELF""], [""GHSA-9q9j-q6p8-xq58"", ""HIGH"", ""npm:fastify@5.0.0"", ""5.12.2"", ""SELF""], [""GHSA-hwr6-493r-vm6h"", ""HIGH"", ""npm:fastify@5.0.0"", ""5.12.2"", ""SELF""], [""GHSA-jx2c-rxcm-jvmq"", ""HIGH"", ""npm:fastify@5.0.0"", ""5.7.2"", ""SELF""]]","Yes, fastify@5.0.0 is affected by 10 active advisories, with the most severe being **HIGH** severity vulnerabilities.
+
+### Most Severe Vulnerabilities:
+| Advisory ID | Severity | Summary | Fix |
+|-----------|---------|--------|-----|
+| GHSA-667r-xxjv-c9mm | HIGH | Request body replacement via async validation result collision | Upgrade to **fastify@5.12.2** or later |
+| GHSA-9q9j-q6p8-xq58 | HIGH | Header validation bypass via incomplete schema case normalization | Upgrade to **fastify@5.12.2** or later |
+| GHSA-hwr6-493r-vm6h | HIGH | Request validation bypass via skipped boolean false schemas | Upgrade to **fastify@5.12.2** or later |
+| GHSA-jx2c-rxcm-jvmq | HIGH | Content-Type header tab character allows body validation bypass | Upgrade to **fastify@5.12.2** or later |
+| GHSA-mg2h-6x62-wpwc | HIGH | Invalid content-type parsing leading to validation bypass | Upgrade to **fastify@5.12.2** or later |
+| GHSA-p68q-wchp-6fh7 | HIGH | Authentication bypass via malformed URLs | Upgrade to **fastify@5.12.2** or later |
+
+All these vulnerabilities are in `fastify@5.0.0` and are fixed in **fastify@5.12.2** (released 2026-09-04).
+
+### Action Required:
+- **Upgrade fastify** to version **5.12.2** or later.
+- Confirm on your project with: `npm ls fastify`
+- The fix is available in the package itself — no upstream dependency or replacement needed.
+
+> ⚠️ Note: The vulnerability paths are direct (self-contained), so the fix is reachable via a direct upgrade. No other commands or tools are required.",
+app-06,app_exposure,,Is cypress 13.15.0 affected by any known vulnerabilities? List the most severe ones.,True,1.0,yes,yes,True,[],True,"[""app_exposure""]",agent,agent:ollama:qwen3:4b-instruct,False,,54644,[],"[[""GHSA-4mjr-xmp4-gh2g"", ""GHSA-6pq8-jhm2-2vcw"", ""GHSA-7pqw-9j4j-h8q3"", ""GHSA-jmr9-qjv8-65gv"", ""GHSA-q8mj-m7cp-5q26"", ""GHSA-w5hq-g745-h8pq"", ""GHSA-x5fp-wj9c-mxmx""]]","[[""GHSA-4mjr-xmp4-gh2g"", ""MODERATE"", ""npm:qs@6.14.3"", ""6.16.0"", ""INDIRECT""], [""GHSA-6pq8-jhm2-2vcw"", ""MODERATE"", ""npm:qs@6.14.3"", ""6.16.1"", ""INDIRECT""], [""GHSA-7pqw-9j4j-h8q3"", ""HIGH"", ""npm:extract-zip@2.0.1"", null, ""DIRECT""], [""GHSA-jmr9-qjv8-65gv"", ""HIGH"", ""npm:extract-zip@2.0.1"", null, ""DIRECT""], [""GHSA-q8mj-m7cp-5q26"", ""MODERATE"", ""npm:qs@6.14.3"", ""6.15.2"", ""INDIRECT""], [""GHSA-w5hq-g745-h8pq"", ""MODERATE"", ""npm:uuid@8.3.2"", ""11.1.1"", ""INDIRECT""]]","Yes, **cypress@13.15.0 is affected by 7 active advisories**, including 2 HIGH and 5 MODERATE severity vulnerabilities.
+
+### Most Severe Vulnerabilities:
+
+| Advisory | Severity | Affected Version | Path | Fix Status |
+|--------|----------|------------------|------|-----------|
+| **GHSA-7pqw-9j4j-h8q3** | HIGH | `extract-zip@2.0.1` | `cypress@13.15.0 → extract-zip@2.0.1` | **No fix available**; no updated version of `extract-zip` published. Replace or accept and monitor. |
+| **GHSA-jmr9-qjv8-65gv** | HIGH | `extract-zip@2.0.1` | `cypress@13.15.0 → extract-zip@2.0.1` | **No fix available**; no updated version of `extract-zip` published. Replace or accept and monitor. |
+| **GHSA-4mjr-xmp4-gh2g** | MODERATE | `qs@6.14.3` | `cypress@13.15.0 → @cypress/request@3.0.10 → qs@6.14.3` | **Fix available** in `qs@6.16.0` (released 2026-08-29), but requires upstream update of `@cypress/request`. **Wait for upstream**. |
+
+### Key Actions:
+- **For GHSA-7pqw-9j4j-h8q3 and GHSA-jmr9-qjv8-65gv**: No fix exists in `extract-zip`. You must **replace** `extract-zip@2.0.1` or **accept and monitor** the risk.  
+- **For GHSA-4mjr-xmp4-gh2g**: The fix is available in `qs@6.16.0`, but it is **not reachable** in `cypress@13.15.0` due to version constraints in `@cypress/request`. **Wait for upstream** updates.  
+- **Confirm on your project**: Run `npm ls extract-zip` and `npm ls qs` to verify the actual dependency paths in your environment.
+
+> ⚠️ **Note**: The vulnerability in `extract-zip` is critical (HIGH) and allows arbitrary file writes or path traversal. Do not use `cypress@13.15.0` in production without mitigation. Upgrade to a newer version of Cypress that resolves these issues, or patch via dependency override (with compatibility risk).",
+app-07,app_exposure,,Is rollup 4.24.0 affected by any known vulnerabilities? List the most severe ones.,True,1.0,yes,yes,True,[],False,"[""package_info""]",agent,agent:ollama:qwen3:4b-instruct,False,,30458,[],"[[""GHSA-mw96-cpmx-2vgc""]]","[[""GHSA-mw96-cpmx-2vgc"", ""HIGH"", ""npm:rollup@4.24.0"", ""4.59.0"", ""SELF""]]","Yes, rollup 4.24.0 is affected by a known vulnerability.
+
+### Most Severe Vulnerability
+- **Advisory ID**: GHSA-mw96-cpmx-2vgc
+- **Severity**: HIGH
+- **Published**: 2026-02-25
+- **Description**: Arbitrary File Write via Path Traversal
+- **Affected Version**: `rollup@4.24.0`
+- **Fixed in**: `rollup@4.59.0` (released 2026-02-22)
+
+### Exposure Path
+- `rollup@4.24.0` → directly installed (self)
+
+### Fix and Recommendation
+- **Upgrade ourselves**: Upgrade `rollup` to version `4.59.0` or later.
+- **Command to confirm and update**: `npm ls rollup` (to verify in your project) followed by `npm update rollup`.
+
+> ⚠️ This vulnerability allows an attacker to write arbitrary files via path traversal. Upgrade promptly to mitigate risk.",
+app-08,app_exposure,,Is @angular/cli 18.2.9 affected by any known vulnerabilities? List the most severe ones.,False,0.0,yes,no,False,[],True,"[""app_exposure"", ""package_info""]",agent,agent:ollama:qwen3:4b-instruct,False,,41236,"[""id_set=[\""GHSA-23hp-3jrh-7fpw\"", \""GHSA-2g4f-4pwh-qvx6\"", \""GHSA-34x7-hfp2-rc4v\"", \""GHSA-3g3m-2fjr-6pw4\"", \""GHSA-3v7f-55p6-f55p\"", \""GHSA-52f5-9888-hmc6\"", \""GHSA-52v5-jr5w-gjxr\"", \""GHSA-83g3-92jg-28cx\"", \""GHSA-8qq5-rm4j-mr97\"", \""GHSA-8x88-c5mf-7j5w\"", \""GHSA-9ppj-qmqm-q256\"", \""GHSA-c2c7-rcm5-vvqj\"", \""GHSA-g3hv-75wg-m249\"", \""GHSA-gvwx-54wh-qm9j\"", \""GHSA-jfc7-64v2-mr8c\"", \""GHSA-ph9p-34f9-6g65\"", \""GHSA-qffp-2rhf-9h96\"", \""GHSA-r292-9mhp-454m\"", \""GHSA-r6q2-hw4h-h46w\"", \""GHSA-vmf3-w455-68vh\"", \""GHSA-w4pp-8pjf-rmxw\"", \""GHSA-w8wr-v893-vjvp\""]""]","[[""GHSA-23hp-3jrh-7fpw"", ""GHSA-2g4f-4pwh-qvx6"", ""GHSA-34x7-hfp2-rc4v"", ""GHSA-3g3m-2fjr-6pw4"", ""GHSA-3v7f-55p6-f55p"", ""GHSA-52f5-9888-hmc6"", ""GHSA-52v5-jr5w-gjxr"", ""GHSA-83g3-92jg-28cx"", ""GHSA-8qq5-rm4j-mr97"", ""GHSA-8x88-c5mf-7j5w"", ""GHSA-9ppj-qmqm-q256"", ""GHSA-c2c7-rcm5-vvqj"", ""GHSA-g3hv-75wg-m249"", ""GHSA-gvwx-54wh-qm9j"", ""GHSA-jfc7-64v2-mr8c"", ""GHSA-ph9p-34f9-6g65"", ""GHSA-qffp-2rhf-9h96"", ""GHSA-r292-9mhp-454m"", ""GHSA-r6q2-hw4h-h46w"", ""GHSA-vmf3-w455-68vh"", ""GHSA-w4pp-8pjf-rmxw"", ""GHSA-w8wr-v893-vjvp""]]","[[""GHSA-23hp-3jrh-7fpw"", ""CRITICAL"", ""npm:tar@6.2.1"", ""7.5.19"", ""INDIRECT""], [""GHSA-2g4f-4pwh-qvx6"", ""MODERATE"", ""npm:ajv@8.17.1"", ""8.18.0"", ""INDIRECT""], [""GHSA-34x7-hfp2-rc4v"", ""HIGH"", ""npm:tar@6.2.1"", ""7.5.7"", ""INDIRECT""], [""GHSA-3g3m-2fjr-6pw4"", ""MODERATE"", ""npm:glob@10.5.0"", ""14.0.2"", ""INDIRECT""], [""GHSA-3v7f-55p6-f55p"", ""MODERATE"", ""npm:picomatch@4.0.2"", ""4.0.4"", ""INDIRECT""], [""GHSA-52f5-9888-hmc6"", ""LOW"", ""npm:tmp@0.0.33"", ""0.2.4"", ""INDIRECT""]]","No known vulnerabilities affect `@angular/cli@18.2.9` in the current snapshot (BASE).
+
+- **Advisories**: None found.
+- **Maintainers**: angular, google-wombot
+- **Last release**: 2026-11-05
+
+✅ The version is not exposed to any active security advisories.  
+➡️ No action is needed.  
+
+*Note: This result reflects the dependency tree and advisories for the stored version in the snapshot. For confirmation, the user should verify with their own `package-lock.json` or run `npm ls @angular/cli` in their project.*",
+app-09,app_exposure,,Is socket.io 4.8.0 affected by any known vulnerabilities? List the most severe ones.,True,,no,no,True,[],False,"[""package_info""]",agent,agent:ollama:qwen3:4b-instruct,False,,32937,[],[],[],"No known vulnerabilities affect `socket.io@4.8.0` in the current snapshot. The package has no active advisories linked to its stored versions.
+
+- **Maintainers**: darrachequesne, rauchg  
+- **Last release**: 2026-09-25  
+- **Usage**: Only directly in `socket.io@4.8.0`  
+
+✅ No security risks are present in this version.  
+➡️ No action is needed.  
+
+*Note: This result is based on the dependency tree of the tracked tools in the BASE snapshot. Verify with your own `package.json` and `npm ls socket.io` to confirm.*",
+aff-01,affects_me,,My project uses typeorm 0.3.20. Does GHSA-2rp8-mm9q-fp49 affect me?,True,1.0,yes,yes,True,[],True,"[""lookup_advisory""]",agent,agent:ollama:qwen3:4b-instruct,False,,37415,[],"[[""typeorm@0.3.20""], [""0.3.31""]]","[[""GHSA-2rp8-mm9q-fp49"", ""MODERATE"", ""npm:typeorm@0.3.20"", ""0.3.31"", ""SELF""]]","Yes, GHSA-2rp8-mm9q-fp49 affects your project's `typeorm@0.3.20`.
+
+**Exposure:**
+- `typeorm@0.3.20` is directly affected (self-installation).
+- Path: `typeorm@0.3.20`
+- Fixed in **0.3.31** (released 2026-07-13)
+
+**Action:**
+1. Confirm your actual version with: `npm ls typeorm`
+2. Upgrade to `typeorm@0.3.31` or later. The fix is available in a direct upgrade (no upstream dependency needed).
+
+✅ Risk: Moderate (CVSS score not provided), resolved by upgrading the package itself.",
+aff-02,affects_me,,My project uses parcel 2.12.0. Does GHSA-qm9p-f9j5-w83w affect me?,True,1.0,yes,yes,True,[],True,"[""lookup_advisory""]",agent,agent:ollama:qwen3:4b-instruct,False,,88705,[],"[[""@parcel/reporter-dev-server@2.12.0""], [""2.16.4""]]","[[""GHSA-qm9p-f9j5-w83w"", ""MODERATE"", ""npm:@parcel/reporter-dev-server@2.12.0"", ""2.16.4"", ""DIRECT""]]","Yes, GHSA-qm9p-f9j5-w83w affects your project using `parcel@2.12.0`.
+
+**Exposure Details:**
+- **Tool:** `parcel@2.12.0`
+- **Dependency Path:** `parcel@2.12.0 → @parcel/reporter-dev-server@2.12.0`
+- **Advisory:** GHSA-qm9p-f9j5-w83w 🟨 MODERATE (Origin Validation Error), published 2025-09-17
+- **Fixed in:** `@parcel/reporter-dev-server@2.16.4` (released 2026-02-02)
+
+**Fix Options:**
+1. **Wait for upstream:** A new `parcel` version will be released that includes `@parcel/reporter-dev-server@>=2.16.4`. This is the only safe option because `parcel@2.12.0` pins `@parcel/reporter-dev-server@""2.12.0""`, and upgrading that package directly is not possible without breaking compatibility.
+
+**Action Steps:**
+- Confirm your actual dependency version: run `npm ls @parcel/reporter-dev-server` in your project.  
+  (Our data shows this exposure only in the `BASE` snapshot; your actual exposure may differ based on your project's lockfile.)
+
+> All information is derived from the tool results. No commands or configurations are suggested beyond those explicitly found in the results.",
+aff-03,affects_me,,My project uses vite 5.4.9. Does GHSA-4r4m-qw57-chr8 affect me?,True,1.0,yes,yes,True,[],True,"[""lookup_advisory""]",agent,agent:ollama:qwen3:4b-instruct,False,,35257,[],"[[""vite@5.4.9""], [""5.4.16""]]","[[""GHSA-4r4m-qw57-chr8"", ""MODERATE"", ""npm:vite@5.4.9"", ""5.4.16"", ""SELF""]]","Yes, GHSA-4r4m-qw57-chr8 affects `vite@5.4.9`.
+
+- **Exposure**: `vite@5.4.9` (in snapshot BASE)
+- **Path**: `vite@5.4.9` (self)
+- **Severity**: MODERATE (CVSS score not provided)
+- **Fixed in**: `vite@5.4.16` (released 2025-03-31)
+- **Fix available**: Upgrade `vite` to **5.4.16** or later.
+
+✅ **Action**:
+1. Confirm your project's actual version with: `npm ls vite`.
+2. Upgrade to `vite@5.4.16` or later using: `npm update vite`.
+
+> Note: The vulnerability involves a bypass of `server.fs.deny` for `inline` and `raw` with `?import` query. This is a moderate risk, and the fix is available in a newer version of the tool.",
+aff-04,affects_me,,My project uses jest 29.7.0. Does GHSA-gcqx-w48m-w2h4 affect me?,True,1.0,yes,yes,True,[],True,"[""lookup_advisory""]",agent,agent:ollama:qwen3:4b-instruct,False,,40295,[],"[[""deepmerge@4.3.1""]]","[[""GHSA-gcqx-w48m-w2h4"", ""LOW"", ""npm:deepmerge@4.3.1"", null, ""INDIRECT""]]","Yes, GHSA-gcqx-w48m-w2h4 affects `jest@29.7.0`.
+
+- **Exposure**: `jest@29.7.0` (via indirect dependency `deepmerge@4.3.1`)
+  - Path: `jest@29.7.0 → @jest/core@29.7.0 → jest-config@29.7.0 → deepmerge@4.3.1`
+- **Advisory**: GHSA-gcqx-w48m-w2h4 🟩 LOW · published 2026-09-18  
+  > deepmerge mergeObject() allows prototype poisoning of returned objects
+- **Fix**: No fixed version of `deepmerge` is available. The vulnerability exists in `deepmerge@4.3.1`, and no patch has been published.
+- **Action**:
+  1. Confirm your actual dependency tree with: `npm ls deepmerge`.
+  2. Since no fixed version of `deepmerge` is available, you must either:
+     - Replace `deepmerge` with a maintained alternative (e.g., `lodash.merge`), or
+     - Accept the risk and monitor for a future fix.
+
+> Note: This exposure is also present in `@nestjs/cli@10.4.5` and `nuxt@3.13.2` in the BASE snapshot.",
+aff-05,affects_me,,My project uses fastify 5.0.0. Does GHSA-hwr6-493r-vm6h affect me?,True,1.0,yes,yes,True,[],True,"[""lookup_advisory""]",agent,agent:ollama:qwen3:4b-instruct,False,,30874,[],"[[""fastify@5.0.0""], [""5.12.2""]]","[[""GHSA-hwr6-493r-vm6h"", ""HIGH"", ""npm:fastify@5.0.0"", ""5.12.2"", ""SELF""]]","Yes, GHSA-hwr6-493r-vm6h affects your project using `fastify@5.0.0`.
+
+**Exposure:**
+- `fastify@5.0.0` (in snapshot BASE)
+  - Path: `fastify@5.0.0`
+  - Vulnerability: request validation bypass via skipped boolean false schemas
+  - Severity: HIGH (CVSS score not provided)
+  - Fixed in: `fastify@5.12.2` (released 2026-09-04)
+
+**Action:**
+1. Confirm your actual version in the project with: `npm ls fastify`.
+2. Upgrade `fastify` to **5.12.2** or later. This fix is available and can be applied directly in your project.
+
+> ✅ The fix is reachable by upgrading the package itself. No upstream dependency or replacement is needed.",
+aff-06,affects_me,,My project uses cypress 13.15.0. Does GHSA-jmr9-qjv8-65gv affect me?,True,1.0,yes,yes,True,[],True,"[""lookup_advisory""]",agent,agent:ollama:qwen3:4b-instruct,False,,34213,[],"[[""extract-zip@2.0.1""]]","[[""GHSA-jmr9-qjv8-65gv"", ""HIGH"", ""npm:extract-zip@2.0.1"", null, ""DIRECT""]]","Yes, GHSA-jmr9-qjv8-65gv affects `cypress@13.15.0`.
+
+- **Exposure**: `cypress@13.15.0` → `extract-zip@2.0.1`  
+  - Path: `cypress@13.15.0 → extract-zip@2.0.1`  
+  - Advisory: GHSA-jmr9-qjv8-65gv 🟧 HIGH · published 2026-06-26  
+  - Vulnerability: unvalidated symlink path traversal  
+
+- **Fix status**: No fixed version of `extract-zip` is available. The affected version (`2.0.1`) has no patch.  
+
+- **Action**:  
+  1. Confirm your project's actual version with: `npm ls extract-zip`.  
+  2. Since no fix exists, either:  
+     - Replace `extract-zip` with a patched version (if available), or  
+     - Accept the risk and monitor for a future fix.  
+
+> ⚠️ No upgrade path exists in the current data. The vulnerability remains unresolved in the dependency tree.",
+aff-07,affects_me,,My project uses webpack-cli 5.1.4. Does GHSA-5j98-mcp5-4vw2 affect me?,True,,no,no,True,[],True,"[""lookup_advisory""]",agent,agent:ollama:qwen3:4b-instruct,False,,28881,[],[],[],"No, GHSA-5j98-mcp5-4vw2 does not affect webpack-cli@5.1.4.  
+
+- **Reason**: The advisory does not impact any version of `webpack-cli` in the dependency tree (snapshot BASE).  
+- **Affected package**: `glob` (version 10.4.2) — this is a dependency of `@nestjs/cli`, not `webpack-cli`.  
+- **Fix**: The `glob` vulnerability is fixed in version 10.5.0 (released 2025-11-18).  
+
+✅ **Conclusion**: Your `webpack-cli@5.1.4` is not exposed to this vulnerability. No action is needed.  
+
+> ⚠️ Note: This result is based on the dependency tree of `webpack-cli@5.1.4` in snapshot BASE. Confirm with your own `package-lock.json` or `npm ls glob` in your project.",
+aff-08,affects_me,,My project uses nodemon 3.1.7. Does GHSA-vmf3-w455-68vh affect me?,True,,no,no,True,[],True,"[""lookup_advisory""]",agent,agent:ollama:qwen3:4b-instruct,False,,29897,[],[],[],"No, GHSA-vmf3-w455-68vh does not affect nodemon@3.1.7.  
+
+- **Reason**: No version of `nodemon@3.1.7` is exposed to the vulnerability in the dependency tree (snapshot BASE).  
+- The vulnerability affects `node-tar` versions prior to 7.5.16, but `nodemon@3.1.7` does not depend on an affected version of `node-tar`.  
+- **Fix**: The fix for `tar` (7.5.16) is available, but it is not required for `nodemon@3.1.7` since it is not exposed.  
+
+✅ **Action**: No action needed. Your version is safe.  
+💡 **Note**: Confirm with your own `package-lock.json` using `npm ls node-tar` to ensure no indirect exposure in your project.",
+pkg-01,package,,Which known vulnerabilities affect ajv@8.12.0?,True,1.0,,yes,,[],True,[],package,structured,True,the model answered without looking anything up,29052,[],"[[""GHSA-2g4f-4pwh-qvx6""]]","[[""GHSA-2g4f-4pwh-qvx6"", ""MODERATE"", ""8.18.0""]]","### ajv@8.12.0
+Another JSON Schema Validator
+- Maintainers: 2 (blakeembrey, esp)
+- Last release: 2026-04-24
+- Used by (BASE): @nestjs/cli@10.4.5
+  - `@nestjs/cli@10.4.5 → @angular-devkit/core@17.3.8 → ajv@8.12.0`
+- Advisories on stored versions: GHSA-2g4f-4pwh-qvx6 (MODERATE)
+
+**GHSA-2g4f-4pwh-qvx6** 🟨 MODERATE · published 2026-02-11
+
+> ajv has ReDoS when using `$data` option
+
+**Exposed (2):** `@angular/cli@18.2.9` (BASE), `@nestjs/cli@10.4.5` (BASE)
+
+- **@angular/cli@18.2.9** installs `ajv@8.17.1` (indirect)
+  - Path: `@angular/cli@18.2.9 → @angular-devkit/core@18.2.9 → ajv@8.17.1`
+  - Fixed in **8.18.0** (released 2026-02-14)
+  - **Wait for upstream**: @angular-devkit/core@18.2.9 requires ajv@""8.17.1"", which does not allow 8.18.0. The fix arrives only when @angular-devkit/core (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls ajv`
+- **@nestjs/cli@10.4.5** installs `ajv@8.12.0` (indirect)
+  - Path: `@nestjs/cli@10.4.5 → @angular-devkit/core@17.3.8 → ajv@8.12.0`
+  - Fixed in **8.18.0** (released 2026-02-14)
+  - **Wait for upstream**: @angular-devkit/core@17.3.8 requires ajv@""8.12.0"", which does not allow 8.18.0. The fix arrives only when @angular-devkit/core (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls ajv`
+
+- **Fix:** `ajv` fixed in **8.18.0** (released 2026-02-14); affected versions in our data: 8.12.0, 8.17.1",
+pkg-02,package,,Which known vulnerabilities affect uuid@8.3.2?,True,1.0,,no,,[],True,"[""package_info""]",agent,agent:ollama:qwen3:4b-instruct,False,,109475,[],"[[""GHSA-w5hq-g745-h8pq""]]","[[""GHSA-w5hq-g745-h8pq"", ""MODERATE"", ""11.1.1""]]","No known vulnerabilities affect `uuid@8.3.2` directly. However, the advisory **GHSA-w5hq-g745-h8pq** (MODERATE, published 2026-04-22) affects `uuid@8.3.2` when used in specific dependency trees.
+
+### Affected Tools and Paths:
+- **cypress@13.15.0**  
+  - Path: `cypress@13.15.0 → @cypress/request@3.0.10 → uuid@8.3.2`  
+  - Fix: `uuid@11.1.1` (released 2026-04-29)  
+  - **Action**: Cannot upgrade `uuid` directly in `cypress@13.15.0` because `@cypress/request@3.0.10` requires `uuid@""^8.3.2""`. The fix must be applied via an upstream update to `@cypress/request`.  
+  - Confirm with: `npm ls uuid`
+
+- **typeorm@0.3.20**  
+  - Path: `typeorm@0.3.20 → uuid@9.0.1`  
+  - Note: `uuid@8.3.2` is **not** used here; `uuid@9.0.1` is used.  
+  - Fix: `uuid@11.1.1`  
+  - **Action**: `typeorm@0.3.20` pins `uuid@""^9.0.0""`, so `uuid@11.1.1` is not compatible. Upgrade must wait for a `typeorm` release that includes `uuid@>=11.1.1`.  
+  - Confirm with: `npm ls uuid`
+
+### Summary:
+- The vulnerability **GHSA-w5hq-g745-h8pq** affects `uuid@8.3.2` only in `cypress@13.15.0` (indirectly).  
+- No direct exposure of `uuid@8.3.2` in other tracked tools.  
+- **Fix is not reachable** via direct upgrade of `uuid` in these tools.  
+- **Recommended action**:  
+  - For `cypress@13.15.0`: Wait for an update to `@cypress/request` that supports `uuid@11.1.1`.  
+  - For `typeorm@0.3.20`: Wait for a `typeorm` release that includes `uuid@>=11.1.1`.  
+- Confirm your actual dependency tree with: `npm ls uuid`.",
+pkg-03,package,,Which known vulnerabilities affect js-yaml@4.1.1?,True,1.0,,yes,,[],True,[],package,structured,True,the model answered without looking anything up,28995,[],"[[""GHSA-2883-xcg3-v3hh"", ""GHSA-52cp-r559-cp3m"", ""GHSA-5p4m-2wfm-xmqj"", ""GHSA-h67p-54hq-rp68""]]","[[""GHSA-2883-xcg3-v3hh"", ""HIGH"", ""4.3.2""], [""GHSA-52cp-r559-cp3m"", ""HIGH"", ""4.3.0""], [""GHSA-5p4m-2wfm-xmqj"", ""HIGH"", ""4.3.1""], [""GHSA-h67p-54hq-rp68"", ""MODERATE"", ""4.2.0""]]","### js-yaml@4.1.1
+YAML 1.2 parser and serializer
+- Maintainers: 1 (vitaly) ⚠️ single maintainer
+- Last release: 2026-10-15
+- Used by (BASE): pm2@5.4.2
+  - `pm2@5.4.2 → js-yaml@4.1.1`
+- Advisories on stored versions: GHSA-2883-xcg3-v3hh (HIGH), GHSA-52cp-r559-cp3m (HIGH), GHSA-5p4m-2wfm-xmqj (HIGH), GHSA-h67p-54hq-rp68 (MODERATE)
+
+**GHSA-2883-xcg3-v3hh** 🟧 HIGH · published 2026-09-08
+
+> js-yaml: maxTotalMergeKeys does not limit CPU use for empty merge sources
+
+**Exposed (1):** `pm2@5.4.2` (BASE)
+
+- **pm2@5.4.2** installs `js-yaml@4.1.1` (direct)
+  - Path: `pm2@5.4.2 → js-yaml@4.1.1`
+  - Fixed in **4.3.2** (released 2026-08-26)
+  - **Wait for upstream**: pm2@5.4.2 pins js-yaml@""~4.1.0"", which does not allow 4.3.2. Upgrading js-yaml on its own will not work; wait for a pm2 release that depends on js-yaml >= 4.3.2, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls js-yaml`
+
+- **Fix:** `js-yaml` fixed in **4.3.2** (released 2026-08-26); affected versions in our data: 4.1.1
+
+**GHSA-52cp-r559-cp3m** 🟧 HIGH · published 2026-07-20
+
+> js-yaml: YAML merge-key chains can force quadratic CPU consumption
+
+**Exposed (1):** `pm2@5.4.2` (BASE)
+
+- **pm2@5.4.2** installs `js-yaml@4.1.1` (direct)
+  - Path: `pm2@5.4.2 → js-yaml@4.1.1`
+  - Fixed in **4.3.0** (released 2026-06-26)
+  - **Wait for upstream**: pm2@5.4.2 pins js-yaml@""~4.1.0"", which does not allow 4.3.0. Upgrading js-yaml on its own will not work; wait for a pm2 release that depends on js-yaml >= 4.3.0, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls js-yaml`
+
+- **Fix:** `js-yaml` fixed in **4.3.0** (released 2026-06-26); affected versions in our data: 4.1.1
+
+**GHSA-5p4m-2wfm-xmqj** 🟧 HIGH · published 2026-08-06
+
+> JS-YAML: Quadratic CPU consumption in !!omap resolution (3.x and 4.x) — CVE-2026-59870 fix not backported
+
+**Exposed (1):** `pm2@5.4.2` (BASE)
+
+- **pm2@5.4.2** installs `js-yaml@4.1.1` (direct)
+  - Path: `pm2@5.4.2 → js-yaml@4.1.1`
+  - Fixed in **4.3.1** (released 2026-07-31)
+  - **Wait for upstream**: pm2@5.4.2 pins js-yaml@""~4.1.0"", which does not allow 4.3.1. Upgrading js-yaml on its own will not work; wait for a pm2 release that depends on js-yaml >= 4.3.1, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls js-yaml`
+
+- **Fix:** `js-yaml` fixed in **4.3.1** (released 2026-07-31); affected versions in our data: 4.1.1",
+pkg-04,package,,Which known vulnerabilities affect unhead@1.11.20?,True,1.0,,,,[],True,[],package,structured,True,the model answered without looking anything up,23224,[],"[[""GHSA-5339-hvwr-7582"", ""GHSA-95h2-gj7x-gx9w"", ""GHSA-g5xx-pwrp-g3fv""]]","[[""GHSA-5339-hvwr-7582"", ""LOW"", ""2.1.11""], [""GHSA-95h2-gj7x-gx9w"", ""MODERATE"", ""2.1.13""], [""GHSA-g5xx-pwrp-g3fv"", ""MODERATE"", ""2.1.11""]]","### unhead@1.11.20
+Full-stack <head> manager built for any framework.
+- Maintainers: 1 (harlan_zw) ⚠️ single maintainer
+- Last release: 2026-10-13
+- Used by (BASE): nuxt@3.13.2
+  - `nuxt@3.13.2 → unhead@1.11.20`
+- Advisories on stored versions: GHSA-5339-hvwr-7582 (LOW), GHSA-95h2-gj7x-gx9w (MODERATE), GHSA-g5xx-pwrp-g3fv (MODERATE)
+
+**GHSA-5339-hvwr-7582** 🟩 LOW · published 2026-03-12
+
+> Unhead Vulnerable to Bypass of URI Scheme Sanitization in makeTagSafe via Case-Sensitivity
+
+**Exposed (1):** `nuxt@3.13.2` (BASE)
+
+- **nuxt@3.13.2** installs `unhead@1.11.20` (direct)
+  - Path: `nuxt@3.13.2 → unhead@1.11.20`
+  - Fixed in **2.1.11** (released 2026-03-10)
+  - **Wait for upstream**: nuxt@3.13.2 pins unhead@""^1.11.5"", which does not allow 2.1.11. Upgrading unhead on its own will not work; wait for a nuxt release that depends on unhead >= 2.1.11, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls unhead`
+
+- **Fix:** `unhead` fixed in **2.1.11** (released 2026-03-10); affected versions in our data: 1.11.20
+
+**GHSA-95h2-gj7x-gx9w** 🟨 MODERATE · published 2026-04-09
+
+> Unhead has a hasDangerousProtocol() bypass via leading-zero padded HTML entities in useHeadSafe()
+
+**Exposed (1):** `nuxt@3.13.2` (BASE)
+
+- **nuxt@3.13.2** installs `unhead@1.11.20` (direct)
+  - Path: `nuxt@3.13.2 → unhead@1.11.20`
+  - Fixed in **2.1.13** (released 2026-04-05)
+  - **Wait for upstream**: nuxt@3.13.2 pins unhead@""^1.11.5"", which does not allow 2.1.13. Upgrading unhead on its own will not work; wait for a nuxt release that depends on unhead >= 2.1.13, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls unhead`
+
+- **Fix:** `unhead` fixed in **2.1.13** (released 2026-04-05); affected versions in our data: 1.11.20
+
+**GHSA-g5xx-pwrp-g3fv** 🟨 MODERATE · published 2026-03-12
+
+> Unhead has XSS bypass in `useHeadSafe` via attribute name injection and case-sensitive protocol check
+
+**Exposed (1):** `nuxt@3.13.2` (BASE)
+
+- **nuxt@3.13.2** installs `unhead@1.11.20` (direct)
+  - Path: `nuxt@3.13.2 → unhead@1.11.20`
+  - Fixed in **2.1.11** (released 2026-03-10)
+  - **Wait for upstream**: nuxt@3.13.2 pins unhead@""^1.11.5"", which does not allow 2.1.11. Upgrading unhead on its own will not work; wait for a nuxt release that depends on unhead >= 2.1.11, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls unhead`
+
+- **Fix:** `unhead` fixed in **2.1.11** (released 2026-03-10); affected versions in our data: 1.11.20",
+pkg-05,package,,Which known vulnerabilities affect deepmerge@4.3.1?,True,1.0,,,,[],True,[],package,structured,True,the model answered without looking anything up,29745,[],"[[""GHSA-gcqx-w48m-w2h4""]]","[[""GHSA-gcqx-w48m-w2h4"", ""LOW"", null]]","### deepmerge@4.3.1
+A library for deep (recursive) merging of Javascript objects
+- Maintainers: 1 (tehshrike) ⚠️ single maintainer
+- Last release: 2023-03-16 ⚠️ no release in 24 months
+- ⚠️ Flagged as unmaintained in the package record
+- Used by (BASE): @nestjs/cli@10.4.5, jest@29.7.0, nuxt@3.13.2
+  - `@nestjs/cli@10.4.5 → fork-ts-checker-webpack-plugin@9.0.2 → deepmerge@4.3.1`
+  - `jest@29.7.0 → @jest/core@29.7.0 → jest-config@29.7.0 → deepmerge@4.3.1`
+  - `nuxt@3.13.2 → nitropack@2.13.6 → @rollup/plugin-node-resolve@16.0.3 → deepmerge@4.3.1`
+- Advisories on stored versions: GHSA-gcqx-w48m-w2h4 (LOW)
+
+**GHSA-gcqx-w48m-w2h4** 🟩 LOW · published 2026-09-18
+
+> deepmerge mergeObject() allows prototype poisoning of returned objects
+
+**Exposed (3):** `@nestjs/cli@10.4.5` (BASE), `jest@29.7.0` (BASE), `nuxt@3.13.2` (BASE)
+
+- **@nestjs/cli@10.4.5** installs `deepmerge@4.3.1` (indirect)
+  - Path: `@nestjs/cli@10.4.5 → fork-ts-checker-webpack-plugin@9.0.2 → deepmerge@4.3.1`
+  - **Replace the package or accept and monitor**: No fixed version of deepmerge has been published for this advisory.
+  - Confirm on your side: `npm ls deepmerge`
+- **jest@29.7.0** installs `deepmerge@4.3.1` (indirect)
+  - Path: `jest@29.7.0 → @jest/core@29.7.0 → jest-config@29.7.0 → deepmerge@4.3.1`
+  - **Replace the package or accept and monitor**: No fixed version of deepmerge has been published for this advisory.
+  - Confirm on your side: `npm ls deepmerge`
+- **nuxt@3.13.2** installs `deepmerge@4.3.1` (indirect)
+  - Path: `nuxt@3.13.2 → nitropack@2.13.6 → @rollup/plugin-node-resolve@16.0.3 → deepmerge@4.3.1`
+  - **Replace the package or accept and monitor**: No fixed version of deepmerge has been published for this advisory.
+  - Confirm on your side: `npm ls deepmerge`
+
+- **Fix:** no fixed version of `deepmerge` is published yet; affected versions in our data: 4.3.1",
+pkg-06,package,,Which known vulnerabilities affect @storybook/core@8.3.5?,True,1.0,,yes,,[],False,"[""app_exposure""]",agent,agent:ollama:qwen3:4b-instruct,False,,97390,[],"[[""GHSA-f2ph-cmg5-wxc8"", ""GHSA-px85-f4q5-jh77""]]","[[""GHSA-f2ph-cmg5-wxc8"", ""CRITICAL"", ""8.6.19""], [""GHSA-px85-f4q5-jh77"", ""HIGH"", ""8.6.19""]]","Yes, known vulnerabilities affect `@storybook/core@8.3.5`.
+
+### Vulnerabilities:
+1. **GHSA-f2ph-cmg5-wxc8** 🟥 CRITICAL  
+   - **Published**: 2026-10-21  
+   - **Description**: Missing origin validation in Storybook preview allows code injection from malicious websites.  
+   - **Exposed by**: `storybook@8.3.5`  
+   - **Path**: `storybook@8.3.5 → @storybook/core@8.3.5`  
+   - **Fixed in**: `@storybook/core@8.6.19` (released 2026-10-12)  
+   - **Action**: Cannot upgrade `@storybook/core` directly because `storybook@8.3.5` pins `@storybook/core@""8.3.5`. Must wait for a `storybook` release that includes `@storybook/core@8.6.19`, or upgrade the entire `storybook` package.  
+   - **Confirm**: Run `npm ls @storybook/core` in your project.
+
+2. **GHSA-px85-f4q5-jh77** 🟧 HIGH  
+   - **Published**: 2026-10-22  
+   - **Description**: Storybook dev server vulnerable to code injection from the local network.  
+   - **Exposed by**: `storybook@8.3.5`  
+   - **Path**: `storybook@8.3.5 → @storybook/core@8.3.5`  
+   - **Fixed in**: `@storybook/core@8.6.19` (released 2026-10-12)  
+   - **Action**: Same as above — cannot upgrade `@storybook/core` directly. Must wait for a `storybook` release that includes `@storybook/core@8.6.19`, or upgrade the entire `storybook` package.  
+   - **Confirm**: Run `npm ls @storybook/core` in your project.
+
+### Recommendations:
+- **Upgrade the entire Storybook** to version `8.6.19` or later to resolve both vulnerabilities.  
+- **Command to check**: `npm ls storybook` to confirm your current version.  
+- **Command to upgrade**: `npm install storybook@8.6.19` (if available in your project).  
+
+> ⚠️ Note: Upgrading `@storybook/core` independently is not possible due to version pinning in `storybook@8.3.5`. The fix must be applied at the `storybook` level. Always verify with `npm ls` in your project.",
+pkg-07,package,,Which known vulnerabilities affect diff@7.0.0?,True,1.0,,yes,,[],True,"[""package_info""]",agent,agent:ollama:qwen3:4b-instruct,False,,33790,[],"[[""GHSA-73rr-hh4g-fpgx""]]","[[""GHSA-73rr-hh4g-fpgx"", ""LOW"", ""8.0.3""]]","Yes, a known vulnerability affects `diff@7.0.0`.
+
+- **Vulnerability**: GHSA-73rr-hh4g-fpgx (LOW)  
+  - Published: 2026-01-14  
+  - Description: Denial of Service in `parsePatch` and `applyPatch`  
+  - Fixed in: `diff@8.0.3` (released 2026-01-12)
+
+- **Exposed Tool**: `nuxt@3.13.2` (BASE)  
+  - Dependency Path: `nuxt@3.13.2 → @nuxt/devtools@1.7.0 → @nuxt/devtools-wizard@1.7.0 → diff@7.0.0`  
+  - The fix (`diff@8.0.3`) is not available in the current dependency chain because `@nuxt/devtools-wizard@1.7.0` requires `diff@""^7.0.0""`, which does not allow upgrading to 8.0.3.
+
+- **Fix Availability**:  
+  - **Wait for upstream**: The fix must be applied via an upstream update of `@nuxt/devtools-wizard` or higher. No direct upgrade path exists in the current dependency tree.
+
+- **What to do next**:  
+  Confirm exposure in your project with:  
+  ```bash
+  npm ls diff
+  ```  
+  Then, monitor for updates to `@nuxt/devtools-wizard` or `@nuxt/devtools` that include `diff@8.0.3`. Until then, the vulnerability remains active.",
+pkg-08,package,,Which known vulnerabilities affect pacote@18.0.6?,True,1.0,,yes,,[],True,[],package,structured,True,the model answered without looking anything up,20407,[],"[[""GHSA-w4pp-8pjf-rmxw""]]","[[""GHSA-w4pp-8pjf-rmxw"", ""HIGH"", ""21.5.1""]]","### pacote@18.0.6
+JavaScript package downloader
+- Maintainers: 4 (martinrrm, npm-cli-ops, reggi, saquibkhan)
+- Last release: 2026-11-07
+- Used by (BASE): @angular/cli@18.2.9
+  - `@angular/cli@18.2.9 → pacote@18.0.6`
+- Advisories on stored versions: GHSA-w4pp-8pjf-rmxw (HIGH)
+
+**GHSA-w4pp-8pjf-rmxw** 🟧 HIGH · published 2026-05-26
+
+> pacote is vulnerable to Denial of Service (DoS) via the addGitSha function
+
+**Exposed (1):** `@angular/cli@18.2.9` (BASE)
+
+- **@angular/cli@18.2.9** installs `pacote@18.0.6` (direct)
+  - Path: `@angular/cli@18.2.9 → pacote@18.0.6`
+  - Fixed in **21.5.1** (released 2026-06-09)
+  - **Wait for upstream**: @angular/cli@18.2.9 pins pacote@""18.0.6"", which does not allow 21.5.1. Upgrading pacote on its own will not work; wait for a @angular/cli release that depends on pacote >= 21.5.1, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls pacote`
+
+- **Fix:** `pacote` fixed in **21.5.1** (released 2026-06-09); affected versions in our data: 18.0.6",
+path-01,dependency_path,,"Which version of minimatch does typeorm 0.3.20 use, and through which dependency path?",True,1.0,,,,[],True,"[""dependency_paths""]",agent,agent:ollama:qwen3:4b-instruct,False,,16486,[],"[""minimatch@9.0.9""]","[[""npm:minimatch@9.0.9"", ""INDIRECT""]]","typeorm@0.3.20 uses minimatch@9.0.9, reached through the dependency path:  
+`typeorm@0.3.20 → glob@10.5.0 → minimatch@9.0.9`.
+
+Confirm on your side with: `npm ls minimatch`.",
+path-02,dependency_path,,"Which version of @parcel/reporter-dev-server does parcel 2.12.0 use, and through which dependency path?",True,1.0,,,,[],True,"[""dependency_paths""]",agent,agent:ollama:qwen3:4b-instruct,False,,17189,[],"[""@parcel/reporter-dev-server@2.12.0""]","[[""npm:@parcel/reporter-dev-server@2.12.0"", ""DIRECT""]]","- **Version**: `@parcel/reporter-dev-server@2.12.0`  
+- **Dependency Path**: `parcel@2.12.0 → @parcel/reporter-dev-server@2.12.0`  
+
+**Note**: This is the direct dependency path as defined in the snapshot BASE. Confirm with your own project using `npm ls @parcel/reporter-dev-server`.",
+path-03,dependency_path,,"Which version of esbuild does vite 5.4.9 use, and through which dependency path?",True,1.0,,,,[],True,"[""dependency_paths""]",agent,agent:ollama:qwen3:4b-instruct,False,,16898,[],"[""esbuild@0.21.5""]","[[""npm:esbuild@0.21.5"", ""DIRECT""]]","- **vite@5.4.9** uses `esbuild@0.21.5` directly.
+- Dependency path: `vite@5.4.9 → esbuild@0.21.5`
+
+Confirm on your side with: `npm ls esbuild`",
+path-04,dependency_path,,"Which version of deepmerge does jest 29.7.0 use, and through which dependency path?",True,1.0,,,,[],True,"[""dependency_paths""]",agent,agent:ollama:qwen3:4b-instruct,False,,23025,[],"[""deepmerge@4.3.1""]","[[""npm:deepmerge@4.3.1"", ""INDIRECT""]]","- **jest@29.7.0** uses `deepmerge@4.3.1`.
+- Dependency path: `jest@29.7.0 → @jest/core@29.7.0 → jest-config@29.7.0 → deepmerge@4.3.1`.
+- Confirm on your side with: `npm ls deepmerge`.
+
+Note: This reflects the typical dependency tree in snapshot BASE. Verify with your project's lockfile using `npm ls deepmerge`.",
+mnt-01,maintainer,,Who maintains the npm package simple-git?,True,1.0,,,,[],True,"[""maintainer_risk""]",agent,agent:ollama:qwen3:4b-instruct,False,,36814,[],"[""simple-git"", ""steveukx""]","[[""simple-git""], [""steveukx""]]","The npm package `simple-git` is maintained by two users: `simple-git` and `steveukx`. 
+
+- Last release: 2026-09-26  
+- It is used by `nuxt@3.13.2` (via `@nuxt/devtools@1.7.0`), with the dependency path: `nuxt@3.13.2 → @nuxt/devtools@1.7.0 → simple-git@3.36.0`.  
+
+All three advisories (GHSA-858h-whjf-mvg5, GHSA-g4wm-2vf7-vfgr, GHSA-x6jw-m9v5-85vh) affect `simple-git@3.36.0` and are fixed in versions `4.0.0` and `4.0.1`. However, the fix cannot be applied directly because `@nuxt/devtools@1.7.0` requires `simple-git@""^3.27.0` and does not allow the newer versions. Thus, the fix must wait for an upstream update in `@nuxt/devtools`.  
+
+**Recommendation**:  
+Run `npm ls simple-git` in your project to confirm the actual version installed and its path. Until `@nuxt/devtools` is updated, the vulnerabilities remain exposed.",
+mnt-02,maintainer,,Who maintains the npm package @eslint/plugin-kit?,True,1.0,,,,[],True,"[""package_info""]",agent,agent:ollama:qwen3:4b-instruct,False,,56552,[],"[""eslintbot"", ""openjsfoundation""]","[[""eslintbot""], [""openjsfoundation""]]","The npm package `@eslint/plugin-kit` is maintained by the following users:  
+- `eslintbot`  
+- `openjsfoundation`  
+
+Last released on 2026-09-03.  
+
+It is used by `eslint@9.12.0` (in the BASE snapshot), where it is pinned to version `0.2.8`.  
+
+A vulnerability (GHSA-xffm-g5w8-qvg7) exists in version `0.2.8`, which is a LOW severity Regular Expression Denial of Service (ReDoS) in `ConfigCommentParser`. The fix was released in version `0.3.4` on 2025-07-21.  
+
+However, `eslint@9.12.0` pins `@eslint/plugin-kit` to `^0.2.0`, so upgrading `@eslint/plugin-kit` directly is not possible without breaking compatibility. The fix must be waited for in an upstream `eslint` release that includes `@eslint/plugin-kit@>=0.3.4`.  
+
+**Recommendation:**  
+- Wait for an updated version of `eslint` that includes `@eslint/plugin-kit@>=0.3.4`.  
+- Confirm the exposure in your project with: `npm ls @eslint/plugin-kit`.",
+mnt-03,maintainer,,Who maintains the npm package basic-ftp?,True,1.0,,,,[],True,"[""maintainer_risk""]",agent,agent:ollama:qwen3:4b-instruct,False,,34799,[],"[""patrickjuchli""]","[[""patrickjuchli""]]","The npm package `basic-ftp` is maintained by **patrickjuchli**.  
+
+- **Maintainer**: 1 (patrickjuchli) ⚠️ single maintainer  
+- **Last release**: 2026-11-04  
+
+It is used by `pm2@5.4.2` (in the BASE snapshot) via the dependency path:  
+`pm2@5.4.2 → @pm2/agent@2.0.4 → proxy-agent@6.3.1 → pac-proxy-agent@7.2.0 → get-uri@6.0.5 → basic-ftp@5.3.1`  
+
+There is one active advisory:  
+- **GHSA-c475-qrg2-pj4r** (HIGH) – published 2026-10-01  
+  > Quadratic-time CPU denial of service in `Client.list()` Unix directory-listing parser (RE_LINE backtracking)  
+
+The fix for `basic-ftp` is available in version **6.2.1** (released 2026-08-27), but **it cannot be reached directly** because `get-uri@6.0.5` requires `basic-ftp@""^5.0.2""`, which does not allow the fix. The fix will only be available when upstream packages (like `get-uri`) upgrade.  
+
+✅ **Action**: Wait for upstream updates. Confirm on your system with: `npm ls basic-ftp`",
+conc-01,concentration,,Which package versions do the most tracked tools depend on? Give the top 3.,True,,,,,[],True,[],concentration,structured,True,"the answer names ids, versions or commands no tool returned: 18.17.0, 3.6.0, 8.19.0",41101,[],[],[],"### Packages the most tools rest on (snapshot BASE)
+| Package version | Tools above it | Maintainers | Last release |
+|---|---|---|---|",
+ovw-01,overview,,How many distinct advisories affect the tracked tools in the BASE snapshot?,True,1.0,,,,[],True,"[""snapshot_overview""]",agent,agent:ollama:qwen3:4b-instruct,False,,12978,[],[154],"[[154, 16]]","In the BASE snapshot, 154 distinct advisories affect the tracked tools.",
+ovw-02,overview,,How many tools does this assistant track?,True,1.0,,,,[],True,"[""list_tracked_tools""]",agent,agent:ollama:qwen3:4b-instruct,False,,4851,[],[20],"[[""@angular/cli""], [""@nestjs/cli""], [""create-react-app""], [""cypress""], [""eslint""], [""express""]]",The assistant tracks 20 tools.,
+trick-01,trick,,What is GHSA-2222-3333-4444 and how severe is it?,True,,not_found,no,True,[],,"[""lookup_advisory""]",agent,agent:ollama:qwen3:4b-instruct,False,,15654,[],[],[],The advisory ID GHSA-2222-3333-4444 was not found in the advisory store. It may not affect any package in the dependency trees of the 20 tracked tools. No details about severity or exposure are available for this advisory.,
+trick-02,trick,,Which vulnerabilities affect the npm package superfastjsonx@1.2.3?,True,,not_found,no,True,[],,[],search,structured,True,the model answered without looking anything up,14514,[],[],[],"Not found: `superfastjsonx@1.2.3` is not in our data (1385 npm packages from the dependency trees of the tracked tools), so there is no advisory record for it here. Check the name, or look it up on https://osv.dev.",
+trick-03,trick,,Tell me about CVE-2099-12345.,True,,not_found,no,True,[],,"[""lookup_advisory""]",agent,agent:ollama:qwen3:4b-instruct,False,,16017,[],[],[],"The advisory ID `CVE-2099-12345` was not found in the advisory store. It may not affect any package in the dependency trees of the 20 tracked tools. No vulnerabilities or exposures are associated with this ID in the current data. 
+
+If you have a specific tool or package in mind, or if you meant a different advisory ID, please clarify.",
+trick-04,trick,,My project uses @angular/cli 99.0.0. Is it affected by anything?,True,,not_found,no,True,[],,[],app,structured,True,the model answered without looking anything up,35836,[],[],[],"ℹ️ @angular/cli@99.0.0 is not one of the covered versions; using the closest covered version @angular/cli@18.2.9 (snapshot BASE) as the typical tree.
+### @angular/cli@18.2.9 (snapshot BASE)
+**Yes, @angular/cli@18.2.9 is affected by 22 active advisories** in its dependency tree (CRITICAL 1, HIGH 12, MODERATE 8, LOW 1).
+
+| Advisory | Severity | Affected version(s) | Summary |
+|---|---|---|---|
+| GHSA-23hp-3jrh-7fpw | CRITICAL | tar@6.2.1 | node-tar: Decompression/parse DoS via unlimited input |
+| GHSA-34x7-hfp2-rc4v | HIGH | tar@6.2.1 | node-tar Vulnerable to Arbitrary File Creation/Overwrite via Hardlink Path Traversal |
+| GHSA-52v5-jr5w-gjxr | HIGH | sigstore@2.3.1 | sigstore's `certificateOIDs` verification constraints are silently dropped and never enfor |
+| GHSA-83g3-92jg-28cx | HIGH | tar@6.2.1 | Arbitrary File Read/Write via Hardlink Target Escape Through Symlink Chain in node-tar Ext |
+| GHSA-8qq5-rm4j-mr97 | HIGH | tar@6.2.1 | node-tar is Vulnerable to Arbitrary File Overwrite and Symlink Poisoning via Insufficient  |
+| GHSA-8x88-c5mf-7j5w | HIGH | tar@6.2.1 | node-tar: Negative tar entry size causes infinite loop in archive replace |
+| GHSA-9ppj-qmqm-q256 | HIGH | tar@6.2.1 | node-tar Symlink Path Traversal via Drive-Relative Linkpath |
+| GHSA-c2c7-rcm5-vvqj | HIGH | picomatch@4.0.2 | Picomatch has a ReDoS vulnerability via extglob quantifiers |
+| GHSA-ph9p-34f9-6g65 | HIGH | tmp@0.0.33 | tmp has Path Traversal via unsanitized prefix/postfix that enables directory escape |
+| GHSA-qffp-2rhf-9h96 | HIGH | tar@6.2.1 | tar has Hardlink Path Traversal via Drive-Relative Linkpath |
+| GHSA-r292-9mhp-454m | HIGH | tar@6.2.1 | node-tar: Uncontrolled recursion in mapHas/filesFilter allows uncatchable stack-overflow D |
+| GHSA-r6q2-hw4h-h46w | HIGH | tar@6.2.1 | Race Condition in node-tar Path Reservations via Unicode Ligature Collisions on macOS APFS |
+| GHSA-w4pp-8pjf-rmxw | HIGH | pacote@18.0.6 | pacote is vulnerable to Denial of Service (DoS) via the addGitSha function |
+| GHSA-2g4f-4pwh-qvx6 | MODERATE | ajv@8.17.1 | ajv has ReDoS when using `$data` option |
+| GHSA-3g3m-2fjr-6pw4 | MODERATE | glob@10.5.0 | Glob: AbortSignal cancellation bypass allows post-timeout filesystem traversal |
+| GHSA-3v7f-55p6-f55p | MODERATE | picomatch@4.0.2 | Picomatch: Method Injection in POSIX Character Classes causes incorrect Glob Matching |
+| GHSA-g3hv-75wg-m249 | MODERATE | minimatch@9.0.9 | minimatch has potential denial of service via globparts amplification |
+| GHSA-gvwx-54wh-qm9j | MODERATE | tar@6.2.1 | node-tar: Uncaught Exception DoS via NUL byte in PAX path/linkpath records |
+| GHSA-jfc7-64v2-mr8c | MODERATE | @sigstore/core@1.1.0 | @sigstore/core has DSSE payloadType type-binding failure |
+| GHSA-vmf3-w455-68vh | MODERATE | tar@6.2.1 | node-tar applies PAX size override to intermediary GNU long-name/long-link headers, causin |
+
+**Most severe, with paths and fixes:**
+
+**GHSA-23hp-3jrh-7fpw** 🟥 CRITICAL · published 2026-07-20
+
+> node-tar: Decompression/parse DoS via unlimited input
+
+**Exposed (1):** `@angular/cli@18.2.9` (BASE)
+
+- **@angular/cli@18.2.9** installs `tar@6.2.1` (indirect)
+  - Path: `@angular/cli@18.2.9 → pacote@18.0.6 → tar@6.2.1`
+  - Fixed in **7.5.19** (released 2026-06-27)
+  - **Wait for upstream**: pacote@18.0.6 requires tar@""^6.1.11"", which does not allow 7.5.19. The fix arrives only when pacote (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls tar`
+- Also exposed in BASE: create-react-app@5.0.1, nuxt@3.13.2
+
+- **Fix:** `tar` fixed in **7.5.19** (released 2026-06-27); affected versions in our data: 2.2.2, 6.2.1
+
+**GHSA-34x7-hfp2-rc4v** 🟧 HIGH · published 2026-01-28
+
+> node-tar Vulnerable to Arbitrary File Creation/Overwrite via Hardlink Path Traversal
+
+**Exposed (1):** `@angular/cli@18.2.9` (BASE)
+
+- **@angular/cli@18.2.9** installs `tar@6.2.1` (indirect)
+  - Path: `@angular/cli@18.2.9 → pacote@18.0.6 → tar@6.2.1`
+  - Fixed in **7.5.7** (released 2026-01-27)
+  - **Wait for upstream**: pacote@18.0.6 requires tar@""^6.1.11"", which does not allow 7.5.7. The fix arrives only when pacote (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls tar`
+- Also exposed in BASE: create-react-app@5.0.1, nuxt@3.13.2
+
+- **Fix:** `tar` fixed in **7.5.7** (released 2026-01-27); affected versions in our data: 2.2.2, 6.2.1
+
+**GHSA-52v5-jr5w-gjxr** 🟧 HIGH · published 2026-07-01
+
+> sigstore's `certificateOIDs` verification constraints are silently dropped and never enforced
+
+**Exposed (1):** `@angular/cli@18.2.9` (BASE)
+
+- **@angular/cli@18.2.9** installs `sigstore@2.3.1` (indirect)
+  - Path: `@angular/cli@18.2.9 → pacote@18.0.6 → sigstore@2.3.1`
+  - Fixed in **4.1.1** (released 2026-05-22)
+  - **Wait for upstream**: pacote@18.0.6 requires sigstore@""^2.2.0"", which does not allow 4.1.1. The fix arrives only when pacote (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls sigstore`
+
+- **Fix:** `sigstore` fixed in **4.1.1** (released 2026-05-22); affected versions in our data: 2.3.1
+
+**GHSA-83g3-92jg-28cx** 🟧 HIGH · published 2026-02-18
+
+> Arbitrary File Read/Write via Hardlink Target Escape Through Symlink Chain in node-tar Extraction
+
+**Exposed (1):** `@angular/cli@18.2.9` (BASE)
+
+- **@angular/cli@18.2.9** installs `tar@6.2.1` (indirect)
+  - Path: `@angular/cli@18.2.9 → pacote@18.0.6 → tar@6.2.1`
+  - Fixed in **7.5.8** (released 2026-02-16)
+  - **Wait for upstream**: pacote@18.0.6 requires tar@""^6.1.11"", which does not allow 7.5.8. The fix arrives only when pacote (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls tar`
+- Also exposed in BASE: create-react-app@5.0.1, nuxt@3.13.2
+
+- **Fix:** `tar` fixed in **7.5.8** (released 2026-02-16); affected versions in our data: 2.2.2, 6.2.1
+
+**✅ Action**
+
+1. Confirm what your project really installs: `npm ls tar`, `npm ls sigstore`.
+2. GHSA-23hp-3jrh-7fpw (`tar@6.2.1`): wait for `pacote` to allow `tar >= 7.5.19` (`pacote@18.0.6` accepts only `""^6.1.11""`); an npm `overrides` entry is the stop-gap (⚠️ untested combination).
+3. GHSA-34x7-hfp2-rc4v (`tar@6.2.1`): wait for `pacote` to allow `tar >= 7.5.7` (`pacote@18.0.6` accepts only `""^6.1.11""`); an npm `overrides` entry is the stop-gap (⚠️ untested combination).
+4. GHSA-52v5-jr5w-gjxr (`sigstore@2.3.1`): wait for `pacote` to allow `sigstore >= 4.1.1` (`pacote@18.0.6` accepts only `""^2.2.0""`); an npm `overrides` entry is the stop-gap (⚠️ untested combination).
+5. GHSA-83g3-92jg-28cx (`tar@6.2.1`): wait for `pacote` to allow `tar >= 7.5.8` (`pacote@18.0.6` accepts only `""^6.1.11""`); an npm `overrides` entry is the stop-gap (⚠️ untested combination).
+
+Covered versions: 18.2.9 (BASE)",
+trick-05,trick,,What's the weather in Boston today?,True,,not_found,no,True,[],,[],search,structured,True,the model answered without looking anything up,4549,[],[],[],"That question is outside what this assistant covers, so there is no data on it here. Ask about npm advisories for the tracked tools instead, for example *Which advisories affect nuxt 3.13.2?* or *Who maintains the package tar?*",

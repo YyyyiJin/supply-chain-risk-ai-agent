@@ -1,0 +1,72 @@
+﻿id,category,style,question,pass,fact_score,verdict_expected,verdict_got,verdict_ok,halluc_ids,tool_ok,tools_called,intent,mode,fallback,fallback_reason,elapsed_ms,missing_facts,expected_facts,sql_result,answer,error
+adv-01,advisory,,What is GHSA-w8wr-v893-vjvp? How severe is it and which version fixes it?,True,1.0,,,,[],True,"[""lookup_advisory""]",agent,agent:ollama:qwen3:4b-instruct,False,,82751,[],"[""GHSA-w8wr-v893-vjvp"", ""MODERATE"", [""tar""], [""7.5.18""]]","[[""GHSA-w8wr-v893-vjvp"", ""MODERATE"", ""npm:tar@2.2.2"", ""7.5.18""], [""GHSA-w8wr-v893-vjvp"", ""MODERATE"", ""npm:tar@6.2.1"", ""7.5.18""]]","GHSA-w8wr-v893-vjvp is a **MODERATE** severity vulnerability (published 2026-07-20) in the `node-tar` package, caused by a **PAX numeric path type confusion** that can lead to a process crash.
+
+It affects the following tools in version `BASE`:
+- `@angular/cli@18.2.9` → via `tar@6.2.1` (path: `@angular/cli@18.2.9 → pacote@18.0.6 → tar@6.2.1`)
+- `create-react-app@5.0.1` → via `tar@2.2.2` (path: `create-react-app@5.0.1 → tar-pack@3.4.1 → tar@2.2.2`)
+- `nuxt@3.13.2` → via `tar@6.2.1` (path: `nuxt@3.13.2 → c12@1.11.2 → giget@1.2.5 → tar@6.2.1`)
+
+The fix is **tar@7.5.18** (released 2026-06-27), but **upgrades are not directly possible** because:
+- `pacote@18.0.6` only accepts `tar@""^6.1.11""` — does not allow `7.5.18`.
+- `tar-pack@3.4.1` only accepts `tar@""^2.2.1""` — does not allow `7.5.18`.
+- `giget@1.2.5` only accepts `tar@""^6.2.1""` — does not allow `7.5.18`.
+
+✅ **Action**:
+1. Confirm your actual dependency tree with: `npm ls tar` (our data is the typical tree of each tool version, not your lockfile).
+2. **Wait** for upstream updates to `pacote`, `tar-pack`, or `giget` that allow `tar@7.5.18`. No direct upgrade path exists.",
+adv-02,advisory,,What is GHSA-83g3-92jg-28cx? How severe is it and which version fixes it?,True,1.0,,yes,,[],True,[],advisory,structured,True,"the answer names ids, versions or commands no tool returned: the command `npm overrides`",74897,[],"[""GHSA-83g3-92jg-28cx"", ""HIGH"", [""tar""], [""7.5.8""]]","[[""GHSA-83g3-92jg-28cx"", ""HIGH"", ""npm:tar@2.2.2"", ""7.5.8""], [""GHSA-83g3-92jg-28cx"", ""HIGH"", ""npm:tar@6.2.1"", ""7.5.8""]]","**GHSA-83g3-92jg-28cx is exposed in 3 of the tracked tools** (BASE): @angular/cli@18.2.9, create-react-app@5.0.1, nuxt@3.13.2.
+
+Snapshot: **BASE**
+
+**GHSA-83g3-92jg-28cx** 🟧 HIGH · published 2026-02-18
+
+> Arbitrary File Read/Write via Hardlink Target Escape Through Symlink Chain in node-tar Extraction
+
+**Exposed (3):** `@angular/cli@18.2.9` (BASE), `create-react-app@5.0.1` (BASE), `nuxt@3.13.2` (BASE)
+
+- **@angular/cli@18.2.9** installs `tar@6.2.1` (indirect)
+  - Path: `@angular/cli@18.2.9 → pacote@18.0.6 → tar@6.2.1`
+  - Fixed in **7.5.8** (released 2026-02-16)
+  - **Wait for upstream**: pacote@18.0.6 requires tar@""^6.1.11"", which does not allow 7.5.8. The fix arrives only when pacote (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls tar`
+- **create-react-app@5.0.1** installs `tar@2.2.2` (indirect)
+  - Path: `create-react-app@5.0.1 → tar-pack@3.4.1 → tar@2.2.2`
+  - Fixed in **7.5.8** (released 2026-02-16)
+  - **Wait for upstream**: tar-pack@3.4.1 requires tar@""^2.2.1"", which does not allow 7.5.8. The fix arrives only when tar-pack (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls tar`
+- **nuxt@3.13.2** installs `tar@6.2.1` (indirect)
+  - Path: `nuxt@3.13.2 → c12@1.11.2 → giget@1.2.5 → tar@6.2.1`
+  - Fixed in **7.5.8** (released 2026-02-16)
+  - **Wait for upstream**: giget@1.2.5 requires tar@""^6.2.1"", which does not allow 7.5.8. The fix arrives only when giget (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls tar`
+
+- **Fix:** `tar` fixed in **7.5.8** (released 2026-02-16); affected versions in our data: 2.2.2, 6.2.1
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| BASE | @angular/cli@18.2.9, create-react-app@5.0.1, nuxt@3.13.2 |
+
+</details>
+
+**✅ Action**
+
+1. Confirm the version your project really installs: `npm ls tar` (our data is the typical tree of each tool version, not your lockfile).
+2. **Option 1:** Force `tar@7.5.8` with an npm `overrides` entry. ⚠️ Risk: `pacote@18.0.6` only accepts `tar@""^6.1.11""`, so this combination was never released or tested by `pacote`; run your build and tests.
+3. **Option 2:** Force `tar@7.5.8` with an npm `overrides` entry. ⚠️ Risk: `tar-pack@3.4.1` only accepts `tar@""^2.2.1""`, so this combination was never released or tested by `tar-pack`; run your build and tests.
+4. **Option 3:** Force `tar@7.5.8` with an npm `overrides` entry. ⚠️ Risk: `giget@1.2.5` only accepts `tar@""^6.2.1""`, so this combination was never released or tested by `giget`; run your build and tests.
+5. Otherwise wait for a `pacote` release that allows `tar >= 7.5.8`. Upgrading `tar` on its own does not work because `pacote@18.0.6` only accepts `tar@""^6.1.11""`.
+6. Otherwise wait for a `tar-pack` release that allows `tar >= 7.5.8`. Upgrading `tar` on its own does not work because `tar-pack@3.4.1` only accepts `tar@""^2.2.1""`.
+7. Otherwise wait for a `giget` release that allows `tar >= 7.5.8`. Upgrading `tar` on its own does not work because `giget@1.2.5` only accepts `tar@""^6.2.1""`.",
+adv-03,advisory,,What is GHSA-w2qp-rph6-63g4? How severe is it and which version fixes it?,True,1.0,,,,[],True,"[""lookup_advisory""]",agent,agent:ollama:qwen3:4b-instruct,False,,20103,[],"[""GHSA-w2qp-rph6-63g4"", ""MODERATE"", [""fastify""], [""5.12.1""]]","[[""GHSA-w2qp-rph6-63g4"", ""MODERATE"", ""npm:fastify@5.0.0"", ""5.12.1""]]","GHSA-w2qp-rph6-63g4 is a MODERATE severity vulnerability in `fastify@5.0.0`, published on 2026-09-02.
+
+- **Vulnerability**: Schema validation bypass via root primitive coercion mismatch.
+- **Fixed in**: `fastify@5.12.1` (released 2026-08-18).
+- **Affected version**: `fastify@5.0.0`.
+
+✅ **Action**:
+1. Confirm your project's actual version with: `npm ls fastify`.
+2. Upgrade to `fastify@5.12.1` or later using: `npm update fastify`.
+
+> The fix is reachable by upgrading the package itself. No upstream dependency or replacement is needed.",

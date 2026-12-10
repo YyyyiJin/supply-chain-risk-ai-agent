@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Supply-Chain Risk Assistant</title>
+  <link rel="stylesheet" href="/static/style.css?v=10">
+</head>
+<body>
+  <div class="app">
+    <header class="top">
+      <div class="brand">
+        <span class="logo" aria-hidden="true">⛓</span>
+        <div class="brand-text">
+          <div class="title-row">
+            <span class="title">Supply-chain risk assistant</span>
+            <span class="badge" title="Answers come only from the loaded advisory and dependency snapshots"><span class="dot"></span>reads live data only</span>
+          </div>
+          <div class="subtitle" id="status">Loading data…</div>
+        </div>
+      </div>
+      <button class="ghost" id="toggleSettings" aria-expanded="false" title="My tools and snapshot">My tools ▾</button>
+    </header>
+
+    <section class="settings" id="settings" hidden>
+      <div class="section-label">My tools</div>
+      <div class="row">
+        <label for="appSelect">Tool</label>
+        <select id="appSelect"></select>
+        <label for="versionSelect">Version</label>
+        <select id="versionSelect"></select>
+        <button id="addTool">Add</button>
+      </div>
+      <div class="chips" id="myTools" aria-label="Selected tools"></div>
+      <div class="section-label">Data and answer mode</div>
+      <div class="row">
+        <label for="snapshotSelect">Snapshot</label>
+        <select id="snapshotSelect"></select>
+        <label for="modeSelect">Answer</label>
+        <select id="modeSelect" title="How the language model is used">
+          <option value="agent">Agent: model picks the lookups</option>
+          <option value="rewrite">v1: fixed lookups + model rewrite</option>
+          <option value="structured">Structured only (no model)</option>
+        </select>
+      </div>
+      <p class="hint">Answers describe the typical dependency tree of each tool version in a snapshot.
+        Confirm with your own lockfile (<code>npm ls &lt;package&gt;</code>).</p>
+    </section>
+
+    <main class="chat" id="chat" aria-live="polite">
+      <div class="welcome" id="welcome">
+        <div class="section-label">Welcome</div>
+        <p>Ask what an npm advisory means for the 20 tracked tools: who is exposed, by which dependency path,
+          and whether the fix can be reached.</p>
+        <div class="section-label">Try asking</div>
+        <div class="examples" id="examples"></div>
+      </div>
+    </main>
+
+    <div class="quick" id="quick" aria-label="Common questions"></div>
+    <form class="composer" id="composer">
+      <textarea id="input" rows="1" autofocus placeholder="Ask a question in English, press Enter to send." aria-label="Your question"></textarea>
+      <button type="submit" id="send" aria-label="Send">Send</button>
+    </form>
+  </div>
+  <script src="/static/app.js?v=13"></script>
+</body>
+</html>

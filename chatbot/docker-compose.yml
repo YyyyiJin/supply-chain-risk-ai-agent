@@ -1,0 +1,25 @@
+services:
+  chatbot:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file: .env
+    environment:
+      # With the ollama profile below, Ollama is reachable by its service name.
+      # If Ollama runs on your laptop instead, use http://host.docker.internal:11434.
+      # MOVING TO AZURE: drop this line and set LLM_PROVIDER=azure_openai + AZURE_OPENAI_* in .env.
+      OLLAMA_BASE_URL: ${OLLAMA_BASE_URL_IN_DOCKER:-http://ollama:11434}
+    restart: unless-stopped
+
+  # Optional local language model. Start with: docker compose --profile ollama up
+  # then once: docker compose exec ollama ollama pull llama3.1:8b
+  ollama:
+    image: ollama/ollama:latest
+    profiles: ["ollama"]
+    volumes:
+      - ollama:/root/.ollama
+    ports:
+      - "11434:11434"
+
+volumes:
+  ollama:

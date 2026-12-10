@@ -1,0 +1,71 @@
+﻿id,category,style,question,pass,fact_score,verdict_expected,verdict_got,verdict_ok,halluc_ids,tool_ok,tools_called,intent,mode,fallback,fallback_reason,elapsed_ms,missing_facts,expected_facts,sql_result,answer,error
+adv-01,advisory,,What is GHSA-fxqj-rqcc-2cmp? How severe is it and which version fixes it?,True,1.0,,,,[],True,"[""lookup_advisory""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,14224,[],"[""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", [""postcss""], [""8.5.23""]]","[[""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", ""npm:postcss@8.4.31"", ""8.5.23""], [""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", ""npm:postcss@8.5.8"", ""8.5.23""], [""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", ""npm:postcss@8.5.6"", ""8.5.23""], [""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", ""npm:postcss@8.5.3"", ""8.5.23""], [""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", ""npm:postcss@8.4.47"", ""8.5.23""], [""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", ""npm:postcss@8.4.14"", ""8.5.23""]]","**GHSA-fxqj-rqcc-2cmp** is a **Moderate** severity vulnerability (published on August 3, 2026) affecting PostCSS titled *""PostCSS: incomplete fix of GHSA-6g55-p6wh-862q — attacker-controlled sourceMappingURL reads arbitrary .map files when `from` is unset""*.
+
+### Severity and Fix
+- **Severity:** Moderate
+- **Fixed Version:** `postcss` **8.5.23** (released July 24, 2026)
+
+### Tool Exposure
+In the current snapshot (`W2026_47`), no tracked tools install an affected version. However, historical and other snapshot contexts show exposure in various versions of tools such as `next`, `nuxt`, and `vite` depending on the snapshot. 
+
+Because no specific tool or version is currently exposed in this snapshot, please verify your project's lockfile directly if you use PostCSS as a direct or indirect dependency.",
+adv-02,advisory,,What is GHSA-rq7h-c2jc-7f22? How severe is it and which version fixes it?,True,1.0,,no,,[],True,"[""lookup_advisory""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,12241,[],"[""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", [""vite""], [""6.4.4"", ""7.3.7"", ""8.1.6"", ""8.3.3""]]","[[""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", ""npm:vite@6.4.3"", ""6.4.4""], [""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", ""npm:vite@5.4.21"", ""6.4.4""], [""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", ""npm:vite@5.4.9"", ""6.4.4""], [""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", ""npm:vite@8.3.0"", ""8.3.3""], [""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", ""npm:vite@7.3.1"", ""7.3.7""], [""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", ""npm:vite@8.0.1"", ""8.1.6""]]","**GHSA-rq7h-c2jc-7f22** is a **Moderate** severity vulnerability (published 2026-10-21) affecting **Vite**, where files outside `server.fs.allow` could be served when project paths match system paths on non-Windows machines.
+
+### Severity and Fixes
+- **Severity:** Moderate
+- **Fix Versions:** 
+  - `vite` fixed in **6.4.4** (or higher)
+  - `vite` fixed in **7.3.7** (or higher)
+  - `vite` fixed in **8.1.6** (or higher)
+  - `vite` fixed in **8.3.3** (or higher)
+
+### Tool Exposure & Snapshots
+
+Depending on the snapshot or tracked tool version in use, exposure varies:
+
+- **Pinned baseline snapshot (BASE):** Affected. It exposes `nuxt@3.13.2` and `vite@5.4.9`.
+- **Latest weekly snapshot (CUR / W2026_47):** No tracked tool in the default weekly snapshot installs an affected version. However, historical and other snapshot versions (such as BASE, 6MO, 12MO, 18MO, 24MO, and 36MO) do expose affected versions of `vite` and `nuxt` (e.g., `nuxt@3.13.2` with `vite@5.4.9` in BASE, and `nuxt@4.5.2` with `vite@8.3.0` in CUR).
+
+### What to do next
+Confirm whether your project is affected by checking your own lockfile. If you are using an affected version of Vite, upgrade to one of the fixed versions listed above.",
+adv-03,advisory,,What is GHSA-qv5m-9pm6-hqp3? How severe is it and which version fixes it?,False,0.75,,,,[],True,"[""lookup_advisory""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,4771,"[""text=MODERATE""]","[""GHSA-qv5m-9pm6-hqp3"", ""MODERATE"", [""@hono/node-server""], [""2.1.6""]]","[[""GHSA-qv5m-9pm6-hqp3"", ""MODERATE"", ""npm:@hono/node-server@2.1.1"", ""2.1.6""]]","**GHSA-qv5m-9pm6-hqp3** is a moderate-severity security advisory (CVSS 5.3, published 2026-11-12) affecting `@hono/node-server`. 
+
+### Details
+- **Vulnerability:** Unhandled `ECONNRESET` on the socket during an asynchronous WebSocket upgrade, which crashes the process.
+- **Affected Version:** `2.1.1` (in our data)
+- **Fix Version:** Fixed in `@hono/node-server` **2.1.6** (released 2026-11-02).
+
+### Impact on Tracked Tools
+- **Current Weekly Snapshot (`W2026_47`):** No tracked tool installs an affected version.
+- **`CUR` Snapshot:** `@angular/cli@22.1.8` is exposed in that specific snapshot.
+
+Because none of the tracked tools in the active `W2026_47` snapshot are exposed, no action is required for the tracked tool baseline. If you use `@hono/node-server` directly in your own project, please confirm with your lockfile and upgrade to version `2.1.6` or later.",
+adv-04,advisory,,What is GHSA-p498-v437-472g? How severe is it and which version fixes it?,True,1.0,,no,,[],True,[],advisory,structured,True,"gemini request failed: every model failed (gemini-3.5-flash-lite ReadTimeout, gemini-3.5-flash ReadTimeout)",30205,[],"[""GHSA-p498-v437-472g"", ""MODERATE"", [""@humanfs/node""], [""0.16.8""]]","[[""GHSA-p498-v437-472g"", ""MODERATE"", ""npm:@humanfs/node@0.16.7"", ""0.16.8""], [""GHSA-p498-v437-472g"", ""MODERATE"", ""npm:@humanfs/node@0.16.6"", ""0.16.8""]]","Snapshot: **W2026_47**
+
+**GHSA-p498-v437-472g** 🟨 MODERATE · published 2026-09-02
+
+> humanfs: Recursive copy follows symlinked files and copies data from outside the source tree
+
+No tool in the selected snapshot installs an affected version.
+
+- **Fix:** `@humanfs/node` fixed in **0.16.8** (released 2026-04-17); affected versions in our data: 0.16.6, 0.16.7
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| 12MO | eslint@9.36.0 |
+| 18MO | eslint@9.23.0 |
+| 6MO | eslint@10.1.0 |
+
+</details>",
+adv-05,advisory,,What is GHSA-9r54-q6cx-xmh5? How severe is it and which version fixes it?,True,1.0,,,,[],True,"[""lookup_advisory""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,20751,[],"[""GHSA-9r54-q6cx-xmh5"", ""MODERATE"", [""hono""], [""4.11.7""]]","[[""GHSA-9r54-q6cx-xmh5"", ""MODERATE"", ""npm:hono@4.11.4"", ""4.11.7""]]","**GHSA-9r54-q6cx-xmh5** is a security advisory for **Hono** regarding a Cross-Site Scripting (XSS) vulnerability in its `ErrorBoundary` component. 
+
+### Severity and Fix
+* **Severity:** Moderate (CVSS 4.7)
+* **Fixed Version:** `hono` version **4.11.7** (released 2026-01-27). The affected version in our data is `4.11.4`.
+
+### Tracked Tool Exposure
+No tracked tool in the default weekly snapshot (**W2026_47**) installs an affected version. 
+
+*(Note: In the historical 6-month-old snapshot (`6MO`), `prisma@7.5.0` was exposed.)*",

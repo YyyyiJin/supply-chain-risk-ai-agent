@@ -1,0 +1,21 @@
+ApplicationID,AppName,AppPackageKey,Category,BaseVersion,RemovedAt,IsActive
+1,@angular/cli,npm:@angular/cli,Frameworks,18.2.9,,1
+2,@nestjs/cli,npm:@nestjs/cli,Servers,10.4.5,,1
+3,create-react-app,npm:create-react-app,Frameworks,5.0.1,,1
+4,cypress,npm:cypress,Test runners,13.15.0,,1
+5,eslint,npm:eslint,Developer tooling,9.12.0,,1
+6,express,npm:express,Servers,4.21.1,,1
+7,fastify,npm:fastify,Servers,5.0.0,,1
+8,jest,npm:jest,Test runners,29.7.0,,1
+9,next,npm:next,Frameworks,14.2.15,,1
+10,nodemon,npm:nodemon,Operations,3.1.7,,1
+11,nuxt,npm:nuxt,Frameworks,3.13.2,,1
+12,parcel,npm:parcel,Build tools,2.12.0,,1
+13,pm2,npm:pm2,Operations,5.4.2,,1
+14,prisma,npm:prisma,Data access,5.20.0,,1
+15,rollup,npm:rollup,Build tools,4.24.0,,1
+16,socket.io,npm:socket.io,Realtime,4.8.0,,1
+17,storybook,npm:storybook,Developer tooling,8.3.5,,1
+18,typeorm,npm:typeorm,Data access,0.3.20,,1
+19,vite,npm:vite,Build tools,5.4.9,,1
+20,webpack-cli,npm:webpack-cli,Build tools,5.1.4,,1

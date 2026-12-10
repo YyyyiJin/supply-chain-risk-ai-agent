@@ -1,0 +1,28 @@
+{
+  "builtAt": "2026-12-10T16:01:49+00:00",
+  "sourceDatabase": "~/.sscri/work/azure_scri.db",
+  "hyper": true,
+  "warnings": [],
+  "rowCounts": {
+    "tables/dim_snapshot": 9,
+    "tables/dim_application": 20,
+    "tables/dim_package": 2227,
+    "tables/dim_package_version": 6373,
+    "tables/dim_advisory": 1030,
+    "tables/bridge_package_maintainer": 5276,
+    "tables/fact_closure_member": 24382,
+    "tables/fact_exposure": 4802,
+    "tables/fact_exposure_daily": 2988,
+    "tables/fact_graph_metric": 15399,
+    "tables/fact_advisory_fix": 1932,
+    "tables/fact_alert": 176,
+    "checks/check_snapshot_summary": 9,
+    "checks/check_concentration_package": 12933,
+    "checks/check_severity_by_snapshot": 45,
+    "checks/check_disclosure_lead_time": 779,
+    "checks/check_remediation_lag": 1209,
+    "checks/check_remediation_by_snapshot": 9,
+    "checks/check_maintainer_risk": 1357,
+    "checks/check_maintainer_reach": 660
+  }
+}

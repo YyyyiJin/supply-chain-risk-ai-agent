@@ -1,0 +1,58 @@
+﻿id,category,style,question,pass,fact_score,verdict_expected,verdict_got,verdict_ok,halluc_ids,tool_ok,tools_called,intent,mode,fallback,fallback_reason,elapsed_ms,missing_facts,expected_facts,sql_result,answer,error
+adv-01,advisory,,What is GHSA-fxqj-rqcc-2cmp? How severe is it and which version fixes it?,True,1.0,,,,[],True,"[""lookup_advisory""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,1905,[],"[""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", [""postcss""], [""8.5.23""]]","[[""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", ""npm:postcss@8.4.31"", ""8.5.23""], [""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", ""npm:postcss@8.5.8"", ""8.5.23""], [""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", ""npm:postcss@8.5.6"", ""8.5.23""], [""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", ""npm:postcss@8.5.3"", ""8.5.23""], [""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", ""npm:postcss@8.4.47"", ""8.5.23""], [""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", ""npm:postcss@8.4.14"", ""8.5.23""]]","**GHSA-fxqj-rqcc-2cmp** is a **MODERATE** severity security advisory (published August 3, 2026) affecting the **PostCSS** package.
+
+### Vulnerability Details
+* **Description:** An incomplete fix for GHSA-6g55-p6wh-862q where an attacker-controlled `sourceMappingURL` allows reading arbitrary `.map` files when the `from` option is unset.
+* **Severity:** Moderate
+* **Fixed in version:** `postcss@8.5.23` (released July 24, 2026)
+
+### Tool Exposure and Fix Availability
+* **Current Snapshot (W2026_47):** No tracked tool installs an affected version.
+* **Other Snapshots:** Several past snapshots (including BASE with `next@14.2.15`, and others across 6MO, 12MO, 18MO, 24MO, and 36MO) include tools that pull in vulnerable PostCSS versions.
+
+### Recommended Action
+Confirm whether your project depends on an affected version of `postcss` using your own lockfile. If your project uses an affected version, upgrade `postcss` to `8.5.23` or higher.",
+adv-02,advisory,,What is GHSA-rq7h-c2jc-7f22? How severe is it and which version fixes it?,True,1.0,,no,,[],True,"[""lookup_advisory""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,2416,[],"[""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", [""vite""], [""6.4.4"", ""7.3.7"", ""8.1.6"", ""8.3.3""]]","[[""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", ""npm:vite@6.4.3"", ""6.4.4""], [""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", ""npm:vite@5.4.21"", ""6.4.4""], [""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", ""npm:vite@5.4.9"", ""6.4.4""], [""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", ""npm:vite@8.3.0"", ""8.3.3""], [""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", ""npm:vite@7.3.1"", ""7.3.7""], [""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", ""npm:vite@8.0.1"", ""8.1.6""]]","**GHSA-rq7h-c2jc-7f22** is a **Moderate** severity vulnerability in Vite titled *""Files outside `server.fs.allow` could be served when project paths match system paths on non-Windows machine""*.
+
+### Severity and Details
+- **Severity:** Moderate
+- **Description:** On non-Windows machines, files outside of `server.fs.allow` could be served if project paths matched system paths.
+
+### Fixing Versions
+Depending on the Vite major version branch in use, the vulnerability is fixed in:
+- **Vite 6:** fixed in **6.4.4**
+- **Vite 7:** fixed in **7.3.7**
+- **Vite 8:** fixed in **8.1.6** and **8.3.3**
+
+### Tool Exposure and Snapshots
+No tracked tool in the default **W2026_47** snapshot installs an affected version. However, exposure varies across other snapshots (such as BASE, CUR, and historical snapshots), where tools like `nuxt` and `vite` pull in affected versions.
+
+To check your own lockfile, confirm with your project's dependency tree. If your project uses an affected version of `vite`, upgrade to one of the fixed versions listed above.",
+adv-03,advisory,,What is GHSA-qv5m-9pm6-hqp3? How severe is it and which version fixes it?,True,1.0,,yes,,[],True,"[""lookup_advisory""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,2692,[],"[""GHSA-qv5m-9pm6-hqp3"", ""MODERATE"", [""@hono/node-server""], [""2.1.6""]]","[[""GHSA-qv5m-9pm6-hqp3"", ""MODERATE"", ""npm:@hono/node-server@2.1.1"", ""2.1.6""]]","**GHSA-qv5m-9pm6-hqp3** is a **Moderate** severity security advisory (CVSS 5.3, published 2026-11-12) affecting `@hono/node-server`. 
+
+### Details
+* **Vulnerability:** Unhandled `ECONNRESET` on the socket during an asynchronous WebSocket upgrade, which causes the process to crash.
+* **Fixed Version:** `@hono/node-server` version **2.1.6** (vulnerable in 2.1.1).
+* **Tracked Tools Exposure:** None of the tracked tools in the default snapshot (`W2026_47`) install an affected version. However, exposure history shows it affecting `@angular/cli@22.1.8` under the `CUR` snapshot.
+
+### What to do next
+Because no tracked tools in the current snapshot are exposed, no immediate action is needed for the tracked tools themselves. If you use `@hono/node-server` directly in your own project, check your project's lockfile and upgrade `@hono/node-server` to version **2.1.6** or later.",
+adv-04,advisory,,What is GHSA-p498-v437-472g? How severe is it and which version fixes it?,True,1.0,,no,,[],True,"[""lookup_advisory""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,2408,[],"[""GHSA-p498-v437-472g"", ""MODERATE"", [""@humanfs/node""], [""0.16.8""]]","[[""GHSA-p498-v437-472g"", ""MODERATE"", ""npm:@humanfs/node@0.16.7"", ""0.16.8""], [""GHSA-p498-v437-472g"", ""MODERATE"", ""npm:@humanfs/node@0.16.6"", ""0.16.8""]]","**GHSA-p498-v437-472g** is a **MODERATE** severity advisory published on September 2, 2026. It affects `humanfs` (specifically `@humanfs/node` versions `0.16.6` and `0.16.7`), where recursive copy operations improperly follow symlinked files and copy data from outside the intended source tree.
+
+### Severity and Fix
+- **Severity:** Moderate
+- **Fixed Version:** `@humanfs/node@0.16.8` (released April 17, 2026)
+
+### Tool Exposure in W2026_47
+None of the tracked tools in the default snapshot (**W2026_47**) are exposed to this advisory. However, historical snapshots show exposure in past versions of `eslint` (such as `eslint@9.36.0`, `eslint@9.23.0`, and `eslint@10.1.0` in earlier snapshots). 
+
+Because no tracked tools are exposed in the current snapshot, no action is needed for the tracked tools themselves. To check if your own project's direct or transitive dependencies are affected, inspect your lockfile or use `npm ls @humanfs/node`. If an affected version is found in your project, upgrade `@humanfs/node` to `0.16.8` or later.",
+adv-05,advisory,,What is GHSA-9r54-q6cx-xmh5? How severe is it and which version fixes it?,True,1.0,,yes,,[],True,"[""lookup_advisory""]",agent,agent:gemini:gemini-3.5-flash-lite,False,,2205,[],"[""GHSA-9r54-q6cx-xmh5"", ""MODERATE"", [""hono""], [""4.11.7""]]","[[""GHSA-9r54-q6cx-xmh5"", ""MODERATE"", ""npm:hono@4.11.4"", ""4.11.7""]]","**GHSA-9r54-q6cx-xmh5** is a **MODERATE** severity vulnerability (CVSS 4.7) affecting the `hono` package, specifically in the `ErrorBoundary` component where it is vulnerable to Cross-Site Scripting (XSS). 
+
+### Exposure & Fixes
+- **Severity & Status:** Moderate (CVSS 4.7).
+- **Fixed Version:** `hono` version **4.11.7** (released 2026-01-27). The vulnerability affects version `4.11.4` (seen in the 6MO snapshot under `prisma@7.5.0`).
+- **Tracked Tools Status:** No tracked tools in the current snapshot (`W2026_47`) install an affected version.
+
+### What to do next
+Since no tracked tools in the current snapshot are exposed, no immediate action is needed for the tracked tools. If you use `hono` directly in your own projects, check your lockfile and upgrade `hono` to version **4.11.7** or later.",

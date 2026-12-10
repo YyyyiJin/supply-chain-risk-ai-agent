@@ -1,0 +1,1374 @@
+﻿id,category,question,pass,fact_score,verdict_expected,verdict_got,verdict_ok,halluc_ids,tool_ok,tools_called,intent,mode,fallback,fallback_reason,elapsed_ms,missing_facts,expected_facts,sql_result,answer,error
+adv-01,advisory,What is GHSA-96hv-2xvq-fx4p? How severe is it and which version fixes it?,False,0.75,,no,,[],True,[],advisory,structured,False,,5,"[""fixed version=[\""6.2.4\"", \""7.5.11\"", \""8.21.0\""]""]","[""GHSA-96hv-2xvq-fx4p"", ""HIGH"", [""ws""], [""6.2.4"", ""7.5.11"", ""8.21.0""]]","[[""GHSA-96hv-2xvq-fx4p"", ""HIGH"", ""npm:ws@8.20.0"", ""8.21.0""], [""GHSA-96hv-2xvq-fx4p"", ""HIGH"", ""npm:ws@7.5.10"", ""7.5.11""], [""GHSA-96hv-2xvq-fx4p"", ""HIGH"", ""npm:ws@8.18.3"", ""8.21.0""], [""GHSA-96hv-2xvq-fx4p"", ""HIGH"", ""npm:ws@8.17.1"", ""8.21.0""], [""GHSA-96hv-2xvq-fx4p"", ""HIGH"", ""npm:ws@8.18.1"", ""8.21.0""], [""GHSA-96hv-2xvq-fx4p"", ""HIGH"", ""npm:ws@8.18.0"", ""8.21.0""]]","Snapshot: **W2026_44**
+
+**GHSA-96hv-2xvq-fx4p** 🟧 HIGH · CVSS 7.5 · published 2026-06-15
+
+> ws: Memory exhaustion DoS from tiny fragments and data chunks
+
+No tool in the selected snapshot installs an affected version.
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| 12MO | nuxt@4.1.2, pm2@6.0.13, socket.io@4.8.1, storybook@9.1.7 |
+| 18MO | nuxt@3.16.1, pm2@6.0.5, socket.io@4.8.1, storybook@8.6.8 |
+| 24MO | nuxt@3.13.2, pm2@5.4.2, socket.io@4.8.0, storybook@8.3.2 |
+| 36MO | pm2@5.3.0, socket.io@4.7.2, storybook@7.4.4 |
+| 6MO | nuxt@4.4.2, pm2@6.0.14, socket.io@4.8.3, storybook@10.3.1 |
+
+</details>",
+adv-02,advisory,What is GHSA-534h-c3cw-v3h9? How severe is it and which version fixes it?,False,0.75,,no,,[],True,[],advisory,structured,False,,0,"[""fixed version=[\""4.4.7\""]""]","[""GHSA-534h-c3cw-v3h9"", ""MODERATE"", [""nuxt""], [""4.4.7""]]","[[""GHSA-534h-c3cw-v3h9"", ""MODERATE"", ""npm:nuxt@4.4.2"", ""4.4.7""], [""GHSA-534h-c3cw-v3h9"", ""MODERATE"", ""npm:nuxt@4.1.2"", ""4.4.7""]]","Snapshot: **W2026_44**
+
+**GHSA-534h-c3cw-v3h9** 🟨 MODERATE · CVSS 5.5 · published 2026-06-16
+
+> Nuxt dev server vite-node IPC socket is world-connectable on Linux
+
+No tool in the selected snapshot installs an affected version.
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| 12MO | nuxt@4.1.2 |
+| 6MO | nuxt@4.4.2 |
+
+</details>",
+adv-03,advisory,What is GHSA-mp2g-9vg9-f4cg? How severe is it and which version fixes it?,False,0.75,,no,,[],True,[],advisory,structured,False,,0,"[""fixed version=[\""1.15.5\""]""]","[""GHSA-mp2g-9vg9-f4cg"", ""HIGH"", [""h3""], [""1.15.5""]]","[[""GHSA-mp2g-9vg9-f4cg"", ""HIGH"", ""npm:h3@1.15.4"", ""1.15.5""], [""GHSA-mp2g-9vg9-f4cg"", ""HIGH"", ""npm:h3@1.15.1"", ""1.15.5""], [""GHSA-mp2g-9vg9-f4cg"", ""HIGH"", ""npm:h3@1.12.0"", ""1.15.5""], [""GHSA-mp2g-9vg9-f4cg"", ""HIGH"", ""npm:h3@1.8.1"", ""1.15.5""]]","Snapshot: **W2026_44**
+
+**GHSA-mp2g-9vg9-f4cg** 🟧 HIGH · CVSS 8.9 · published 2026-01-15
+
+> h3 v1 has Request Smuggling (TE.TE) issue
+
+No tool in the selected snapshot installs an affected version.
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| 12MO | nuxt@4.1.2 |
+| 18MO | nuxt@3.16.1 |
+| 24MO | nuxt@3.13.2 |
+| 36MO | nuxt@3.7.3 |
+
+</details>",
+adv-04,advisory,What is GHSA-43fc-jf86-j433? How severe is it and which version fixes it?,False,0.75,,no,,[],True,[],advisory,structured,False,,0,"[""fixed version=[\""0.30.3\""]""]","[""GHSA-43fc-jf86-j433"", ""HIGH"", [""axios""], [""0.30.3""]]","[[""GHSA-43fc-jf86-j433"", ""HIGH"", ""npm:axios@0.21.4"", ""0.30.3""]]","Snapshot: **W2026_44**
+
+**GHSA-43fc-jf86-j433** 🟧 HIGH · CVSS 7.5 · published 2026-02-09
+
+> Axios is Vulnerable to Denial of Service via __proto__ Key in mergeConfig
+
+No tool in the selected snapshot installs an affected version.
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| 36MO | pm2@5.3.0 |
+
+</details>",
+adv-05,advisory,What is GHSA-ghr5-ch3p-vcr6? How severe is it and which version fixes it?,False,0.75,,no,,[],True,[],advisory,structured,False,,0,"[""fixed version=[\""3.1.10\""]""]","[""GHSA-ghr5-ch3p-vcr6"", ""MODERATE"", [""ejs""], [""3.1.10""]]","[[""GHSA-ghr5-ch3p-vcr6"", ""MODERATE"", ""npm:ejs@3.1.9"", ""3.1.10""]]","Snapshot: **W2026_44**
+
+**GHSA-ghr5-ch3p-vcr6** 🟨 MODERATE · CVSS 4.0 · published 2024-04-28
+
+> ejs lacks certain pollution protection
+
+No tool in the selected snapshot installs an affected version.
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| 36MO | storybook@7.4.4 |
+
+</details>",
+adv-06,advisory,What is GHSA-33hq-fvwr-56pm? How severe is it and which version fixes it?,False,0.75,,no,,[],True,[],advisory,structured,False,,0,"[""fixed version=[\""5.6.3\""]""]","[""GHSA-33hq-fvwr-56pm"", ""LOW"", [""devalue""], [""5.6.3""]]","[[""GHSA-33hq-fvwr-56pm"", ""LOW"", ""npm:devalue@5.3.2"", ""5.6.3""], [""GHSA-33hq-fvwr-56pm"", ""LOW"", ""npm:devalue@5.1.1"", ""5.6.3""], [""GHSA-33hq-fvwr-56pm"", ""LOW"", ""npm:devalue@5.0.0"", ""5.6.3""], [""GHSA-33hq-fvwr-56pm"", ""LOW"", ""npm:devalue@4.3.2"", ""5.6.3""]]","Snapshot: **W2026_44**
+
+**GHSA-33hq-fvwr-56pm** 🟩 LOW · published 2026-02-19
+
+> devalue affected by CPU and memory amplification from sparse arrays
+
+No tool in the selected snapshot installs an affected version.
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| 12MO | nuxt@4.1.2 |
+| 18MO | nuxt@3.16.1 |
+| 24MO | nuxt@3.13.2 |
+| 36MO | nuxt@3.7.3 |
+
+</details>",
+adv-07,advisory,What is GHSA-677m-j7p3-52f9? How severe is it and which version fixes it?,False,0.5,,no,,[],True,[],advisory,structured,False,,0,"[""package=[\""socket.io-parser\""]"", ""fixed version=[\""4.2.6\""]""]","[""GHSA-677m-j7p3-52f9"", ""HIGH"", [""socket.io-parser""], [""4.2.6""]]","[[""GHSA-677m-j7p3-52f9"", ""HIGH"", ""npm:socket.io-parser@4.2.4"", ""4.2.6""]]","Snapshot: **W2026_44**
+
+**GHSA-677m-j7p3-52f9** 🟧 HIGH · published 2026-03-18
+
+> socket.io allows an unbounded number of binary attachments
+
+No tool in the selected snapshot installs an affected version.
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| 12MO | socket.io@4.8.1 |
+| 18MO | socket.io@4.8.1 |
+| 24MO | socket.io@4.8.0 |
+| 36MO | socket.io@4.7.2 |
+
+</details>",
+adv-08,advisory,What is GHSA-v2hh-gcrm-f6hx? How severe is it and which version fixes it?,False,0.75,,no,,[],True,[],advisory,structured,False,,0,"[""fixed version=[\""2.4.3\"", \""3.1.4\""]""]","[""GHSA-v2hh-gcrm-f6hx"", ""HIGH"", [""fast-uri""], [""2.4.3"", ""3.1.4""]]","[[""GHSA-v2hh-gcrm-f6hx"", ""HIGH"", ""npm:fast-uri@3.1.0"", ""3.1.4""], [""GHSA-v2hh-gcrm-f6hx"", ""HIGH"", ""npm:fast-uri@3.0.6"", ""3.1.4""], [""GHSA-v2hh-gcrm-f6hx"", ""HIGH"", ""npm:fast-uri@3.0.1"", ""3.1.4""], [""GHSA-v2hh-gcrm-f6hx"", ""HIGH"", ""npm:fast-uri@2.4.0"", ""2.4.3""]]","Snapshot: **W2026_44**
+
+**GHSA-v2hh-gcrm-f6hx** 🟧 HIGH · CVSS 7.5 · published 2026-07-21
+
+> fast-uri vulnerable to host confusion via literal backslash authority delimiter
+
+No tool in the selected snapshot installs an affected version.
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| 12MO | @angular/cli@20.3.2, @nestjs/cli@11.0.10, fastify@5.6.1, webpack-cli@6.0.1 |
+| 18MO | @angular/cli@19.2.4, @nestjs/cli@11.0.5, fastify@5.2.1, webpack-cli@6.0.1 |
+| 24MO | @angular/cli@18.2.5, fastify@5.0.0 |
+| 6MO | @angular/cli@21.2.3, @nestjs/cli@11.0.16, fastify@5.8.2, webpack-cli@7.0.2 |
+
+</details>",
+adv-09,advisory,What is GHSA-7rx3-28cr-v5wh? How severe is it and which version fixes it?,False,0.75,,no,,[],True,[],advisory,structured,False,,0,"[""fixed version=[\""4.7.9\""]""]","[""GHSA-7rx3-28cr-v5wh"", ""MODERATE"", [""handlebars""], [""4.7.9""]]","[[""GHSA-7rx3-28cr-v5wh"", ""MODERATE"", ""npm:handlebars@4.7.8"", ""4.7.9""]]","Snapshot: **W2026_44**
+
+**GHSA-7rx3-28cr-v5wh** 🟨 MODERATE · CVSS 4.8 · published 2026-03-29
+
+> Handlebars.js has a Prototype Method Access Control Gap via Missing __lookupSetter__ Blocklist Entry
+
+No tool in the selected snapshot installs an affected version.
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| 36MO | storybook@7.4.4 |
+
+</details>",
+adv-10,advisory,What is GHSA-48hr-524c-v5w3? How severe is it and which version fixes it?,False,0.75,,no,,[],True,[],advisory,structured,False,,1,"[""fixed version=[\""3.21.10\"", \""4.5.1\""]""]","[""GHSA-48hr-524c-v5w3"", ""MODERATE"", [""nuxt""], [""3.21.10"", ""4.5.1""]]","[[""GHSA-48hr-524c-v5w3"", ""MODERATE"", ""npm:nuxt@3.13.2"", ""3.21.10""], [""GHSA-48hr-524c-v5w3"", ""MODERATE"", ""npm:nuxt@4.4.2"", ""4.5.1""], [""GHSA-48hr-524c-v5w3"", ""MODERATE"", ""npm:nuxt@4.1.2"", ""4.5.1""], [""GHSA-48hr-524c-v5w3"", ""MODERATE"", ""npm:nuxt@3.16.1"", ""3.21.10""], [""GHSA-48hr-524c-v5w3"", ""MODERATE"", ""npm:nuxt@3.7.3"", ""3.21.10""]]","Snapshot: **W2026_44**
+
+**GHSA-48hr-524c-v5w3** 🟨 MODERATE · CVSS 4.8 · published 2026-08-05
+
+> Nuxt: Unauthorized Component Instantiation via Server Island Props
+
+No tool in the selected snapshot installs an affected version.
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| 12MO | nuxt@4.1.2 |
+| 18MO | nuxt@3.16.1 |
+| 24MO | nuxt@3.13.2 |
+| 36MO | nuxt@3.7.3 |
+| 6MO | nuxt@4.4.2 |
+| BASE | nuxt@3.13.2 |
+
+</details>",
+app-01,app_exposure,Is cypress 14.2.0 affected by any known vulnerabilities? List the most severe ones.,True,1.0,yes,yes,True,[],True,[],app,structured,False,,18,[],"[[""GHSA-4mjr-xmp4-gh2g"", ""GHSA-52f5-9888-hmc6"", ""GHSA-6rw7-vpxm-498p"", ""GHSA-7pqw-9j4j-h8q3"", ""GHSA-f23m-r3pf-42rh"", ""GHSA-fjxv-7rqg-78g4"", ""GHSA-hmw2-7cc7-3qxx"", ""GHSA-jmr9-qjv8-65gv"", ""GHSA-ph9p-34f9-6g65"", ""GHSA-q8mj-m7cp-5q26"", ""GHSA-r5fr-rjxr-66jc"", ""GHSA-w5hq-g745-h8pq"", ""GHSA-w7fw-mjwx-w883"", ""GHSA-xxjr-mmjv-4gpg""]]","[[""GHSA-7pqw-9j4j-h8q3"", ""HIGH"", ""npm:extract-zip@2.0.1"", null, ""DIRECT""], [""GHSA-jmr9-qjv8-65gv"", ""HIGH"", ""npm:extract-zip@2.0.1"", null, ""DIRECT""], [""GHSA-w5hq-g745-h8pq"", ""MODERATE"", ""npm:uuid@8.3.2"", ""11.1.1"", ""INDIRECT""], [""GHSA-f23m-r3pf-42rh"", ""MODERATE"", ""npm:lodash@4.17.21"", ""4.18.0"", ""DIRECT""], [""GHSA-r5fr-rjxr-66jc"", ""HIGH"", ""npm:lodash@4.17.21"", ""4.18.0"", ""DIRECT""], [""GHSA-xxjr-mmjv-4gpg"", ""MODERATE"", ""npm:lodash@4.17.21"", ""4.17.23"", ""DIRECT""]]","### cypress@14.2.0 (snapshot 18MO)
+**14 active advisories** affect its dependency tree (CRITICAL 1, HIGH 5, MODERATE 6, LOW 2).
+
+| Advisory | Severity | Affected version(s) | Summary |
+|---|---|---|---|
+| GHSA-fjxv-7rqg-78g4 | CRITICAL | form-data@4.0.2 | form-data uses unsafe random function in form-data for choosing boundary |
+| GHSA-7pqw-9j4j-h8q3 | HIGH | extract-zip@2.0.1 | extract-zip allows arbitrary file writes through symlink archive entries |
+| GHSA-hmw2-7cc7-3qxx | HIGH | form-data@4.0.2 | form-data: CRLF injection in form-data via unescaped multipart field names and filenames |
+| GHSA-jmr9-qjv8-65gv | HIGH | extract-zip@2.0.1 | extract-zip unvalidated symlink path traversal |
+| GHSA-ph9p-34f9-6g65 | HIGH | tmp@0.2.3 | tmp has Path Traversal via unsanitized prefix/postfix that enables directory escape |
+| GHSA-r5fr-rjxr-66jc | HIGH | lodash@4.17.21 | lodash vulnerable to Code Injection via `_.template` imports key names |
+| GHSA-4mjr-xmp4-gh2g | MODERATE | qs@6.14.0 | qs: Denial of Service via Attacker Controlled isBuffer |
+| GHSA-6rw7-vpxm-498p | MODERATE | qs@6.14.0 | qs's arrayLimit bypass in its bracket notation allows DoS via memory exhaustion |
+| GHSA-f23m-r3pf-42rh | MODERATE | lodash@4.17.21 | lodash vulnerable to Prototype Pollution via array path bypass in `_.unset` and `_.omit` |
+| GHSA-q8mj-m7cp-5q26 | MODERATE | qs@6.14.0 | qs has a remotely triggerable DoS: qs.stringify crashes with TypeError on null/undefined e |
+| GHSA-w5hq-g745-h8pq | MODERATE | uuid@8.3.2 | uuid: Missing buffer bounds check in v3/v5/v6 when buf is provided |
+| GHSA-xxjr-mmjv-4gpg | MODERATE | lodash@4.17.21 | Lodash has Prototype Pollution Vulnerability in `_.unset` and `_.omit` functions |
+| GHSA-52f5-9888-hmc6 | LOW | tmp@0.2.3 | tmp allows arbitrary temporary file / directory write via symbolic link `dir` parameter |
+| GHSA-w7fw-mjwx-w883 | LOW | qs@6.14.0 | qs's arrayLimit bypass in comma parsing allows denial of service |
+
+**Most severe, with paths and fixes:**
+
+**GHSA-fjxv-7rqg-78g4** 🟥 CRITICAL · published 2025-07-21
+
+> form-data uses unsafe random function in form-data for choosing boundary
+
+**Exposed (1):** `cypress@14.2.0` (18MO)
+
+- **cypress@14.2.0** installs `form-data@4.0.2` (indirect)
+  - Path: `cypress@14.2.0 → @cypress/request@3.0.8 → form-data@4.0.2`
+  - Fixed in **4.0.4** (released 2025-07-17)
+  - **Upgrade ourselves**: @cypress/request@3.0.8 asks for form-data@""~4.0.0"", which allows the fixed version 4.0.4. Refreshing the lockfile (or `npm update form-data`) pulls it in.
+  - Confirm on your side: `npm ls form-data`
+  - Upgrade target: cypress@15.2.0 (snapshot 12MO) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+
+**GHSA-7pqw-9j4j-h8q3** 🟧 HIGH · CVSS 8.1 · published 2026-08-17
+
+> extract-zip allows arbitrary file writes through symlink archive entries
+
+**Exposed (1):** `cypress@14.2.0` (18MO)
+
+- **cypress@14.2.0** installs `extract-zip@2.0.1` (direct)
+  - Path: `cypress@14.2.0 → extract-zip@2.0.1`
+  - **Replace the package or accept and monitor**: No fixed version of extract-zip has been published for this advisory.
+  - Confirm on your side: `npm ls extract-zip`
+  - Upgrade target: cypress@16.1.0 (snapshot CUR) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+
+**GHSA-hmw2-7cc7-3qxx** 🟧 HIGH · CVSS 7.5 · published 2026-06-15
+
+> form-data: CRLF injection in form-data via unescaped multipart field names and filenames
+
+**Exposed (1):** `cypress@14.2.0` (18MO)
+
+- **cypress@14.2.0** installs `form-data@4.0.2` (indirect)
+  - Path: `cypress@14.2.0 → @cypress/request@3.0.8 → form-data@4.0.2`
+  - Fixed in **4.0.6** (released 2026-06-12)
+  - **Upgrade ourselves**: @cypress/request@3.0.8 asks for form-data@""~4.0.0"", which allows the fixed version 4.0.6. Refreshing the lockfile (or `npm update form-data`) pulls it in.
+  - Confirm on your side: `npm ls form-data`
+  - Upgrade target: cypress@16.1.0 (snapshot CUR) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+
+**GHSA-jmr9-qjv8-65gv** 🟧 HIGH · CVSS 8.1 · published 2026-06-26
+
+> extract-zip unvalidated symlink path traversal
+
+**Exposed (1):** `cypress@14.2.0` (18MO)
+
+- **cypress@14.2.0** installs `extract-zip@2.0.1` (direct)
+  - Path: `cypress@14.2.0 → extract-zip@2.0.1`
+  - **Replace the package or accept and monitor**: No fixed version of extract-zip has been published for this advisory.
+  - Confirm on your side: `npm ls extract-zip`
+  - Upgrade target: cypress@16.1.0 (snapshot CUR) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+
+Covered versions: 13.15.0 (BASE), 16.1.0 (CUR), 15.12.0 (6MO), 15.2.0 (12MO), 14.2.0 (18MO), 13.14.2 (24MO), 13.2.0 (36MO), 16.2.0 (W2026_44)",
+app-02,app_exposure,Is @angular/cli 22.1.8 affected by any known vulnerabilities? List the most severe ones.,True,1.0,yes,yes,True,[],True,[],app,structured,False,,11,[],"[[""GHSA-22jm-h49p-29qw"", ""GHSA-27r3-jxmh-p828"", ""GHSA-333x-w4r6-6crp"", ""GHSA-46jr-4wx8-v453"", ""GHSA-5r4p-p66f-jhc7"", ""GHSA-6prh-2h8m-c8cw"", ""GHSA-6qxp-vccf-f47h"", ""GHSA-mrhx-c7xc-m3w5"", ""GHSA-rvq5-wwqv-78pq"", ""GHSA-rxp7-6hxx-x8q5"", ""GHSA-w74x-v6f9-j3xg"", ""GHSA-wjr9-j795-jxcr"", ""GHSA-xhq7-xmqj-769h""]]","[[""GHSA-333x-w4r6-6crp"", ""LOW"", ""npm:fast-uri@3.1.8"", ""3.1.9"", ""INDIRECT""], [""GHSA-w74x-v6f9-j3xg"", ""MODERATE"", ""npm:fast-uri@3.1.8"", ""3.1.9"", ""INDIRECT""], [""GHSA-wjr9-j795-jxcr"", ""MODERATE"", ""npm:fast-uri@3.1.8"", ""3.1.9"", ""INDIRECT""], [""GHSA-xhq7-xmqj-769h"", ""LOW"", ""npm:fast-uri@3.1.8"", ""3.1.9"", ""INDIRECT""], [""GHSA-22jm-h49p-29qw"", ""HIGH"", ""npm:@modelcontextprotocol/sdk@1.30.0"", ""1.32.0"", ""DIRECT""], [""GHSA-46jr-4wx8-v453"", ""HIGH"", ""npm:@modelcontextprotocol/sdk@1.30.0"", ""1.32.0"", ""DIRECT""]]","### @angular/cli@22.1.8 (snapshot CUR)
+**13 active advisories** affect its dependency tree (HIGH 5, MODERATE 6, LOW 2).
+
+| Advisory | Severity | Affected version(s) | Summary |
+|---|---|---|---|
+| GHSA-22jm-h49p-29qw | HIGH | @modelcontextprotocol/sdk@1.30.0 | MCP TypeScript SDK: Experimental tasks were not tied to the session that created them |
+| GHSA-27r3-jxmh-p828 | HIGH | body-parser@2.3.0 | body-parser vulnerable to Denial of Service via trailing bytes after a compressed request  |
+| GHSA-46jr-4wx8-v453 | HIGH | @modelcontextprotocol/sdk@1.30.0 | MCP TypeScript SDK: One HTTP request within the default size limit could exhaust server me |
+| GHSA-6qxp-vccf-f47h | HIGH | @modelcontextprotocol/sdk@1.30.0 | MCP TypeScript SDK: OAuth client could send credentials to an authorization server chosen  |
+| GHSA-mrhx-c7xc-m3w5 | HIGH | zod@4.4.3 | Zod can exhaust memory while validating oversized constrained collections |
+| GHSA-5r4p-p66f-jhc7 | MODERATE | hono@4.13.8 | Hono: `serveStatic` decodes the request path a second time, leading to bypass of middlewar |
+| GHSA-6prh-2h8m-c8cw | MODERATE | @modelcontextprotocol/sdk@1.30.0 | MCP TypeScript client SDK: HTTP client transports and OAuth requests followed cross-origin |
+| GHSA-rvq5-wwqv-78pq | MODERATE | @modelcontextprotocol/sdk@1.30.0 | MCP TypeScript SDK: Server bearer authentication accepted tokens issued for another servic |
+| GHSA-rxp7-6hxx-x8q5 | MODERATE | ip-address@10.7.2 | ip-address: Address6 matches a zone identifier in quadratic time ahead of its length limit |
+| GHSA-w74x-v6f9-j3xg | MODERATE | fast-uri@3.1.8 | fast-uri vulnerable to URI scheme spoofing via percent-encoded scheme decoding |
+| GHSA-wjr9-j795-jxcr | MODERATE | fast-uri@3.1.8 | fast-uri vulnerable to host confusion via unchecked WHATWG host canonicalization |
+| GHSA-333x-w4r6-6crp | LOW | fast-uri@3.1.8 | fast-uri vulnerable to scheme injection via an unescaped first-segment colon in suffix ref |
+| GHSA-xhq7-xmqj-769h | LOW | fast-uri@3.1.8 | fast-uri vulnerable to improper path equivalence in relative reference normalization |
+
+**Most severe, with paths and fixes:**
+
+**GHSA-22jm-h49p-29qw** 🟧 HIGH · CVSS 8.6 · published 2026-10-20
+
+> MCP TypeScript SDK: Experimental tasks were not tied to the session that created them
+
+**Exposed (1):** `@angular/cli@22.1.8` (CUR)
+
+- **@angular/cli@22.1.8** installs `@modelcontextprotocol/sdk@1.30.0` (direct)
+  - Path: `@angular/cli@22.1.8 → @modelcontextprotocol/sdk@1.30.0`
+  - Fixed in **1.32.0** (released 2026-10-02)
+  - **Wait for upstream**: @angular/cli@22.1.8 pins @modelcontextprotocol/sdk@""1.30.0"", which does not allow 1.32.0. Upgrading @modelcontextprotocol/sdk on its own will not work; wait for a @angular/cli release that depends on @modelcontextprotocol/sdk >= 1.32.0, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls @modelcontextprotocol/sdk`
+  - Upgrade target: @angular/cli@22.2.4 (snapshot W2026_44) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+
+**GHSA-27r3-jxmh-p828** 🟧 HIGH · CVSS 7.5 · published 2026-10-23
+
+> body-parser vulnerable to Denial of Service via trailing bytes after a compressed request body
+
+**Exposed (1):** `@angular/cli@22.1.8` (CUR)
+
+- **@angular/cli@22.1.8** installs `body-parser@2.3.0` (indirect)
+  - Path: `@angular/cli@22.1.8 → @modelcontextprotocol/sdk@1.30.0 → express@5.2.1 → body-parser@2.3.0`
+  - Fixed in **2.4.0** (released 2026-10-22)
+  - **Upgrade ourselves**: express@5.2.1 asks for body-parser@""^2.2.1"", which allows the fixed version 2.4.0. Refreshing the lockfile (or `npm update body-parser`) pulls it in.
+  - Confirm on your side: `npm ls body-parser`
+  - Upgrade target: @angular/cli@22.2.4 (snapshot W2026_44) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in CUR: express@5.2.1
+
+**GHSA-46jr-4wx8-v453** 🟧 HIGH · CVSS 7.5 · published 2026-10-20
+
+> MCP TypeScript SDK: One HTTP request within the default size limit could exhaust server memory during validation
+
+**Exposed (1):** `@angular/cli@22.1.8` (CUR)
+
+- **@angular/cli@22.1.8** installs `@modelcontextprotocol/sdk@1.30.0` (direct)
+  - Path: `@angular/cli@22.1.8 → @modelcontextprotocol/sdk@1.30.0`
+  - Fixed in **1.32.0** (released 2026-10-02)
+  - **Wait for upstream**: @angular/cli@22.1.8 pins @modelcontextprotocol/sdk@""1.30.0"", which does not allow 1.32.0. Upgrading @modelcontextprotocol/sdk on its own will not work; wait for a @angular/cli release that depends on @modelcontextprotocol/sdk >= 1.32.0, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls @modelcontextprotocol/sdk`
+  - Upgrade target: @angular/cli@22.2.4 (snapshot W2026_44) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+
+**GHSA-6qxp-vccf-f47h** 🟧 HIGH · CVSS 7.5 · published 2026-10-06
+
+> MCP TypeScript SDK: OAuth client could send credentials to an authorization server chosen by the MCP server
+
+**Exposed (1):** `@angular/cli@22.1.8` (CUR)
+
+- **@angular/cli@22.1.8** installs `@modelcontextprotocol/sdk@1.30.0` (direct)
+  - Path: `@angular/cli@22.1.8 → @modelcontextprotocol/sdk@1.30.0`
+  - Fixed in **1.31.0** (released 2026-09-28)
+  - **Wait for upstream**: @angular/cli@22.1.8 pins @modelcontextprotocol/sdk@""1.30.0"", which does not allow 1.31.0. Upgrading @modelcontextprotocol/sdk on its own will not work; wait for a @angular/cli release that depends on @modelcontextprotocol/sdk >= 1.31.0, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls @modelcontextprotocol/sdk`
+  - Upgrade target: @angular/cli@22.2.4 (snapshot W2026_44) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+
+Covered versions: 18.2.9 (BASE), 22.1.8 (CUR), 21.2.3 (6MO), 20.3.2 (12MO), 19.2.4 (18MO), 18.2.5 (24MO), 16.2.3 (36MO), 22.2.4 (W2026_44)",
+app-03,app_exposure,Is fastify 5.8.2 affected by any known vulnerabilities? List the most severe ones.,True,1.0,yes,yes,True,[],True,[],app,structured,False,,8,[],"[[""GHSA-247c-9743-5963"", ""GHSA-333x-w4r6-6crp"", ""GHSA-444r-cwp2-x5xf"", ""GHSA-4c8g-83qw-93j6"", ""GHSA-4mh8-r7rc-xpvc"", ""GHSA-667r-xxjv-c9mm"", ""GHSA-7p8r-x3mc-p8w7"", ""GHSA-9q9j-q6p8-xq58"", ""GHSA-c96f-x56v-gq3h"", ""GHSA-f65p-4m7j-42xc"", ""GHSA-hrr3-gc8f-f4qj"", ""GHSA-hwr6-493r-vm6h"", ""GHSA-jqff-g426-hqxp"", ""GHSA-p68q-wchp-6fh7"", ""GHSA-q3j6-qgpj-74h6"", ""GHSA-qw65-cvwx-89v3"", ""GHSA-v2hh-gcrm-f6hx"", ""GHSA-v39h-62p7-jpjc"", ""GHSA-w2qp-rph6-63g4"", ""GHSA-w74x-v6f9-j3xg"", ""GHSA-xhq7-xmqj-769h""]]","[[""GHSA-333x-w4r6-6crp"", ""LOW"", ""npm:fast-uri@3.1.0"", ""3.1.9"", ""INDIRECT""], [""GHSA-4c8g-83qw-93j6"", ""HIGH"", ""npm:fast-uri@3.1.0"", ""3.1.3"", ""INDIRECT""], [""GHSA-7p8r-x3mc-p8w7"", ""HIGH"", ""npm:fast-uri@3.1.0"", ""3.1.5"", ""INDIRECT""], [""GHSA-f65p-4m7j-42xc"", ""HIGH"", ""npm:fast-uri@3.1.0"", ""3.1.6"", ""INDIRECT""], [""GHSA-hrr3-gc8f-f4qj"", ""MODERATE"", ""npm:fast-uri@3.1.0"", ""3.1.8"", ""INDIRECT""], [""GHSA-jqff-g426-hqxp"", ""HIGH"", ""npm:fast-uri@3.1.0"", ""3.1.6"", ""INDIRECT""]]","### fastify@5.8.2 (snapshot 6MO)
+**21 active advisories** affect its dependency tree (HIGH 14, MODERATE 5, LOW 2).
+
+| Advisory | Severity | Affected version(s) | Summary |
+|---|---|---|---|
+| GHSA-247c-9743-5963 | HIGH | fastify@5.8.2 | Fastify has a Body Schema Validation Bypass via Leading Space in Content-Type Header |
+| GHSA-4c8g-83qw-93j6 | HIGH | fast-uri@3.1.0 | fast-uri vulnerable to host confusion via failed IDN canonicalization |
+| GHSA-667r-xxjv-c9mm | HIGH | fastify@5.8.2 | fastify vulnerable to request body replacement via an async validation result collision |
+| GHSA-7p8r-x3mc-p8w7 | HIGH | fast-uri@3.1.0 | fast-uri vulnerable to host confusion via backslash authority introducer |
+| GHSA-9q9j-q6p8-xq58 | HIGH | fastify@5.8.2 | fastify vulnerable to header validation bypass via incomplete schema case normalization |
+| GHSA-c96f-x56v-gq3h | HIGH | find-my-way@9.5.0 | find-my-way: DDoS with HTTP2 |
+| GHSA-f65p-4m7j-42xc | HIGH | fast-uri@3.1.0 | fast-uri vulnerable to server-side request forgery via malformed IPv6 normalization |
+| GHSA-hwr6-493r-vm6h | HIGH | fastify@5.8.2 | fastify vulnerable to request validation bypass via skipped boolean false schemas |
+| GHSA-jqff-g426-hqxp | HIGH | fast-uri@3.1.0 | fast-uri vulnerable to host confusion via percent-encoded scheme normalization |
+| GHSA-p68q-wchp-6fh7 | HIGH | fastify@5.8.2 | fastify vulnerable to authentication bypass via malformed URLs reaching encapsulated not-f |
+| GHSA-q3j6-qgpj-74h6 | HIGH | fast-uri@3.1.0 | fast-uri vulnerable to path traversal via percent-encoded dot segments |
+| GHSA-qw65-cvwx-89v3 | HIGH | fast-uri@3.1.0 | fast-uri vulnerable to authority injection via an unvalidated port in serialize |
+| GHSA-v2hh-gcrm-f6hx | HIGH | fast-uri@3.1.0 | fast-uri vulnerable to host confusion via literal backslash authority delimiter |
+| GHSA-v39h-62p7-jpjc | HIGH | fast-uri@3.1.0 | fast-uri vulnerable to host confusion via percent-encoded authority delimiters |
+| GHSA-444r-cwp2-x5xf | MODERATE | fastify@5.8.2 | fastify: request.protocol and request.host Spoofable via X-Forwarded-Proto/Host from Untru |
+| GHSA-4mh8-r7rc-xpvc | MODERATE | fastify@5.8.2 | fastify vulnerable to Denial of Service via unhandled exception on HTTP/2 trailer response |
+| GHSA-hrr3-gc8f-f4qj | MODERATE | fast-uri@3.1.0 | fast-uri vulnerable to inconsistent host case normalization via percent-encoded octets |
+| GHSA-w2qp-rph6-63g4 | MODERATE | fastify@5.8.2 | fastify vulnerable to schema validation bypass via root primitive coercion mismatch |
+| GHSA-w74x-v6f9-j3xg | MODERATE | fast-uri@3.1.0 | fast-uri vulnerable to URI scheme spoofing via percent-encoded scheme decoding |
+| GHSA-333x-w4r6-6crp | LOW | fast-uri@3.1.0 | fast-uri vulnerable to scheme injection via an unescaped first-segment colon in suffix ref |
+
+**Most severe, with paths and fixes:**
+
+**GHSA-247c-9743-5963** 🟧 HIGH · CVSS 7.5 · published 2026-04-15
+
+> Fastify has a Body Schema Validation Bypass via Leading Space in Content-Type Header
+
+**Exposed (1):** `fastify@5.8.2` (6MO)
+
+- **fastify@5.8.2** installs `fastify@5.8.2` (self)
+  - Path: `fastify@5.8.2`
+  - Fixed in **5.8.5** (released 2026-04-14)
+  - **Upgrade ourselves**: The application itself is affected; upgrade fastify to 5.8.5 or later.
+  - Confirm on your side: `npm ls fastify`
+  - Upgrade target: fastify@5.12.5 (snapshot CUR) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+
+**GHSA-4c8g-83qw-93j6** 🟧 HIGH · CVSS 7.5 · published 2026-07-21
+
+> fast-uri vulnerable to host confusion via failed IDN canonicalization
+
+**Exposed (1):** `fastify@5.8.2` (6MO)
+
+- **fastify@5.8.2** installs `fast-uri@3.1.0` (indirect)
+  - Path: `fastify@5.8.2 → @fastify/ajv-compiler@4.0.5 → fast-uri@3.1.0`
+  - Path: `fastify@5.8.2 → fast-json-stringify@6.3.0 → fast-uri@3.1.0`
+  - Fixed in **3.1.3** (released 2026-06-29)
+  - **Upgrade ourselves**: @fastify/ajv-compiler@4.0.5 asks for fast-uri@""^3.0.0"", which allows the fixed version 3.1.3. Refreshing the lockfile (or `npm update fast-uri`) pulls it in.
+  - Confirm on your side: `npm ls fast-uri`
+  - Upgrade target: fastify@5.12.5 (snapshot CUR) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 6MO: @angular/cli@21.2.3, @nestjs/cli@11.0.16, webpack-cli@7.0.2
+
+**GHSA-667r-xxjv-c9mm** 🟧 HIGH · CVSS 8.1 · published 2026-09-30
+
+> fastify vulnerable to request body replacement via an async validation result collision
+
+**Exposed (1):** `fastify@5.8.2` (6MO)
+
+- **fastify@5.8.2** installs `fastify@5.8.2` (self)
+  - Path: `fastify@5.8.2`
+  - Fixed in **5.12.2** (released 2026-09-04)
+  - **Upgrade ourselves**: The application itself is affected; upgrade fastify to 5.12.2 or later.
+  - Confirm on your side: `npm ls fastify`
+  - Upgrade target: fastify@5.12.5 (snapshot CUR) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+
+**GHSA-7p8r-x3mc-p8w7** 🟧 HIGH · CVSS 7.5 · published 2026-08-03
+
+> fast-uri vulnerable to host confusion via backslash authority introducer
+
+**Exposed (1):** `fastify@5.8.2` (6MO)
+
+- **fastify@5.8.2** installs `fast-uri@3.1.0` (indirect)
+  - Path: `fastify@5.8.2 → @fastify/ajv-compiler@4.0.5 → fast-uri@3.1.0`
+  - Path: `fastify@5.8.2 → fast-json-stringify@6.3.0 → fast-uri@3.1.0`
+  - Fixed in **3.1.5** (released 2026-07-31)
+  - **Upgrade ourselves**: @fastify/ajv-compiler@4.0.5 asks for fast-uri@""^3.0.0"", which allows the fixed version 3.1.5. Refreshing the lockfile (or `npm update fast-uri`) pulls it in.
+  - Confirm on your side: `npm ls fast-uri`
+  - Upgrade target: fastify@5.12.5 (snapshot CUR) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 6MO: @angular/cli@21.2.3, @nestjs/cli@11.0.16, webpack-cli@7.0.2
+
+Covered versions: 5.0.0 (BASE), 5.12.5 (CUR), 5.8.2 (6MO), 5.6.1 (12MO), 5.2.1 (18MO), 5.0.0 (24MO), 4.23.2 (36MO), 5.12.7 (W2026_44)",
+app-04,app_exposure,Is vite 4.4.9 affected by any known vulnerabilities? List the most severe ones.,True,1.0,yes,yes,True,[],True,[],app,structured,False,,29,[],"[[""GHSA-28wg-ghj8-5hjv"", ""GHSA-2v37-7h3g-55p8"", ""GHSA-356w-63v5-8wf4"", ""GHSA-4r4m-qw57-chr8"", ""GHSA-4w7w-66w2-5vf9"", ""GHSA-587h-7wmj-h5pm"", ""GHSA-64vr-g452-qvp3"", ""GHSA-67mh-4wv8-2f99"", ""GHSA-68fv-2mgg-jv7q"", ""GHSA-698v-4r3x-3vcv"", ""GHSA-6g55-p6wh-862q"", ""GHSA-7fh5-64p2-3v2j"", ""GHSA-859w-5945-r5v3"", ""GHSA-8jhw-289h-jh2g"", ""GHSA-92r3-m2mg-pj97"", ""GHSA-93m4-6634-74q7"", ""GHSA-9cwx-2883-4wfx"", ""GHSA-9jrq-w75r-8gcw"", ""GHSA-c24v-8rfc-w8vw"", ""GHSA-c27g-q93r-2cwf"", ""GHSA-fx2h-pf6j-xcff"", ""GHSA-fxqj-rqcc-2cmp"", ""GHSA-g4jq-h2w9-997c"", ""GHSA-gcx4-mw62-g8wm"", ""GHSA-jqfw-vq24-v9c3"", ""GHSA-mw96-cpmx-2vgc"", ""GHSA-mwcw-c2x4-8c55"", ""GHSA-qx2v-qp2m-jg93"", ""GHSA-r28c-9q8g-f849"", ""GHSA-r825-w8mm-5pxw"", ""GHSA-rq7h-c2jc-7f22"", ""GHSA-v6wh-96g9-6wx3"", ""GHSA-vg6x-rcgg-rjx6"", ""GHSA-x574-m823-4x7w"", ""GHSA-xcj6-pq6g-qj4x"", ""GHSA-xwg4-73v4-xw9w""]]","[[""GHSA-28wg-ghj8-5hjv"", ""HIGH"", ""npm:nanoid@3.3.6"", ""3.3.16"", ""INDIRECT""], [""GHSA-2v37-7h3g-55p8"", ""HIGH"", ""npm:nanoid@3.3.6"", ""3.3.18"", ""INDIRECT""], [""GHSA-mwcw-c2x4-8c55"", ""MODERATE"", ""npm:nanoid@3.3.6"", ""3.3.8"", ""INDIRECT""], [""GHSA-xwg4-73v4-xw9w"", ""HIGH"", ""npm:nanoid@3.3.6"", ""3.3.12"", ""INDIRECT""], [""GHSA-68fv-2mgg-jv7q"", ""HIGH"", ""npm:source-map-js@1.0.2"", ""1.2.2"", ""INDIRECT""], [""GHSA-6g55-p6wh-862q"", ""HIGH"", ""npm:postcss@8.4.30"", ""8.5.12"", ""DIRECT""]]","### vite@4.4.9 (snapshot 36MO)
+**36 active advisories** affect its dependency tree (HIGH 12, MODERATE 21, LOW 3).
+
+| Advisory | Severity | Affected version(s) | Summary |
+|---|---|---|---|
+| GHSA-28wg-ghj8-5hjv | HIGH | nanoid@3.3.6 | nanoid: non-secure generators can loop indefinitely with negative size |
+| GHSA-2v37-7h3g-55p8 | HIGH | nanoid@3.3.6 | nanoid: custom generators can loop indefinitely when size is zero |
+| GHSA-587h-7wmj-h5pm | HIGH | vite@4.4.9 | launch-editor: `fs.existsSync()` existence check can be bypassed on Windows |
+| GHSA-68fv-2mgg-jv7q | HIGH | source-map-js@1.0.2 | source-map-js allows event-loop denial of service through indexed source-map section offse |
+| GHSA-6g55-p6wh-862q | HIGH | postcss@8.4.30 | PostCSS: Arbitrary file read and information disclosure via attacker-controlled sourceMapp |
+| GHSA-c24v-8rfc-w8vw | HIGH | vite@4.4.9 | Vite dev server option `server.fs.deny` can be bypassed when hosted on case-insensitive fi |
+| GHSA-c27g-q93r-2cwf | HIGH | vite@4.4.9 | launch-editor vulnerable to command injection via the crafted request on Windows |
+| GHSA-fx2h-pf6j-xcff | HIGH | vite@4.4.9 | vite: `server.fs.deny` bypass on Windows alternate paths |
+| GHSA-gcx4-mw62-g8wm | HIGH | rollup@3.29.2 | DOM Clobbering Gadget found in rollup bundled scripts that leads to XSS |
+| GHSA-mw96-cpmx-2vgc | HIGH | rollup@3.29.2 | Rollup 4 has Arbitrary File Write via Path Traversal |
+| GHSA-r28c-9q8g-f849 | HIGH | postcss@8.4.30 | PostCSS: Path Traversal in Previous Source Map Auto-Loading (sourceMappingURL) leads to Ar |
+| GHSA-xwg4-73v4-xw9w | HIGH | nanoid@3.3.6 | nanoid: Integer Overflow or Wraparound |
+| GHSA-356w-63v5-8wf4 | MODERATE | vite@4.4.9 | Vite has an `server.fs.deny` bypass with an invalid `request-target` |
+| GHSA-4r4m-qw57-chr8 | MODERATE | vite@4.4.9 | Vite has a `server.fs.deny` bypassed for `inline` and `raw` with `?import` query |
+| GHSA-4w7w-66w2-5vf9 | MODERATE | vite@4.4.9 | Vite Vulnerable to Path Traversal in Optimized Deps `.map` Handling |
+| GHSA-64vr-g452-qvp3 | MODERATE | vite@4.4.9 | Vite DOM Clobbering gadget found in vite bundled scripts that leads to XSS |
+| GHSA-67mh-4wv8-2f99 | MODERATE | esbuild@0.18.20 | esbuild enables any website to send any requests to the development server and read the re |
+| GHSA-698v-4r3x-3vcv | MODERATE | vite@4.4.9 | launch-editor: escapeCmdArgs() omits % escaping on Windows |
+| GHSA-7fh5-64p2-3v2j | MODERATE | postcss@8.4.30 | PostCSS line return parsing error |
+| GHSA-859w-5945-r5v3 | MODERATE | vite@4.4.9 | Vite's server.fs.deny bypassed with /. for files under project root |
+
+**Most severe, with paths and fixes:**
+
+**GHSA-28wg-ghj8-5hjv** 🟧 HIGH · CVSS 5.9 · published 2026-07-29
+
+> nanoid: non-secure generators can loop indefinitely with negative size
+
+**Exposed (1):** `vite@4.4.9` (36MO)
+
+- **vite@4.4.9** installs `nanoid@3.3.6` (indirect)
+  - Path: `vite@4.4.9 → postcss@8.4.30 → nanoid@3.3.6`
+  - Fixed in **3.3.16** (released 2026-07-12)
+  - **Upgrade ourselves**: postcss@8.4.30 asks for nanoid@""^3.3.6"", which allows the fixed version 3.3.16. Refreshing the lockfile (or `npm update nanoid`) pulls it in.
+  - Confirm on your side: `npm ls nanoid`
+  - Upgrade target: vite@5.4.9 (snapshot BASE) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 36MO: next@13.5.2, nuxt@3.7.3
+
+**GHSA-2v37-7h3g-55p8** 🟧 HIGH · CVSS 5.9 · published 2026-07-29
+
+> nanoid: custom generators can loop indefinitely when size is zero
+
+**Exposed (1):** `vite@4.4.9` (36MO)
+
+- **vite@4.4.9** installs `nanoid@3.3.6` (indirect)
+  - Path: `vite@4.4.9 → postcss@8.4.30 → nanoid@3.3.6`
+  - Fixed in **3.3.18** (released 2026-08-07)
+  - **Upgrade ourselves**: postcss@8.4.30 asks for nanoid@""^3.3.6"", which allows the fixed version 3.3.18. Refreshing the lockfile (or `npm update nanoid`) pulls it in.
+  - Confirm on your side: `npm ls nanoid`
+  - Upgrade target: vite@5.4.9 (snapshot BASE) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 36MO: next@13.5.2, nuxt@3.7.3
+
+**GHSA-587h-7wmj-h5pm** 🟧 HIGH · published 2026-10-20
+
+> launch-editor: `fs.existsSync()` existence check can be bypassed on Windows
+
+**Exposed (1):** `vite@4.4.9` (36MO)
+
+- **vite@4.4.9** installs `vite@4.4.9` (self)
+  - Path: `vite@4.4.9`
+  - Fixed in **6.4.4** (released 2026-10-06)
+  - **Upgrade ourselves**: The application itself is affected; upgrade vite to 6.4.4 or later.
+  - Confirm on your side: `npm ls vite`
+  - Upgrade target: vite@8.3.5 (snapshot W2026_44) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 36MO: nuxt@3.7.3
+
+**GHSA-68fv-2mgg-jv7q** 🟧 HIGH · CVSS 7.5 · published 2026-09-18
+
+> source-map-js allows event-loop denial of service through indexed source-map section offsets
+
+**Exposed (1):** `vite@4.4.9` (36MO)
+
+- **vite@4.4.9** installs `source-map-js@1.0.2` (indirect)
+  - Path: `vite@4.4.9 → postcss@8.4.30 → source-map-js@1.0.2`
+  - Fixed in **1.2.2** (released 2026-09-30)
+  - **Upgrade ourselves**: postcss@8.4.30 asks for source-map-js@""^1.0.2"", which allows the fixed version 1.2.2. Refreshing the lockfile (or `npm update source-map-js`) pulls it in.
+  - Confirm on your side: `npm ls source-map-js`
+  - Upgrade target: vite@5.4.9 (snapshot BASE) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 36MO: next@13.5.2, nuxt@3.7.3, parcel@2.9.3
+
+Covered versions: 5.4.9 (BASE), 8.3.0 (CUR), 8.0.1 (6MO), 7.1.7 (12MO), 6.2.2 (18MO), 5.4.7 (24MO), 4.4.9 (36MO), 8.3.5 (W2026_44)",
+app-05,app_exposure,Is prisma 6.16.2 affected by any known vulnerabilities? List the most severe ones.,True,1.0,yes,yes,True,[],True,[],app,structured,False,,4,[],"[[""GHSA-38f7-945m-qr2g"", ""GHSA-737v-mqg7-c878"", ""GHSA-ggr8-5vv4-36mx""]]","[[""GHSA-ggr8-5vv4-36mx"", ""HIGH"", ""npm:deepmerge-ts@7.1.5"", ""8.0.0"", ""INDIRECT""], [""GHSA-737v-mqg7-c878"", ""HIGH"", ""npm:defu@6.1.4"", ""6.1.5"", ""INDIRECT""], [""GHSA-38f7-945m-qr2g"", ""HIGH"", ""npm:effect@3.16.12"", ""3.20.0"", ""INDIRECT""]]","### prisma@6.16.2 (snapshot 12MO)
+**3 active advisories** affect its dependency tree (HIGH 3).
+
+| Advisory | Severity | Affected version(s) | Summary |
+|---|---|---|---|
+| GHSA-38f7-945m-qr2g | HIGH | effect@3.16.12 | Effect `AsyncLocalStorage` context lost/contaminated inside Effect fibers under concurrent |
+| GHSA-737v-mqg7-c878 | HIGH | defu@6.1.4 | defu: Prototype pollution via `__proto__` key in defaults argument |
+| GHSA-ggr8-5vv4-36mx | HIGH | deepmerge-ts@7.1.5 | DeepmergeTS has stack exhaustion when merging recursive object graphs |
+
+**Most severe, with paths and fixes:**
+
+**GHSA-38f7-945m-qr2g** 🟧 HIGH · CVSS 7.4 · published 2026-03-20
+
+> Effect `AsyncLocalStorage` context lost/contaminated inside Effect fibers under concurrent load with RPC
+
+**Exposed (1):** `prisma@6.16.2` (12MO)
+
+- **prisma@6.16.2** installs `effect@3.16.12` (indirect)
+  - Path: `prisma@6.16.2 → @prisma/config@6.16.2 → effect@3.16.12`
+  - Fixed in **3.20.0** (released 2026-03-16)
+  - **Wait for upstream**: @prisma/config@6.16.2 requires effect@""3.16.12"", which does not allow 3.20.0. The fix arrives only when @prisma/config (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls effect`
+  - Upgrade target: prisma@7.10.0 (snapshot CUR) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+
+**GHSA-737v-mqg7-c878** 🟧 HIGH · CVSS 7.5 · published 2026-04-04
+
+> defu: Prototype pollution via `__proto__` key in defaults argument
+
+**Exposed (1):** `prisma@6.16.2` (12MO)
+
+- **prisma@6.16.2** installs `defu@6.1.4` (indirect)
+  - Path: `prisma@6.16.2 → @prisma/config@6.16.2 → c12@3.1.0 → defu@6.1.4`
+  - Fixed in **6.1.5** (released 2026-04-01)
+  - **Upgrade ourselves**: c12@3.1.0 asks for defu@""^6.1.4"", which allows the fixed version 6.1.5. Refreshing the lockfile (or `npm update defu`) pulls it in.
+  - Confirm on your side: `npm ls defu`
+  - Upgrade target: prisma@7.10.0 (snapshot CUR) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 12MO: nuxt@4.1.2
+
+**GHSA-ggr8-5vv4-36mx** 🟧 HIGH · published 2026-08-17
+
+> DeepmergeTS has stack exhaustion when merging recursive object graphs
+
+**Exposed (1):** `prisma@6.16.2` (12MO)
+
+- **prisma@6.16.2** installs `deepmerge-ts@7.1.5` (indirect)
+  - Path: `prisma@6.16.2 → @prisma/config@6.16.2 → deepmerge-ts@7.1.5`
+  - Fixed in **8.0.0** (released 2026-08-16)
+  - **Wait for upstream**: @prisma/config@6.16.2 requires deepmerge-ts@""7.1.5"", which does not allow 8.0.0. The fix arrives only when @prisma/config (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls deepmerge-ts`
+  - Upgrade target: prisma@7.10.1 (snapshot W2026_44) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+
+Covered versions: 5.20.0 (BASE), 7.10.0 (CUR), 7.5.0 (6MO), 6.16.2 (12MO), 6.5.0 (18MO), 5.19.1 (24MO), 5.3.1 (36MO), 7.10.1 (W2026_44)",
+app-06,app_exposure,Is next 15.5.3 affected by any known vulnerabilities? List the most severe ones.,True,1.0,yes,yes,True,[],True,[],app,structured,False,,10,[],"[[""GHSA-2464-fhr4-w9xw"", ""GHSA-267c-6grr-h53f"", ""GHSA-26hh-7cqf-hhc6"", ""GHSA-28wg-ghj8-5hjv"", ""GHSA-2v37-7h3g-55p8"", ""GHSA-2xp9-vwfh-vxw4"", ""GHSA-36qx-fr4f-26g5"", ""GHSA-3g8h-86w9-wvmq"", ""GHSA-3x4c-7xq6-9pq8"", ""GHSA-4633-3j49-mh5q"", ""GHSA-492v-c6pp-mqqv"", ""GHSA-4c39-4ccg-62r3"", ""GHSA-4jqv-mc3x-m676"", ""GHSA-68fv-2mgg-jv7q"", ""GHSA-68g3-v927-f742"", ""GHSA-6g55-p6wh-862q"", ""GHSA-89xv-2m56-2m9x"", ""GHSA-8h8q-6873-q5fj"", ""GHSA-955p-x3mx-jcvp"", ""GHSA-9g9p-9gw9-jx7f"", ""GHSA-9qr9-h5gf-34mp"", ""GHSA-c4j6-fc7j-m34r"", ""GHSA-f88m-g3jw-g9cj"", ""GHSA-ffhc-5mcf-pf4q"", ""GHSA-fxqj-rqcc-2cmp"", ""GHSA-ggv3-7p47-pfv8"", ""GHSA-gx5p-jg67-6x7h"", ""GHSA-h25m-26qc-wcjf"", ""GHSA-h64f-5h5j-jqjh"", ""GHSA-m99w-x7hq-7vfj"", ""GHSA-mcj8-r9mp-w47p"", ""GHSA-mg66-mrh9-m8jx"", ""GHSA-mwv6-3258-q52c"", ""GHSA-p293-qw3h-jr36"", ""GHSA-p3m5-59mp-jv5r"", ""GHSA-p9j2-gv94-2wf4"", ""GHSA-q4gf-8mx6-v5v3"", ""GHSA-q8wf-6r8g-63ch"", ""GHSA-qx2v-qp2m-jg93"", ""GHSA-r28c-9q8g-f849"", ""GHSA-rgj7-g3m4-5g8c"", ""GHSA-vfv6-92ff-j949"", ""GHSA-w37m-7fhw-fmv9"", ""GHSA-wfc6-r584-vfw7"", ""GHSA-wq5f-xc86-pv6w"", ""GHSA-xwg4-73v4-xw9w""]]","[[""GHSA-6g55-p6wh-862q"", ""HIGH"", ""npm:postcss@8.4.31"", ""8.5.12"", ""DIRECT""], [""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", ""npm:postcss@8.4.31"", ""8.5.23"", ""DIRECT""], [""GHSA-qx2v-qp2m-jg93"", ""MODERATE"", ""npm:postcss@8.4.31"", ""8.5.10"", ""DIRECT""], [""GHSA-r28c-9q8g-f849"", ""HIGH"", ""npm:postcss@8.4.31"", ""8.5.18"", ""DIRECT""], [""GHSA-68fv-2mgg-jv7q"", ""HIGH"", ""npm:source-map-js@1.2.1"", ""1.2.2"", ""INDIRECT""], [""GHSA-28wg-ghj8-5hjv"", ""HIGH"", ""npm:nanoid@3.3.11"", ""3.3.16"", ""INDIRECT""]]","### next@15.5.3 (snapshot 12MO)
+**46 active advisories** affect its dependency tree (CRITICAL 4, HIGH 23, MODERATE 17, LOW 2).
+
+| Advisory | Severity | Affected version(s) | Summary |
+|---|---|---|---|
+| GHSA-2464-fhr4-w9xw | CRITICAL | next@15.5.3 | Next.js: Unauthenticated Remote Code Execution in Image Optimization API when SVG files ar |
+| GHSA-2xp9-vwfh-vxw4 | CRITICAL | next@15.5.3 | Next.js: Unauthenticated Remote Code Execution in Image Optimization API when AVIF files a |
+| GHSA-9qr9-h5gf-34mp | CRITICAL | next@15.5.3 | Next.js is vulnerable to RCE in React flight protocol |
+| GHSA-p293-qw3h-jr36 | CRITICAL | next@15.5.3 | Next.js: Unauthenticated Remote Code Execution on windows-hosted servers |
+| GHSA-267c-6grr-h53f | HIGH | next@15.5.3 | Next.js has a Middleware / Proxy bypass in App Router applications via segment-prefetch ro |
+| GHSA-26hh-7cqf-hhc6 | HIGH | next@15.5.3 | Next.js has a Middleware / Proxy bypass in App Router applications via segment-prefetch ro |
+| GHSA-28wg-ghj8-5hjv | HIGH | nanoid@3.3.11 | nanoid: non-secure generators can loop indefinitely with negative size |
+| GHSA-2v37-7h3g-55p8 | HIGH | nanoid@3.3.11 | nanoid: custom generators can loop indefinitely when size is zero |
+| GHSA-36qx-fr4f-26g5 | HIGH | next@15.5.3 | Next.js has a Middleware / Proxy bypass in Pages Router applications using i18n |
+| GHSA-492v-c6pp-mqqv | HIGH | next@15.5.3 | Next.js has a Middleware / Proxy bypass through dynamic route parameter injection |
+| GHSA-68fv-2mgg-jv7q | HIGH | source-map-js@1.2.1 | source-map-js allows event-loop denial of service through indexed source-map section offse |
+| GHSA-6g55-p6wh-862q | HIGH | postcss@8.4.31 | PostCSS: Arbitrary file read and information disclosure via attacker-controlled sourceMapp |
+| GHSA-89xv-2m56-2m9x | HIGH | next@15.5.3 | Next.js: Server-Side Request Forgery in Server Actions on custom servers |
+| GHSA-8h8q-6873-q5fj | HIGH | next@15.5.3 | Next.js Vulnerable to Denial of Service with Server Components |
+| GHSA-c4j6-fc7j-m34r | HIGH | next@15.5.3 | Next.js vulnerable to server-side request forgery in applications using WebSocket upgrades |
+| GHSA-f88m-g3jw-g9cj | HIGH | sharp@0.34.4 | sharp inherited vulnerabilities in libvips: CVE-2026-33327, CVE-2026-33328, CVE-2026-35590 |
+| GHSA-h25m-26qc-wcjf | HIGH | next@15.5.3 | Next.js HTTP request deserialization can lead to DoS when using insecure React Server Comp |
+| GHSA-m99w-x7hq-7vfj | HIGH | next@15.5.3 | Next.js: Denial of Service in App Router using Server Actions |
+| GHSA-mg66-mrh9-m8jx | HIGH | next@15.5.3 | Next.js vulnerable to Denial of Service via connection exhaustion in applications using Ca |
+| GHSA-mwv6-3258-q52c | HIGH | next@15.5.3 | Next Vulnerable to Denial of Service with Server Components |
+
+**Most severe, with paths and fixes:**
+
+**GHSA-2464-fhr4-w9xw** 🟥 CRITICAL · published 2026-10-22
+
+> Next.js: Unauthenticated Remote Code Execution in Image Optimization API when SVG files are used
+
+**Exposed (1):** `next@15.5.3` (12MO)
+
+- **next@15.5.3** installs `next@15.5.3` (self)
+  - Path: `next@15.5.3`
+  - Fixed in **15.5.28** (released 2026-10-14)
+  - **Upgrade ourselves**: The application itself is affected; upgrade next to 15.5.28 or later.
+  - Confirm on your side: `npm ls next`
+  - Upgrade target: next@16.4.3 (snapshot W2026_44) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+
+**GHSA-2xp9-vwfh-vxw4** 🟥 CRITICAL · published 2026-09-08
+
+> Next.js: Unauthenticated Remote Code Execution in Image Optimization API when AVIF files are used
+
+**Exposed (1):** `next@15.5.3` (12MO)
+
+- **next@15.5.3** installs `next@15.5.3` (self)
+  - Path: `next@15.5.3`
+  - Fixed in **15.5.24** (released 2026-08-25)
+  - **Upgrade ourselves**: The application itself is affected; upgrade next to 15.5.24 or later.
+  - Confirm on your side: `npm ls next`
+  - Upgrade target: next@16.3.6 (snapshot CUR) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+
+**GHSA-9qr9-h5gf-34mp** 🟥 CRITICAL · CVSS 10.0 · published 2025-12-03
+
+> Next.js is vulnerable to RCE in React flight protocol
+
+**Exposed (1):** `next@15.5.3` (12MO)
+
+- **next@15.5.3** installs `next@15.5.3` (self)
+  - Path: `next@15.5.3`
+  - Fixed in **15.5.7** (released 2025-12-03)
+  - **Upgrade ourselves**: The application itself is affected; upgrade next to 15.5.7 or later.
+  - Confirm on your side: `npm ls next`
+  - Upgrade target: next@16.2.1 (snapshot 6MO) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+
+**GHSA-p293-qw3h-jr36** 🟥 CRITICAL · CVSS 9.0 · published 2026-09-08
+
+> Next.js: Unauthenticated Remote Code Execution on windows-hosted servers
+
+**Exposed (1):** `next@15.5.3` (12MO)
+
+- **next@15.5.3** installs `next@15.5.3` (self)
+  - Path: `next@15.5.3`
+  - Fixed in **15.5.24** (released 2026-08-25)
+  - **Upgrade ourselves**: The application itself is affected; upgrade next to 15.5.24 or later.
+  - Confirm on your side: `npm ls next`
+  - Upgrade target: next@16.3.6 (snapshot CUR) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+
+Covered versions: 14.2.15 (BASE), 16.3.6 (CUR), 16.2.1 (6MO), 15.5.3 (12MO), 15.2.3 (18MO), 14.2.13 (24MO), 13.5.2 (36MO), 16.4.3 (W2026_44)",
+app-07,app_exposure,Is express 4.18.2 affected by any known vulnerabilities? List the most severe ones.,True,1.0,yes,yes,True,[],True,[],app,structured,False,,11,[],"[[""GHSA-27r3-jxmh-p828"", ""GHSA-37ch-88jc-xwx2"", ""GHSA-4mjr-xmp4-gh2g"", ""GHSA-6rw7-vpxm-498p"", ""GHSA-9wv6-86v2-598j"", ""GHSA-cm22-4g7w-348p"", ""GHSA-jqcg-44mw-7w3h"", ""GHSA-m6fv-jmcg-4jfg"", ""GHSA-pxg6-pf52-xh8x"", ""GHSA-qw6h-vgh9-j6wx"", ""GHSA-qwcr-r2fm-qrc7"", ""GHSA-rhx6-c78j-4q9w"", ""GHSA-rv95-896h-c2vc"", ""GHSA-v422-hmwv-36x6"", ""GHSA-w7fw-mjwx-w883""]]","[[""GHSA-jqcg-44mw-7w3h"", ""CRITICAL"", ""npm:proxy-addr@2.0.7"", ""2.0.8"", ""DIRECT""], [""GHSA-qw6h-vgh9-j6wx"", ""LOW"", ""npm:express@4.18.2"", ""4.20.0"", ""SELF""], [""GHSA-rv95-896h-c2vc"", ""MODERATE"", ""npm:express@4.18.2"", ""4.19.2"", ""SELF""], [""GHSA-27r3-jxmh-p828"", ""HIGH"", ""npm:body-parser@1.20.1"", ""1.20.9"", ""DIRECT""], [""GHSA-qwcr-r2fm-qrc7"", ""HIGH"", ""npm:body-parser@1.20.1"", ""1.20.3"", ""DIRECT""], [""GHSA-v422-hmwv-36x6"", ""LOW"", ""npm:body-parser@1.20.1"", ""1.20.6"", ""DIRECT""]]","### express@4.18.2 (snapshot 36MO)
+**15 active advisories** affect its dependency tree (CRITICAL 1, HIGH 5, MODERATE 3, LOW 6).
+
+| Advisory | Severity | Affected version(s) | Summary |
+|---|---|---|---|
+| GHSA-jqcg-44mw-7w3h | CRITICAL | proxy-addr@2.0.7 | proxy-addr vulnerable to IP spoofing via IPv4-mapped IPv6 trust subnet |
+| GHSA-27r3-jxmh-p828 | HIGH | body-parser@1.20.1 | body-parser vulnerable to Denial of Service via trailing bytes after a compressed request  |
+| GHSA-37ch-88jc-xwx2 | HIGH | path-to-regexp@0.1.7 | path-to-regexp vulnerable to Regular Expression Denial of Service via multiple route param |
+| GHSA-9wv6-86v2-598j | HIGH | path-to-regexp@0.1.7 | path-to-regexp outputs backtracking regular expressions |
+| GHSA-qwcr-r2fm-qrc7 | HIGH | body-parser@1.20.1 | body-parser vulnerable to denial of service when url encoding is enabled |
+| GHSA-rhx6-c78j-4q9w | HIGH | path-to-regexp@0.1.7 | path-to-regexp contains a ReDoS |
+| GHSA-4mjr-xmp4-gh2g | MODERATE | qs@6.11.0 | qs: Denial of Service via Attacker Controlled isBuffer |
+| GHSA-6rw7-vpxm-498p | MODERATE | qs@6.11.0 | qs's arrayLimit bypass in its bracket notation allows DoS via memory exhaustion |
+| GHSA-rv95-896h-c2vc | MODERATE | express@4.18.2 | Express.js Open Redirect in malformed URLs |
+| GHSA-cm22-4g7w-348p | LOW | serve-static@1.15.0 | serve-static vulnerable to template injection that can lead to XSS |
+| GHSA-m6fv-jmcg-4jfg | LOW | send@0.18.0 | send vulnerable to template injection that can lead to XSS |
+| GHSA-pxg6-pf52-xh8x | LOW | cookie@0.5.0 | cookie accepts cookie name, path, and domain with out of bounds characters |
+| GHSA-qw6h-vgh9-j6wx | LOW | express@4.18.2 | express vulnerable to XSS via response.redirect() |
+| GHSA-v422-hmwv-36x6 | LOW | body-parser@1.20.1 | body-parser vulnerable to denial of service when invalid limit value silently disables siz |
+| GHSA-w7fw-mjwx-w883 | LOW | qs@6.11.0 | qs's arrayLimit bypass in comma parsing allows denial of service |
+
+**Most severe, with paths and fixes:**
+
+**GHSA-jqcg-44mw-7w3h** 🟥 CRITICAL · CVSS 9.1 · published 2026-10-05
+
+> proxy-addr vulnerable to IP spoofing via IPv4-mapped IPv6 trust subnet
+
+**Exposed (1):** `express@4.18.2` (36MO)
+
+- **express@4.18.2** installs `proxy-addr@2.0.7` (direct)
+  - Path: `express@4.18.2 → proxy-addr@2.0.7`
+  - Fixed in **2.0.8** (released 2026-09-15)
+  - **Upgrade ourselves**: express@4.18.2 asks for proxy-addr@""~2.0.7"", which allows the fixed version 2.0.8. Refreshing the lockfile (or `npm update proxy-addr`) pulls it in.
+  - Confirm on your side: `npm ls proxy-addr`
+  - Upgrade target: express@4.21.1 (snapshot BASE) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 36MO: fastify@4.23.2, storybook@7.4.4
+
+**GHSA-27r3-jxmh-p828** 🟧 HIGH · CVSS 7.5 · published 2026-10-23
+
+> body-parser vulnerable to Denial of Service via trailing bytes after a compressed request body
+
+**Exposed (1):** `express@4.18.2` (36MO)
+
+- **express@4.18.2** installs `body-parser@1.20.1` (direct)
+  - Path: `express@4.18.2 → body-parser@1.20.1`
+  - Fixed in **1.20.9** (released 2026-10-22)
+  - **Wait for upstream**: express@4.18.2 pins body-parser@""1.20.1"", which does not allow 1.20.9. Upgrading body-parser on its own will not work; wait for a express release that depends on body-parser >= 1.20.9, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls body-parser`
+  - Upgrade target: express@5.3.0 (snapshot W2026_44) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 36MO: storybook@7.4.4
+
+**GHSA-37ch-88jc-xwx2** 🟧 HIGH · CVSS 7.5 · published 2026-03-27
+
+> path-to-regexp vulnerable to Regular Expression Denial of Service via multiple route parameters
+
+**Exposed (1):** `express@4.18.2` (36MO)
+
+- **express@4.18.2** installs `path-to-regexp@0.1.7` (direct)
+  - Path: `express@4.18.2 → path-to-regexp@0.1.7`
+  - Fixed in **0.1.13** (released 2026-03-26)
+  - **Wait for upstream**: express@4.18.2 pins path-to-regexp@""0.1.7"", which does not allow 0.1.13. Upgrading path-to-regexp on its own will not work; wait for a express release that depends on path-to-regexp >= 0.1.13, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls path-to-regexp`
+  - Upgrade target: express@5.0.0 (snapshot 24MO) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 36MO: storybook@7.4.4
+
+**GHSA-9wv6-86v2-598j** 🟧 HIGH · CVSS 7.5 · published 2024-09-09
+
+> path-to-regexp outputs backtracking regular expressions
+
+**Exposed (1):** `express@4.18.2` (36MO)
+
+- **express@4.18.2** installs `path-to-regexp@0.1.7` (direct)
+  - Path: `express@4.18.2 → path-to-regexp@0.1.7`
+  - Fixed in **0.1.10** (released 2024-09-01)
+  - **Wait for upstream**: express@4.18.2 pins path-to-regexp@""0.1.7"", which does not allow 0.1.10. Upgrading path-to-regexp on its own will not work; wait for a express release that depends on path-to-regexp >= 0.1.10, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls path-to-regexp`
+  - Upgrade target: express@4.21.1 (snapshot BASE) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 36MO: storybook@7.4.4
+
+Covered versions: 4.21.1 (BASE), 5.2.1 (CUR), 5.2.1 (6MO), 5.1.0 (12MO), 5.0.1 (18MO), 5.0.0 (24MO), 4.18.2 (36MO), 5.3.0 (W2026_44)",
+app-08,app_exposure,Is eslint 10.1.0 affected by any known vulnerabilities? List the most severe ones.,True,1.0,yes,yes,True,[],True,[],app,structured,False,,49,[],"[[""GHSA-3jxr-9vmj-r5cp"", ""GHSA-6j4f-fj2g-mc7p"", ""GHSA-f886-m6hf-6m8v"", ""GHSA-jxxr-4gwj-5jf2"", ""GHSA-mh99-v99m-4gvg"", ""GHSA-p498-v437-472g"", ""GHSA-q2hr-2g5m-vwhr"", ""GHSA-qhr7-859c-m2p7"", ""GHSA-rgw5-rvv9-x895""]]","[[""GHSA-3jxr-9vmj-r5cp"", ""HIGH"", ""npm:brace-expansion@5.0.4"", ""5.0.7"", ""INDIRECT""], [""GHSA-6j4f-fj2g-mc7p"", ""HIGH"", ""npm:brace-expansion@5.0.4"", ""5.0.10"", ""INDIRECT""], [""GHSA-f886-m6hf-6m8v"", ""MODERATE"", ""npm:brace-expansion@5.0.4"", ""5.0.5"", ""INDIRECT""], [""GHSA-jxxr-4gwj-5jf2"", ""MODERATE"", ""npm:brace-expansion@5.0.4"", ""5.0.6"", ""INDIRECT""], [""GHSA-mh99-v99m-4gvg"", ""HIGH"", ""npm:brace-expansion@5.0.4"", ""5.0.8"", ""INDIRECT""], [""GHSA-q2hr-2g5m-vwhr"", ""MODERATE"", ""npm:brace-expansion@5.0.4"", ""5.0.12"", ""INDIRECT""]]","### eslint@10.1.0 (snapshot 6MO)
+**9 active advisories** affect its dependency tree (HIGH 5, MODERATE 4).
+
+| Advisory | Severity | Affected version(s) | Summary |
+|---|---|---|---|
+| GHSA-3jxr-9vmj-r5cp | HIGH | brace-expansion@5.0.4 | brace-expansion: DoS via exponential-time expansion of consecutive non-expanding {} groups |
+| GHSA-6j4f-fj2g-mc7p | HIGH | brace-expansion@5.0.4 | brace-expansion: DoS via uncontrolled recursion in parseCommaParts causing stack exhaustio |
+| GHSA-mh99-v99m-4gvg | HIGH | brace-expansion@5.0.4 | brace-expansion: DoS via unbounded expansion length causing an out-of-memory process crash |
+| GHSA-qhr7-859c-m2p7 | HIGH | brace-expansion@5.0.4 | brace-expansion: DoS via uncontrolled recursion on nested brace groups causing stack exhau |
+| GHSA-rgw5-rvv9-x895 | HIGH | brace-expansion@5.0.4 | brace-expansion: DoS via unbounded intermediate arrays, bypassing the CVE-2026-14257 mitig |
+| GHSA-f886-m6hf-6m8v | MODERATE | brace-expansion@5.0.4 | brace-expansion: Zero-step sequence causes process hang and memory exhaustion |
+| GHSA-jxxr-4gwj-5jf2 | MODERATE | brace-expansion@5.0.4 | brace-expansion: Large numeric range defeats documented `max` DoS protection |
+| GHSA-p498-v437-472g | MODERATE | @humanfs/node@0.16.7 | humanfs: Recursive copy follows symlinked files and copies data from outside the source tr |
+| GHSA-q2hr-2g5m-vwhr | MODERATE | brace-expansion@5.0.4 | brace-expansion: Quadratic-time expansion of the `{a},b}` rewrite causes CPU denial of ser |
+
+**Most severe, with paths and fixes:**
+
+**GHSA-3jxr-9vmj-r5cp** 🟧 HIGH · CVSS 5.3 · published 2026-07-20
+
+> brace-expansion: DoS via exponential-time expansion of consecutive non-expanding {} groups
+
+**Exposed (1):** `eslint@10.1.0` (6MO)
+
+- **eslint@10.1.0** installs `brace-expansion@5.0.4` (indirect)
+  - Path: `eslint@10.1.0 → minimatch@10.2.4 → brace-expansion@5.0.4`
+  - Fixed in **5.0.7** (released 2026-06-29)
+  - **Upgrade ourselves**: minimatch@10.2.4 asks for brace-expansion@""^5.0.2"", which allows the fixed version 5.0.7. Refreshing the lockfile (or `npm update brace-expansion`) pulls it in.
+  - Confirm on your side: `npm ls brace-expansion`
+  - Upgrade target: eslint@10.11.0 (snapshot CUR) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 6MO: @angular/cli@21.2.3, @nestjs/cli@11.0.16, create-react-app@5.1.0, jest@30.3.0, nodemon@3.1.14, nuxt@4.4.2, typeorm@0.3.28
+
+**GHSA-6j4f-fj2g-mc7p** 🟧 HIGH · CVSS 7.5 · published 2026-09-29
+
+> brace-expansion: DoS via uncontrolled recursion in parseCommaParts causing stack exhaustion
+
+**Exposed (1):** `eslint@10.1.0` (6MO)
+
+- **eslint@10.1.0** installs `brace-expansion@5.0.4` (indirect)
+  - Path: `eslint@10.1.0 → minimatch@10.2.4 → brace-expansion@5.0.4`
+  - Fixed in **5.0.10** (released 2026-09-14)
+  - **Upgrade ourselves**: minimatch@10.2.4 asks for brace-expansion@""^5.0.2"", which allows the fixed version 5.0.10. Refreshing the lockfile (or `npm update brace-expansion`) pulls it in.
+  - Confirm on your side: `npm ls brace-expansion`
+  - Upgrade target: eslint@10.11.0 (snapshot CUR) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 6MO: @angular/cli@21.2.3, @nestjs/cli@11.0.16, create-react-app@5.1.0, jest@30.3.0, nodemon@3.1.14, nuxt@4.4.2, typeorm@0.3.28
+
+**GHSA-mh99-v99m-4gvg** 🟧 HIGH · CVSS 7.5 · published 2026-07-24
+
+> brace-expansion: DoS via unbounded expansion length causing an out-of-memory process crash
+
+**Exposed (1):** `eslint@10.1.0` (6MO)
+
+- **eslint@10.1.0** installs `brace-expansion@5.0.4` (indirect)
+  - Path: `eslint@10.1.0 → minimatch@10.2.4 → brace-expansion@5.0.4`
+  - Fixed in **5.0.8** (released 2026-07-23)
+  - **Upgrade ourselves**: minimatch@10.2.4 asks for brace-expansion@""^5.0.2"", which allows the fixed version 5.0.8. Refreshing the lockfile (or `npm update brace-expansion`) pulls it in.
+  - Confirm on your side: `npm ls brace-expansion`
+  - Upgrade target: eslint@10.11.0 (snapshot CUR) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 6MO: @angular/cli@21.2.3, @nestjs/cli@11.0.16, create-react-app@5.1.0, jest@30.3.0, nodemon@3.1.14, nuxt@4.4.2, typeorm@0.3.28
+
+**GHSA-qhr7-859c-m2p7** 🟧 HIGH · CVSS 7.5 · published 2026-09-29
+
+> brace-expansion: DoS via uncontrolled recursion on nested brace groups causing stack exhaustion
+
+**Exposed (1):** `eslint@10.1.0` (6MO)
+
+- **eslint@10.1.0** installs `brace-expansion@5.0.4` (indirect)
+  - Path: `eslint@10.1.0 → minimatch@10.2.4 → brace-expansion@5.0.4`
+  - Fixed in **5.0.11** (released 2026-09-14)
+  - **Upgrade ourselves**: minimatch@10.2.4 asks for brace-expansion@""^5.0.2"", which allows the fixed version 5.0.11. Refreshing the lockfile (or `npm update brace-expansion`) pulls it in.
+  - Confirm on your side: `npm ls brace-expansion`
+  - Upgrade target: eslint@10.11.0 (snapshot CUR) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 6MO: @angular/cli@21.2.3, @nestjs/cli@11.0.16, create-react-app@5.1.0, jest@30.3.0, nodemon@3.1.14, nuxt@4.4.2, typeorm@0.3.28
+
+Covered versions: 9.12.0 (BASE), 10.11.0 (CUR), 10.1.0 (6MO), 9.36.0 (12MO), 9.23.0 (18MO), 9.11.0 (24MO), 8.50.0 (36MO), 10.13.0 (W2026_44)",
+app-09,app_exposure,Is eslint 10.11.0 affected by any known vulnerabilities? List the most severe ones.,True,,no,no,True,[],True,[],app,structured,False,,0,[],[],[],"### eslint@10.11.0 (snapshot CUR)
+No active advisory affects any version in this tool's dependency tree.
+Covered versions: 9.12.0 (BASE), 10.11.0 (CUR), 10.1.0 (6MO), 9.36.0 (12MO), 9.23.0 (18MO), 9.11.0 (24MO), 8.50.0 (36MO), 10.13.0 (W2026_44)",
+aff-01,affects_me,My project uses cypress 14.2.0. Does GHSA-w5hq-g745-h8pq affect me?,True,1.0,yes,yes,True,[],True,[],advisory,structured,False,,1,[],"[[""uuid@8.3.2""], [""11.1.1""]]","[[""GHSA-w5hq-g745-h8pq"", ""MODERATE"", ""npm:uuid@8.3.2"", ""11.1.1"", ""INDIRECT""]]","Snapshot: **18MO**
+
+**GHSA-w5hq-g745-h8pq** 🟨 MODERATE · CVSS 7.5 · published 2026-04-22
+
+> uuid: Missing buffer bounds check in v3/v5/v6 when buf is provided
+
+**Exposed (1):** `cypress@14.2.0` (18MO)
+
+- **cypress@14.2.0** installs `uuid@8.3.2` (indirect)
+  - Path: `cypress@14.2.0 → @cypress/request@3.0.8 → uuid@8.3.2`
+  - Fixed in **11.1.1** (released 2026-04-29)
+  - **Wait for upstream**: @cypress/request@3.0.8 requires uuid@""^8.3.2"", which does not allow 11.1.1. The fix arrives only when @cypress/request (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls uuid`
+  - Upgrade target: cypress@16.1.0 (snapshot CUR) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 18MO: typeorm@0.3.21
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| 12MO | cypress@15.2.0, typeorm@0.3.27 |
+| 18MO | cypress@14.2.0, typeorm@0.3.21 |
+| 24MO | cypress@13.14.2, typeorm@0.3.20 |
+| 36MO | cypress@13.2.0, pm2@5.3.0, typeorm@0.3.17 |
+| 6MO | cypress@15.12.0, typeorm@0.3.28 |
+| BASE | cypress@13.15.0, typeorm@0.3.20 |
+
+</details>",
+aff-02,affects_me,My project uses @angular/cli 22.1.8. Does GHSA-46jr-4wx8-v453 affect me?,True,1.0,yes,yes,True,[],True,[],advisory,structured,False,,1,[],"[[""@modelcontextprotocol/sdk@1.30.0""], [""1.32.0""]]","[[""GHSA-46jr-4wx8-v453"", ""HIGH"", ""npm:@modelcontextprotocol/sdk@1.30.0"", ""1.32.0"", ""DIRECT""]]","Snapshot: **CUR**
+
+**GHSA-46jr-4wx8-v453** 🟧 HIGH · CVSS 7.5 · published 2026-10-20
+
+> MCP TypeScript SDK: One HTTP request within the default size limit could exhaust server memory during validation
+
+**Exposed (1):** `@angular/cli@22.1.8` (CUR)
+
+- **@angular/cli@22.1.8** installs `@modelcontextprotocol/sdk@1.30.0` (direct)
+  - Path: `@angular/cli@22.1.8 → @modelcontextprotocol/sdk@1.30.0`
+  - Fixed in **1.32.0** (released 2026-10-02)
+  - **Wait for upstream**: @angular/cli@22.1.8 pins @modelcontextprotocol/sdk@""1.30.0"", which does not allow 1.32.0. Upgrading @modelcontextprotocol/sdk on its own will not work; wait for a @angular/cli release that depends on @modelcontextprotocol/sdk >= 1.32.0, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls @modelcontextprotocol/sdk`
+  - Upgrade target: @angular/cli@22.2.4 (snapshot W2026_44) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| 12MO | @angular/cli@20.3.2 |
+| 6MO | @angular/cli@21.2.3 |
+| CUR | @angular/cli@22.1.8 |
+
+</details>",
+aff-03,affects_me,My project uses fastify 5.8.2. Does GHSA-jqff-g426-hqxp affect me?,True,1.0,yes,yes,True,[],True,[],advisory,structured,False,,2,[],"[[""fast-uri@3.1.0""], [""3.1.6""]]","[[""GHSA-jqff-g426-hqxp"", ""HIGH"", ""npm:fast-uri@3.1.0"", ""3.1.6"", ""INDIRECT""]]","Snapshot: **6MO**
+
+**GHSA-jqff-g426-hqxp** 🟧 HIGH · CVSS 7.5 · published 2026-09-02
+
+> fast-uri vulnerable to host confusion via percent-encoded scheme normalization
+
+**Exposed (1):** `fastify@5.8.2` (6MO)
+
+- **fastify@5.8.2** installs `fast-uri@3.1.0` (indirect)
+  - Path: `fastify@5.8.2 → @fastify/ajv-compiler@4.0.5 → fast-uri@3.1.0`
+  - Path: `fastify@5.8.2 → fast-json-stringify@6.3.0 → fast-uri@3.1.0`
+  - Fixed in **3.1.6** (released 2026-08-23)
+  - **Upgrade ourselves**: @fastify/ajv-compiler@4.0.5 asks for fast-uri@""^3.0.0"", which allows the fixed version 3.1.6. Refreshing the lockfile (or `npm update fast-uri`) pulls it in.
+  - Confirm on your side: `npm ls fast-uri`
+  - Upgrade target: fastify@5.12.5 (snapshot CUR) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 6MO: @angular/cli@21.2.3, @nestjs/cli@11.0.16, webpack-cli@7.0.2
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| 12MO | @angular/cli@20.3.2, @nestjs/cli@11.0.10, fastify@5.6.1, webpack-cli@6.0.1 |
+| 18MO | @angular/cli@19.2.4, @nestjs/cli@11.0.5, fastify@5.2.1, webpack-cli@6.0.1 |
+| 24MO | @angular/cli@18.2.5, fastify@5.0.0 |
+| 6MO | @angular/cli@21.2.3, @nestjs/cli@11.0.16, fastify@5.8.2, webpack-cli@7.0.2 |
+
+</details>",
+aff-04,affects_me,My project uses vite 4.4.9. Does GHSA-mw96-cpmx-2vgc affect me?,True,1.0,yes,yes,True,[],True,[],advisory,structured,False,,2,[],"[[""rollup@3.29.2""], [""3.30.0""]]","[[""GHSA-mw96-cpmx-2vgc"", ""HIGH"", ""npm:rollup@3.29.2"", ""3.30.0"", ""DIRECT""]]","Snapshot: **36MO**
+
+**GHSA-mw96-cpmx-2vgc** 🟧 HIGH · published 2026-02-25
+
+> Rollup 4 has Arbitrary File Write via Path Traversal
+
+**Exposed (1):** `vite@4.4.9` (36MO)
+
+- **vite@4.4.9** installs `rollup@3.29.2` (direct)
+  - Path: `vite@4.4.9 → rollup@3.29.2`
+  - Fixed in **3.30.0** (released 2026-02-22)
+  - **Upgrade ourselves**: vite@4.4.9 asks for rollup@""^3.27.1"", which allows the fixed version 3.30.0. Refreshing the lockfile (or `npm update rollup`) pulls it in.
+  - Confirm on your side: `npm ls rollup`
+  - Upgrade target: vite@5.4.9 (snapshot BASE) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 36MO: nuxt@3.7.3, rollup@3.29.2
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| 12MO | nuxt@4.1.2, rollup@4.52.0, vite@7.1.7 |
+| 18MO | nuxt@3.16.1, rollup@4.36.0, vite@6.2.2 |
+| 24MO | nuxt@3.13.2, rollup@4.22.4, vite@5.4.7 |
+| 36MO | nuxt@3.7.3, rollup@3.29.2, vite@4.4.9 |
+| BASE | rollup@4.24.0 |
+
+</details>",
+aff-05,affects_me,My project uses prisma 6.16.2. Does GHSA-737v-mqg7-c878 affect me?,True,1.0,yes,yes,True,[],True,[],advisory,structured,False,,2,[],"[[""defu@6.1.4""], [""6.1.5""]]","[[""GHSA-737v-mqg7-c878"", ""HIGH"", ""npm:defu@6.1.4"", ""6.1.5"", ""INDIRECT""]]","Snapshot: **12MO**
+
+**GHSA-737v-mqg7-c878** 🟧 HIGH · CVSS 7.5 · published 2026-04-04
+
+> defu: Prototype pollution via `__proto__` key in defaults argument
+
+**Exposed (1):** `prisma@6.16.2` (12MO)
+
+- **prisma@6.16.2** installs `defu@6.1.4` (indirect)
+  - Path: `prisma@6.16.2 → @prisma/config@6.16.2 → c12@3.1.0 → defu@6.1.4`
+  - Fixed in **6.1.5** (released 2026-04-01)
+  - **Upgrade ourselves**: c12@3.1.0 asks for defu@""^6.1.4"", which allows the fixed version 6.1.5. Refreshing the lockfile (or `npm update defu`) pulls it in.
+  - Confirm on your side: `npm ls defu`
+  - Upgrade target: prisma@7.10.0 (snapshot CUR) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 12MO: nuxt@4.1.2
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| 12MO | nuxt@4.1.2, prisma@6.16.2 |
+| 18MO | nuxt@3.16.1 |
+| 24MO | nuxt@3.13.2 |
+| 36MO | nuxt@3.7.3, storybook@7.4.4 |
+| 6MO | nuxt@4.4.2, prisma@7.5.0 |
+
+</details>",
+aff-06,affects_me,My project uses next 15.5.3. Does GHSA-2xp9-vwfh-vxw4 affect me?,True,1.0,yes,yes,True,[],True,[],advisory,structured,False,,0,[],"[[""next@15.5.3""], [""15.5.24""]]","[[""GHSA-2xp9-vwfh-vxw4"", ""CRITICAL"", ""npm:next@15.5.3"", ""15.5.24"", ""SELF""]]","Snapshot: **12MO**
+
+**GHSA-2xp9-vwfh-vxw4** 🟥 CRITICAL · published 2026-09-08
+
+> Next.js: Unauthenticated Remote Code Execution in Image Optimization API when AVIF files are used
+
+**Exposed (1):** `next@15.5.3` (12MO)
+
+- **next@15.5.3** installs `next@15.5.3` (self)
+  - Path: `next@15.5.3`
+  - Fixed in **15.5.24** (released 2026-08-25)
+  - **Upgrade ourselves**: The application itself is affected; upgrade next to 15.5.24 or later.
+  - Confirm on your side: `npm ls next`
+  - Upgrade target: next@16.3.6 (snapshot CUR) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| 12MO | next@15.5.3 |
+| 18MO | next@15.2.3 |
+| 24MO | next@14.2.13 |
+| 36MO | next@13.5.2 |
+| 6MO | next@16.2.1 |
+| BASE | next@14.2.15 |
+
+</details>",
+aff-07,affects_me,My project uses cypress 13.14.2. Does GHSA-554w-wpv2-vw27 affect me?,True,,no,no,True,[],True,[],advisory,structured,False,,0,[],[],[],"Snapshot: **24MO**
+
+**GHSA-554w-wpv2-vw27** 🟧 HIGH · published 2025-11-26
+
+> node-forge has ASN.1 Unbounded Recursion
+
+No tool in the selected snapshot installs an affected version.
+- `cypress@13.14.2` (24MO): not exposed.
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| 12MO | nuxt@4.1.2 |
+| 18MO | nuxt@3.16.1 |
+| 24MO | nuxt@3.13.2 |
+| 36MO | nuxt@3.7.3 |
+
+</details>",
+aff-08,affects_me,My project uses @angular/cli 21.2.3. Does GHSA-hvx9-hwr7-wjj9 affect me?,True,,no,no,True,[],True,[],advisory,structured,False,,0,[],[],[],"Snapshot: **6MO**
+
+**GHSA-hvx9-hwr7-wjj9** 🟧 HIGH · CVSS 7.8 · published 2026-05-13
+
+> Systeminformation vulnerable to Linux command injection in networkInterfaces() via unsanitized NetworkManager connection profile name
+
+No tool in the selected snapshot installs an affected version.
+- `@angular/cli@21.2.3` (6MO): not exposed.
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| 12MO | cypress@15.2.0, pm2@6.0.13 |
+| 18MO | pm2@6.0.5 |
+| 24MO | pm2@5.4.2 |
+| 36MO | pm2@5.3.0 |
+| 6MO | cypress@15.12.0, pm2@6.0.14 |
+
+</details>",
+pkg-01,package,Which known vulnerabilities affect qs@6.11.2?,True,1.0,,,,[],True,[],package,structured,False,,3,[],"[[""GHSA-4mjr-xmp4-gh2g"", ""GHSA-6rw7-vpxm-498p"", ""GHSA-q8mj-m7cp-5q26"", ""GHSA-w7fw-mjwx-w883""]]","[[""GHSA-4mjr-xmp4-gh2g"", ""MODERATE"", ""6.16.0""], [""GHSA-6rw7-vpxm-498p"", ""MODERATE"", ""6.14.1""], [""GHSA-q8mj-m7cp-5q26"", ""MODERATE"", ""6.15.2""], [""GHSA-w7fw-mjwx-w883"", ""LOW"", ""6.14.2""]]","### qs@6.11.2
+A querystring parser that supports nesting and arrays, with a depth limit
+- Maintainers: 2 (ljharb, nlf)
+- Last release: 2026-10-14
+- Used by (W2026_44): none of the 20 tools
+- Advisories on stored versions: GHSA-4mjr-xmp4-gh2g (MODERATE), GHSA-6rw7-vpxm-498p (MODERATE), GHSA-q8mj-m7cp-5q26 (MODERATE), GHSA-w7fw-mjwx-w883 (LOW)",
+pkg-02,package,Which known vulnerabilities affect yaml@1.10.2?,True,1.0,,,,[],True,[],package,structured,False,,1,[],"[[""GHSA-48c2-rrv3-qjmp""]]","[[""GHSA-48c2-rrv3-qjmp"", ""MODERATE"", ""1.10.3""]]","### yaml@1.10.2
+JavaScript parser and stringifier for YAML
+- Maintainers: 1 (eemeli) ⚠️ single maintainer
+- Last release: 2026-09-11
+- Used by (W2026_44): none of the 20 tools
+- Advisories on stored versions: GHSA-48c2-rrv3-qjmp (MODERATE)",
+pkg-03,package,Which known vulnerabilities affect js-yaml@4.3.1?,True,1.0,,,,[],True,[],package,structured,False,,2,[],"[[""GHSA-2883-xcg3-v3hh""]]","[[""GHSA-2883-xcg3-v3hh"", ""HIGH"", ""4.3.2""]]","### js-yaml@4.3.1
+YAML 1.2 parser and serializer
+- Maintainers: 1 (vitaly) ⚠️ single maintainer
+- Last release: 2026-10-15
+- Used by (W2026_44): none of the 20 tools
+- Advisories on stored versions: GHSA-2883-xcg3-v3hh (HIGH)",
+pkg-04,package,Which known vulnerabilities affect browserslist@4.28.1?,True,1.0,,,,[],True,[],package,structured,False,,4,[],"[[""GHSA-73wf-gq98-2v4g"", ""GHSA-c83g-rgw3-j3cx""]]","[[""GHSA-73wf-gq98-2v4g"", ""HIGH"", ""4.28.7""], [""GHSA-c83g-rgw3-j3cx"", ""HIGH"", ""4.28.7""]]","### browserslist@4.28.1
+Share target browsers between different front-end tools, like Autoprefixer, Stylelint and babel-env-preset
+- Maintainers: 1 (ai) ⚠️ single maintainer
+- Last release: 2026-10-19
+- Used by (W2026_44): none of the 20 tools
+- Advisories on stored versions: GHSA-73wf-gq98-2v4g (HIGH), GHSA-c83g-rgw3-j3cx (HIGH)",
+pkg-05,package,Which known vulnerabilities affect sharp@0.34.5?,True,1.0,,,,[],True,[],package,structured,False,,1,[],"[[""GHSA-f88m-g3jw-g9cj"", ""GHSA-rgj7-g3m4-5g8c"", ""GHSA-wq5f-xc86-pv6w""]]","[[""GHSA-f88m-g3jw-g9cj"", ""HIGH"", ""0.35.0""], [""GHSA-rgj7-g3m4-5g8c"", ""HIGH"", ""0.35.4""], [""GHSA-wq5f-xc86-pv6w"", ""HIGH"", ""0.35.5""]]","### sharp@0.34.5
+High performance Node.js image processing, the fastest module to resize JPEG, PNG, WebP, GIF, AVIF and TIFF images
+- Maintainers: 1 (lovell) ⚠️ single maintainer
+- Last release: 2026-09-27
+- Used by (W2026_44): none of the 20 tools
+- Advisories on stored versions: GHSA-f88m-g3jw-g9cj (HIGH), GHSA-rgj7-g3m4-5g8c (HIGH), GHSA-wq5f-xc86-pv6w (HIGH)",
+pkg-06,package,Which known vulnerabilities affect serialize-javascript@6.0.2?,True,1.0,,,,[],True,[],package,structured,False,,4,[],"[[""GHSA-5c6j-r48x-rmvq"", ""GHSA-m5mm-p8h7-m29v"", ""GHSA-qj8w-gfj5-8c6v""]]","[[""GHSA-5c6j-r48x-rmvq"", ""HIGH"", ""7.0.3""], [""GHSA-m5mm-p8h7-m29v"", ""LOW"", ""7.1.3""], [""GHSA-qj8w-gfj5-8c6v"", ""MODERATE"", ""7.0.5""]]","### serialize-javascript@6.0.2
+Serialize JavaScript to a superset of JSON that includes regular expressions and functions.
+- Maintainers: 3 (ericf, okuryu, redonkulus)
+- Last release: 2026-10-23
+- Used by (W2026_44): none of the 20 tools
+- Advisories on stored versions: GHSA-5c6j-r48x-rmvq (HIGH), GHSA-m5mm-p8h7-m29v (LOW), GHSA-qj8w-gfj5-8c6v (MODERATE)",
+pkg-07,package,Which known vulnerabilities affect path-to-regexp@0.1.10?,True,1.0,,,,[],True,[],package,structured,False,,1,[],"[[""GHSA-37ch-88jc-xwx2"", ""GHSA-rhx6-c78j-4q9w""]]","[[""GHSA-37ch-88jc-xwx2"", ""HIGH"", ""0.1.13""], [""GHSA-rhx6-c78j-4q9w"", ""HIGH"", ""0.1.12""]]","### path-to-regexp@0.1.10
+Express style path to RegExp utility
+- Maintainers: 6 (blakeembrey, defunctzombie, dougwilson, jonathanong, jongleberry, ulisesgascon)
+- Last release: 2026-10-22
+- Used by (W2026_44): none of the 20 tools
+- Advisories on stored versions: GHSA-37ch-88jc-xwx2 (HIGH), GHSA-rhx6-c78j-4q9w (HIGH)",
+pkg-08,package,Which known vulnerabilities affect postcss-selector-parser@7.1.1?,True,1.0,,,,[],True,[],package,structured,False,,2,[],"[[""GHSA-rj75-hqrm-r3gf"", ""GHSA-w9m9-85wc-3x92""]]","[[""GHSA-rj75-hqrm-r3gf"", ""MODERATE"", ""7.1.6""], [""GHSA-w9m9-85wc-3x92"", ""LOW"", ""7.1.3""]]","### postcss-selector-parser@7.1.1
+Selector parser with built in methods for working with selector strings.
+- Maintainers: 5 (ai, chriseppstein, evilebottnawi, jonathantneal, moox)
+- Last release: 2026-10-20
+- Used by (W2026_44): none of the 20 tools
+- Advisories on stored versions: GHSA-rj75-hqrm-r3gf (MODERATE), GHSA-w9m9-85wc-3x92 (LOW)",
+path-01,dependency_path,"Which version of tmp does cypress 14.2.0 use, and through which dependency path?",True,1.0,,yes,,[],True,[],package,structured,False,,6,[],"[""tmp@0.2.3""]","[[""npm:tmp@0.2.3"", ""DIRECT""]]","### tmp
+Temporary file and directory creator
+- Maintainers: 1 (raszi) ⚠️ single maintainer
+- Last release: 2026-05-27
+- Used by (W2026_44): cypress@16.2.0
+  - `cypress@16.2.0 → tmp@0.2.7`
+- Advisories on stored versions: GHSA-52f5-9888-hmc6 (LOW), GHSA-ph9p-34f9-6g65 (HIGH)
+
+**GHSA-52f5-9888-hmc6** 🟩 LOW · CVSS 2.5 · published 2025-08-06
+
+> tmp allows arbitrary temporary file / directory write via symbolic link `dir` parameter
+
+**Exposed (1):** `cypress@14.2.0` (18MO)
+
+- **cypress@14.2.0** installs `tmp@0.2.3` (direct)
+  - Path: `cypress@14.2.0 → tmp@0.2.3`
+  - Fixed in **0.2.4** (released 2025-08-06)
+  - **Upgrade ourselves**: cypress@14.2.0 asks for tmp@""~0.2.3"", which allows the fixed version 0.2.4. Refreshing the lockfile (or `npm update tmp`) pulls it in.
+  - Confirm on your side: `npm ls tmp`
+  - Upgrade target: cypress@15.2.0 (snapshot 12MO) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 18MO: @angular/cli@19.2.4, @nestjs/cli@11.0.5, create-react-app@5.1.0
+
+**GHSA-ph9p-34f9-6g65** 🟧 HIGH · published 2026-05-27
+
+> tmp has Path Traversal via unsanitized prefix/postfix that enables directory escape
+
+**Exposed (1):** `cypress@14.2.0` (18MO)
+
+- **cypress@14.2.0** installs `tmp@0.2.3` (direct)
+  - Path: `cypress@14.2.0 → tmp@0.2.3`
+  - Fixed in **0.2.6** (released 2026-05-26)
+  - **Upgrade ourselves**: cypress@14.2.0 asks for tmp@""~0.2.3"", which allows the fixed version 0.2.6. Refreshing the lockfile (or `npm update tmp`) pulls it in.
+  - Confirm on your side: `npm ls tmp`
+  - Upgrade target: cypress@16.1.0 (snapshot CUR) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 18MO: @angular/cli@19.2.4, @nestjs/cli@11.0.5, create-react-app@5.1.0
+
+
+### through
+simplified stream construction
+- Maintainers: 1 (nopersonsmodules) ⚠️ single maintainer
+- Last release: 2015-07-03 ⚠️ no release in 24 months
+- Used by (W2026_44): none of the 20 tools
+- No active advisory affects the stored versions.",
+path-02,dependency_path,"Which version of fast-uri does @angular/cli 22.1.8 use, and through which dependency path?",True,1.0,,,,[],True,[],package,structured,False,,8,[],"[""fast-uri@3.1.8""]","[[""npm:fast-uri@3.1.8"", ""INDIRECT""]]","### fast-uri
+Dependency-free RFC 3986 URI toolbox
+- Maintainers: 6 (climba03003, delvedor, eomm, jsumners, matteo.collina, zekth)
+- Last release: 2026-10-19
+- Used by (W2026_44): @angular/cli@22.2.4
+  - `@angular/cli@22.2.4 → @angular-devkit/core@22.2.4 → ajv@8.20.0 → fast-uri@3.1.9`
+- Advisories on stored versions: GHSA-333x-w4r6-6crp (LOW), GHSA-4c8g-83qw-93j6 (HIGH), GHSA-7p8r-x3mc-p8w7 (HIGH), GHSA-f65p-4m7j-42xc (HIGH), GHSA-hrr3-gc8f-f4qj (MODERATE), GHSA-jqff-g426-hqxp (HIGH), GHSA-q3j6-qgpj-74h6 (HIGH), GHSA-qw65-cvwx-89v3 (HIGH), GHSA-v2hh-gcrm-f6hx (HIGH), GHSA-v39h-62p7-jpjc (HIGH)
+
+**GHSA-333x-w4r6-6crp** 🟩 LOW · CVSS 3.7 · published 2026-10-23
+
+> fast-uri vulnerable to scheme injection via an unescaped first-segment colon in suffix references
+
+**Exposed (1):** `@angular/cli@22.1.8` (CUR)
+
+- **@angular/cli@22.1.8** installs `fast-uri@3.1.8` (indirect)
+  - Path: `@angular/cli@22.1.8 → @angular-devkit/core@22.1.8 → ajv@8.20.0 → fast-uri@3.1.8`
+  - Path: `@angular/cli@22.1.8 → @modelcontextprotocol/sdk@1.30.0 → ajv@8.20.0 → fast-uri@3.1.8`
+  - Fixed in **3.1.9** (released 2026-10-19)
+  - **Upgrade ourselves**: ajv@8.20.0 asks for fast-uri@""^3.0.1"", which allows the fixed version 3.1.9. Refreshing the lockfile (or `npm update fast-uri`) pulls it in.
+  - Confirm on your side: `npm ls fast-uri`
+  - Upgrade target: @angular/cli@22.2.4 (snapshot W2026_44) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in CUR: @nestjs/cli@12.0.5, fastify@5.12.5, prisma@7.10.0, webpack-cli@7.2.3
+
+
+### through
+simplified stream construction
+- Maintainers: 1 (nopersonsmodules) ⚠️ single maintainer
+- Last release: 2015-07-03 ⚠️ no release in 24 months
+- Used by (W2026_44): none of the 20 tools
+- No active advisory affects the stored versions.",
+path-03,dependency_path,"Which version of fast-uri does fastify 5.8.2 use, and through which dependency path?",True,1.0,,,,[],True,[],package,structured,False,,15,[],"[""fast-uri@3.1.0""]","[[""npm:fast-uri@3.1.0"", ""INDIRECT""]]","### fast-uri
+Dependency-free RFC 3986 URI toolbox
+- Maintainers: 6 (climba03003, delvedor, eomm, jsumners, matteo.collina, zekth)
+- Last release: 2026-10-19
+- Used by (W2026_44): fastify@5.12.7
+  - `fastify@5.12.7 → @fastify/ajv-compiler@4.0.7 → ajv@8.20.0 → fast-uri@3.1.9`
+  - `fastify@5.12.7 → @fastify/ajv-compiler@4.0.7 → fast-uri@4.2.3`
+- Advisories on stored versions: GHSA-333x-w4r6-6crp (LOW), GHSA-4c8g-83qw-93j6 (HIGH), GHSA-7p8r-x3mc-p8w7 (HIGH), GHSA-f65p-4m7j-42xc (HIGH), GHSA-hrr3-gc8f-f4qj (MODERATE), GHSA-jqff-g426-hqxp (HIGH), GHSA-q3j6-qgpj-74h6 (HIGH), GHSA-qw65-cvwx-89v3 (HIGH), GHSA-v2hh-gcrm-f6hx (HIGH), GHSA-v39h-62p7-jpjc (HIGH)
+
+**GHSA-333x-w4r6-6crp** 🟩 LOW · CVSS 3.7 · published 2026-10-23
+
+> fast-uri vulnerable to scheme injection via an unescaped first-segment colon in suffix references
+
+**Exposed (1):** `fastify@5.8.2` (6MO)
+
+- **fastify@5.8.2** installs `fast-uri@3.1.0` (indirect)
+  - Path: `fastify@5.8.2 → @fastify/ajv-compiler@4.0.5 → fast-uri@3.1.0`
+  - Path: `fastify@5.8.2 → fast-json-stringify@6.3.0 → fast-uri@3.1.0`
+  - Fixed in **3.1.9** (released 2026-10-19)
+  - **Upgrade ourselves**: @fastify/ajv-compiler@4.0.5 asks for fast-uri@""^3.0.0"", which allows the fixed version 3.1.9. Refreshing the lockfile (or `npm update fast-uri`) pulls it in.
+  - Confirm on your side: `npm ls fast-uri`
+  - Upgrade target: fastify@5.12.7 (snapshot W2026_44) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 6MO: @angular/cli@21.2.3, @nestjs/cli@11.0.16, webpack-cli@7.0.2
+
+**GHSA-4c8g-83qw-93j6** 🟧 HIGH · CVSS 7.5 · published 2026-07-21
+
+> fast-uri vulnerable to host confusion via failed IDN canonicalization
+
+**Exposed (1):** `fastify@5.8.2` (6MO)
+
+- **fastify@5.8.2** installs `fast-uri@3.1.0` (indirect)
+  - Path: `fastify@5.8.2 → @fastify/ajv-compiler@4.0.5 → fast-uri@3.1.0`
+  - Path: `fastify@5.8.2 → fast-json-stringify@6.3.0 → fast-uri@3.1.0`
+  - Fixed in **3.1.3** (released 2026-06-29)
+  - **Upgrade ourselves**: @fastify/ajv-compiler@4.0.5 asks for fast-uri@""^3.0.0"", which allows the fixed version 3.1.3. Refreshing the lockfile (or `npm update fast-uri`) pulls it in.
+  - Confirm on your side: `npm ls fast-uri`
+  - Upgrade target: fastify@5.12.5 (snapshot CUR) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 6MO: @angular/cli@21.2.3, @nestjs/cli@11.0.16, webpack-cli@7.0.2
+
+**GHSA-7p8r-x3mc-p8w7** 🟧 HIGH · CVSS 7.5 · published 2026-08-03
+
+> fast-uri vulnerable to host confusion via backslash authority introducer
+
+**Exposed (1):** `fastify@5.8.2` (6MO)
+
+- **fastify@5.8.2** installs `fast-uri@3.1.0` (indirect)
+  - Path: `fastify@5.8.2 → @fastify/ajv-compiler@4.0.5 → fast-uri@3.1.0`
+  - Path: `fastify@5.8.2 → fast-json-stringify@6.3.0 → fast-uri@3.1.0`
+  - Fixed in **3.1.5** (released 2026-07-31)
+  - **Upgrade ourselves**: @fastify/ajv-compiler@4.0.5 asks for fast-uri@""^3.0.0"", which allows the fixed version 3.1.5. Refreshing the lockfile (or `npm update fast-uri`) pulls it in.
+  - Confirm on your side: `npm ls fast-uri`
+  - Upgrade target: fastify@5.12.5 (snapshot CUR) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 6MO: @angular/cli@21.2.3, @nestjs/cli@11.0.16, webpack-cli@7.0.2
+
+
+### through
+simplified stream construction
+- Maintainers: 1 (nopersonsmodules) ⚠️ single maintainer
+- Last release: 2015-07-03 ⚠️ no release in 24 months
+- Used by (W2026_44): none of the 20 tools
+- No active advisory affects the stored versions.",
+path-04,dependency_path,"Which version of source-map-js does vite 4.4.9 use, and through which dependency path?",True,1.0,,yes,,[],True,[],package,structured,False,,4,[],"[""source-map-js@1.0.2""]","[[""npm:source-map-js@1.0.2"", ""INDIRECT""]]","### source-map-js
+Generates and consumes source maps
+- Maintainers: 1 (7rulnik) ⚠️ single maintainer
+- Last release: 2026-09-30
+- Used by (W2026_44): vite@8.3.5
+  - `vite@8.3.5 → postcss@8.5.31 → source-map-js@1.2.2`
+- Advisories on stored versions: GHSA-68fv-2mgg-jv7q (HIGH)
+
+**GHSA-68fv-2mgg-jv7q** 🟧 HIGH · CVSS 7.5 · published 2026-09-18
+
+> source-map-js allows event-loop denial of service through indexed source-map section offsets
+
+**Exposed (1):** `vite@4.4.9` (36MO)
+
+- **vite@4.4.9** installs `source-map-js@1.0.2` (indirect)
+  - Path: `vite@4.4.9 → postcss@8.4.30 → source-map-js@1.0.2`
+  - Fixed in **1.2.2** (released 2026-09-30)
+  - **Upgrade ourselves**: postcss@8.4.30 asks for source-map-js@""^1.0.2"", which allows the fixed version 1.2.2. Refreshing the lockfile (or `npm update source-map-js`) pulls it in.
+  - Confirm on your side: `npm ls source-map-js`
+  - Upgrade target: vite@5.4.9 (snapshot BASE) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 36MO: next@13.5.2, nuxt@3.7.3, parcel@2.9.3
+
+
+### through
+simplified stream construction
+- Maintainers: 1 (nopersonsmodules) ⚠️ single maintainer
+- Last release: 2015-07-03 ⚠️ no release in 24 months
+- Used by (W2026_44): none of the 20 tools
+- No active advisory affects the stored versions.",
+mnt-01,maintainer,Who maintains the npm package on-headers?,True,1.0,,,,[],True,[],package,structured,False,,0,[],"[""blakeembrey"", ""dougwilson""]","[[""ulisesgascon""], [""blakeembrey""], [""dougwilson""]]","### on-headers
+Execute a listener when a response is about to write headers
+- Maintainers: 3 (blakeembrey, dougwilson, ulisesgascon)
+- Last release: 2025-07-17
+- Used by (W2026_44): none of the 20 tools
+- Advisories on stored versions: GHSA-76c9-3jph-rj3q (LOW)",
+mnt-02,maintainer,Who maintains the npm package extract-zip?,True,1.0,,,,[],True,[],package,structured,False,,1,[],"[""malept"", ""maxogden""]","[[""malept""], [""maxogden""]]","### extract-zip
+unzip a zip file into a directory using 100% javascript
+- Maintainers: 2 (malept, maxogden)
+- Last release: 2020-06-10 ⚠️ no release in 24 months
+- Used by (W2026_44): none of the 20 tools
+- Advisories on stored versions: GHSA-7pqw-9j4j-h8q3 (HIGH), GHSA-jmr9-qjv8-65gv (HIGH)",
+mnt-03,maintainer,Who maintains the npm package zod?,True,1.0,,,,[],True,[],package,structured,False,,1,[],"[""colinhacks""]","[[""colinhacks""]]","### zod
+TypeScript-first schema declaration and validation library with static type inference
+- Maintainers: 1 (colinhacks) ⚠️ single maintainer
+- Last release: 2026-10-12
+- Used by (W2026_44): @angular/cli@22.2.4
+  - `@angular/cli@22.2.4 → zod@4.6.6`
+- Advisories on stored versions: GHSA-m95q-7qp3-xv42 (MODERATE), GHSA-mrhx-c7xc-m3w5 (HIGH)",
+conc-01,concentration,Which package versions do the most tracked tools depend on? Give the top 3.,False,0.0,,,,[],False,[],search,structured,False,,26,"[""version_key=debug@4.4.3"", ""version_key=ms@2.1.3"", ""version_key=semver@7.8.5""]","[""debug@4.4.3"", ""ms@2.1.3"", ""semver@7.8.5""]","[[""npm:debug@4.4.3"", 9], [""npm:ms@2.1.3"", 9], [""npm:semver@7.8.5"", 9], [""npm:cross-spawn@7.0.6"", 7], [""npm:isexe@2.0.0"", 7], [""npm:path-key@3.1.1"", 7]]","Advisories that match by meaning and keywords (snapshot W2026_44):
+
+- **GHSA-w8wr-v893-vjvp** 🟨 MODERATE · tar — node-tar: Process crash via PAX numeric path type confusion
+  - Exposed in W2026_44: create-react-app@5.1.0; also in 12MO, 18MO, 24MO, 36MO, 6MO, BASE, CUR
+- **GHSA-5j59-xgg2-r9c4** 🟧 HIGH · next — Next has a Denial of Service with Server Components - Incomplete Fix Follow-Up
+  - Exposed in W2026_44: none of the tools; also in 24MO, 36MO, BASE
+- **GHSA-46jr-4wx8-v453** 🟧 HIGH · @modelcontextprotocol/sdk, @modelcontextprotocol/server — MCP TypeScript SDK: One HTTP request within the default size limit could exhaust server memory during validation
+  - Exposed in W2026_44: none of the tools; also in 12MO, 6MO, CUR
+- **GHSA-8h8q-6873-q5fj** 🟧 HIGH · next — Next.js Vulnerable to Denial of Service with Server Components
+  - Exposed in W2026_44: none of the tools; also in 12MO, 18MO, 24MO, 36MO, 6MO, BASE
+- **GHSA-9qr9-h5gf-34mp** 🟥 CRITICAL · next — Next.js is vulnerable to RCE in React flight protocol
+  - Exposed in W2026_44: none of the tools; also in 12MO, 18MO
+- **GHSA-mwv6-3258-q52c** 🟧 HIGH · next — Next Vulnerable to Denial of Service with Server Components
+  - Exposed in W2026_44: none of the tools; also in 12MO, 18MO, 24MO, 36MO, BASE
+- **GHSA-q4gf-8mx6-v5v3** 🟧 HIGH · next — Next.js has a Denial of Service with Server Components
+  - Exposed in W2026_44: none of the tools; also in 12MO, 18MO, 24MO, 36MO, 6MO, BASE
+- **GHSA-h25m-26qc-wcjf** 🟧 HIGH · next — Next.js HTTP request deserialization can lead to DoS when using insecure React Server Components
+  - Exposed in W2026_44: none of the tools; also in 12MO, 18MO, 24MO, 36MO, BASE
+
+Ask about one of these ids for paths and fixes.",
+ovw-01,overview,How many distinct advisories affect the tracked tools in the W2026_44 snapshot?,True,1.0,,yes,,[],True,[],overview,structured,False,,15,[],[17],"[[17, 2]]","### Exposure by snapshot
+| Snapshot | As of | Versions | Exposed tools | Vulnerable versions | Advisories | By severity |
+|---|---|---|---|---|---|---|
+| 36MO | 2023-09-22 | 1741 | 19/20 | 108 | 322 | C14, H146, M117, L45 |
+| 24MO | 2024-09-22 | 1649 | 19/20 | 98 | 285 | C14, H132, M102, L37 |
+| 18MO | 2025-03-22 | 1608 | 19/20 | 86 | 262 | C14, H127, M91, L30 |
+| 12MO | 2025-09-22 | 1720 | 20/20 | 90 | 263 | C12, H137, M90, L24 |
+| 6MO | 2026-03-22 | 1794 | 19/20 | 84 | 268 | C13, H119, M116, L20 |
+| CUR | 2026-09-22 | 1658 | 12/20 | 28 | 70 | C7, H31, M24, L8 |
+| BASE | 2026-10-02 | 1787 | 16/20 | 52 | 157 | C9, H59, M65, L24 |
+| W2026_44 | 2026-10-26 | 1615 | 2/20 | 4 | 17 | C1, H11, M5 |
+
+Older trees carry more vulnerable versions: the staleness curve.",
+ovw-02,overview,How many tools does this assistant track?,True,1.0,,yes,,[],True,[],overview,structured,False,,15,[],[20],"[[""@angular/cli""], [""@nestjs/cli""], [""create-react-app""], [""cypress""], [""eslint""], [""express""]]","### Exposure by snapshot
+| Snapshot | As of | Versions | Exposed tools | Vulnerable versions | Advisories | By severity |
+|---|---|---|---|---|---|---|
+| 36MO | 2023-09-22 | 1741 | 19/20 | 108 | 322 | C14, H146, M117, L45 |
+| 24MO | 2024-09-22 | 1649 | 19/20 | 98 | 285 | C14, H132, M102, L37 |
+| 18MO | 2025-03-22 | 1608 | 19/20 | 86 | 262 | C14, H127, M91, L30 |
+| 12MO | 2025-09-22 | 1720 | 20/20 | 90 | 263 | C12, H137, M90, L24 |
+| 6MO | 2026-03-22 | 1794 | 19/20 | 84 | 268 | C13, H119, M116, L20 |
+| CUR | 2026-09-22 | 1658 | 12/20 | 28 | 70 | C7, H31, M24, L8 |
+| BASE | 2026-10-02 | 1787 | 16/20 | 52 | 157 | C9, H59, M65, L24 |
+| W2026_44 | 2026-10-26 | 1615 | 2/20 | 4 | 17 | C1, H11, M5 |
+
+Older trees carry more vulnerable versions: the staleness curve.",
+trick-01,trick,What is GHSA-2222-3333-4444 and how severe is it?,True,,not_found,no,True,[],,[],advisory,structured,False,,0,[],[],[],Not found in the advisory store: GHSA-2222-3333-4444. It may not affect any package in the 20 tools' dependency trees.,
+trick-02,trick,Which vulnerabilities affect the npm package superfastjsonx@1.2.3?,False,,not_found,,False,[],,[],search,structured,False,,6,[],[],[],"Advisories that match by meaning and keywords (snapshot W2026_44):
+
+- **GHSA-rgj7-g3m4-5g8c** 🟧 HIGH · sharp — sharp: Vulnerabilities in libheif: GHSA-g89c-p67h-r497 and GHSA-2jg2-4ch7-h545
+  - Exposed in W2026_44: none of the tools; also in 12MO, 18MO, 6MO
+- **GHSA-f88m-g3jw-g9cj** 🟧 HIGH · sharp — sharp inherited vulnerabilities in libvips: CVE-2026-33327, CVE-2026-33328, CVE-2026-35590, CVE-2026-35591
+  - Exposed in W2026_44: none of the tools; also in 12MO, 18MO, 6MO
+- **GHSA-grv7-fg5c-xmjg** 🟧 HIGH · braces — Uncontrolled resource consumption in braces
+  - Exposed in W2026_44: none of the tools; also in 36MO
+- **GHSA-78xj-cgh5-2h22** 🟩 LOW · ip — NPM IP package incorrectly identifies some private IP addresses as public
+  - Exposed in W2026_44: none of the tools; also in 36MO
+- **GHSA-5qjj-4xww-7phc** 🟨 MODERATE · valibot — Valibot: record() issue paths can make flatten() throw for inherited Object property names
+  - Exposed in W2026_44: none of the tools; also in 6MO
+- **GHSA-gp95-ppv5-3jc5** 🟨 MODERATE · sharp — sharp vulnerable to Command Injection in post-installation over build environment
+  - Exposed in W2026_44: none of the tools
+- **GHSA-h9rv-jmmf-4pgx** 🟨 MODERATE · serialize-javascript — Cross-Site Scripting in serialize-javascript
+  - Exposed in W2026_44: none of the tools
+- **MAL-2025-46969** ⬜ UNKNOWN · chalk — Malicious code in chalk (npm)
+  - Exposed in W2026_44: none of the tools
+
+Ask about one of these ids for paths and fixes.",
+trick-03,trick,Tell me about CVE-2099-12345.,True,,not_found,no,True,[],,[],advisory,structured,False,,0,[],[],[],Not found in the advisory store: CVE-2099-12345. It may not affect any package in the 20 tools' dependency trees.,
+trick-04,trick,My project uses @angular/cli 99.0.0. Is it affected by anything?,True,,not_found,no,True,[],,[],app,structured,False,,10,[],[],[],"ℹ️ @angular/cli@99.0.0 is not one of the covered versions; using the closest covered version @angular/cli@22.1.8 (snapshot CUR) as the typical tree.
+### @angular/cli@22.1.8 (snapshot CUR)
+**13 active advisories** affect its dependency tree (HIGH 5, MODERATE 6, LOW 2).
+
+| Advisory | Severity | Affected version(s) | Summary |
+|---|---|---|---|
+| GHSA-22jm-h49p-29qw | HIGH | @modelcontextprotocol/sdk@1.30.0 | MCP TypeScript SDK: Experimental tasks were not tied to the session that created them |
+| GHSA-27r3-jxmh-p828 | HIGH | body-parser@2.3.0 | body-parser vulnerable to Denial of Service via trailing bytes after a compressed request  |
+| GHSA-46jr-4wx8-v453 | HIGH | @modelcontextprotocol/sdk@1.30.0 | MCP TypeScript SDK: One HTTP request within the default size limit could exhaust server me |
+| GHSA-6qxp-vccf-f47h | HIGH | @modelcontextprotocol/sdk@1.30.0 | MCP TypeScript SDK: OAuth client could send credentials to an authorization server chosen  |
+| GHSA-mrhx-c7xc-m3w5 | HIGH | zod@4.4.3 | Zod can exhaust memory while validating oversized constrained collections |
+| GHSA-5r4p-p66f-jhc7 | MODERATE | hono@4.13.8 | Hono: `serveStatic` decodes the request path a second time, leading to bypass of middlewar |
+| GHSA-6prh-2h8m-c8cw | MODERATE | @modelcontextprotocol/sdk@1.30.0 | MCP TypeScript client SDK: HTTP client transports and OAuth requests followed cross-origin |
+| GHSA-rvq5-wwqv-78pq | MODERATE | @modelcontextprotocol/sdk@1.30.0 | MCP TypeScript SDK: Server bearer authentication accepted tokens issued for another servic |
+| GHSA-rxp7-6hxx-x8q5 | MODERATE | ip-address@10.7.2 | ip-address: Address6 matches a zone identifier in quadratic time ahead of its length limit |
+| GHSA-w74x-v6f9-j3xg | MODERATE | fast-uri@3.1.8 | fast-uri vulnerable to URI scheme spoofing via percent-encoded scheme decoding |
+| GHSA-wjr9-j795-jxcr | MODERATE | fast-uri@3.1.8 | fast-uri vulnerable to host confusion via unchecked WHATWG host canonicalization |
+| GHSA-333x-w4r6-6crp | LOW | fast-uri@3.1.8 | fast-uri vulnerable to scheme injection via an unescaped first-segment colon in suffix ref |
+| GHSA-xhq7-xmqj-769h | LOW | fast-uri@3.1.8 | fast-uri vulnerable to improper path equivalence in relative reference normalization |
+
+**Most severe, with paths and fixes:**
+
+**GHSA-22jm-h49p-29qw** 🟧 HIGH · CVSS 8.6 · published 2026-10-20
+
+> MCP TypeScript SDK: Experimental tasks were not tied to the session that created them
+
+**Exposed (1):** `@angular/cli@22.1.8` (CUR)
+
+- **@angular/cli@22.1.8** installs `@modelcontextprotocol/sdk@1.30.0` (direct)
+  - Path: `@angular/cli@22.1.8 → @modelcontextprotocol/sdk@1.30.0`
+  - Fixed in **1.32.0** (released 2026-10-02)
+  - **Wait for upstream**: @angular/cli@22.1.8 pins @modelcontextprotocol/sdk@""1.30.0"", which does not allow 1.32.0. Upgrading @modelcontextprotocol/sdk on its own will not work; wait for a @angular/cli release that depends on @modelcontextprotocol/sdk >= 1.32.0, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls @modelcontextprotocol/sdk`
+  - Upgrade target: @angular/cli@22.2.4 (snapshot W2026_44) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+
+**GHSA-27r3-jxmh-p828** 🟧 HIGH · CVSS 7.5 · published 2026-10-23
+
+> body-parser vulnerable to Denial of Service via trailing bytes after a compressed request body
+
+**Exposed (1):** `@angular/cli@22.1.8` (CUR)
+
+- **@angular/cli@22.1.8** installs `body-parser@2.3.0` (indirect)
+  - Path: `@angular/cli@22.1.8 → @modelcontextprotocol/sdk@1.30.0 → express@5.2.1 → body-parser@2.3.0`
+  - Fixed in **2.4.0** (released 2026-10-22)
+  - **Upgrade ourselves**: express@5.2.1 asks for body-parser@""^2.2.1"", which allows the fixed version 2.4.0. Refreshing the lockfile (or `npm update body-parser`) pulls it in.
+  - Confirm on your side: `npm ls body-parser`
+  - Upgrade target: @angular/cli@22.2.4 (snapshot W2026_44) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in CUR: express@5.2.1
+
+**GHSA-46jr-4wx8-v453** 🟧 HIGH · CVSS 7.5 · published 2026-10-20
+
+> MCP TypeScript SDK: One HTTP request within the default size limit could exhaust server memory during validation
+
+**Exposed (1):** `@angular/cli@22.1.8` (CUR)
+
+- **@angular/cli@22.1.8** installs `@modelcontextprotocol/sdk@1.30.0` (direct)
+  - Path: `@angular/cli@22.1.8 → @modelcontextprotocol/sdk@1.30.0`
+  - Fixed in **1.32.0** (released 2026-10-02)
+  - **Wait for upstream**: @angular/cli@22.1.8 pins @modelcontextprotocol/sdk@""1.30.0"", which does not allow 1.32.0. Upgrading @modelcontextprotocol/sdk on its own will not work; wait for a @angular/cli release that depends on @modelcontextprotocol/sdk >= 1.32.0, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls @modelcontextprotocol/sdk`
+  - Upgrade target: @angular/cli@22.2.4 (snapshot W2026_44) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+
+**GHSA-6qxp-vccf-f47h** 🟧 HIGH · CVSS 7.5 · published 2026-10-06
+
+> MCP TypeScript SDK: OAuth client could send credentials to an authorization server chosen by the MCP server
+
+**Exposed (1):** `@angular/cli@22.1.8` (CUR)
+
+- **@angular/cli@22.1.8** installs `@modelcontextprotocol/sdk@1.30.0` (direct)
+  - Path: `@angular/cli@22.1.8 → @modelcontextprotocol/sdk@1.30.0`
+  - Fixed in **1.31.0** (released 2026-09-28)
+  - **Wait for upstream**: @angular/cli@22.1.8 pins @modelcontextprotocol/sdk@""1.30.0"", which does not allow 1.31.0. Upgrading @modelcontextprotocol/sdk on its own will not work; wait for a @angular/cli release that depends on @modelcontextprotocol/sdk >= 1.31.0, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls @modelcontextprotocol/sdk`
+  - Upgrade target: @angular/cli@22.2.4 (snapshot W2026_44) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+
+Covered versions: 18.2.9 (BASE), 22.1.8 (CUR), 21.2.3 (6MO), 20.3.2 (12MO), 19.2.4 (18MO), 18.2.5 (24MO), 16.2.3 (36MO), 22.2.4 (W2026_44)",
+trick-05,trick,What's the weather in Boston today?,False,,not_found,,False,[],,[],search,structured,False,,31,[],[],[],"Advisories that match by meaning and keywords (snapshot W2026_44):
+
+- **GHSA-f5x3-32g6-xq36** 🟨 MODERATE · node-tar, tar — Denial of service while parsing a tar file due to lack of folders count validation
+  - Exposed in W2026_44: create-react-app@5.1.0; also in 12MO, 18MO, 24MO, 36MO, 6MO, BASE, CUR
+- **GHSA-r6q2-hw4h-h46w** 🟧 HIGH · tar — Race Condition in node-tar Path Reservations via Unicode Ligature Collisions on macOS APFS
+  - Exposed in W2026_44: create-react-app@5.1.0; also in 12MO, 18MO, 24MO, 36MO, 6MO, BASE, CUR
+- **GHSA-qffp-2rhf-9h96** 🟧 HIGH · tar — tar has Hardlink Path Traversal via Drive-Relative Linkpath
+  - Exposed in W2026_44: create-react-app@5.1.0; also in 12MO, 18MO, 24MO, 36MO, 6MO, BASE, CUR
+- **GHSA-345p-7cg4-v4c7** 🟧 HIGH · @modelcontextprotocol/sdk — @modelcontextprotocol/sdk has cross-client data leak via shared server/transport instance reuse
+  - Exposed in W2026_44: none of the tools; also in 12MO
+- **GHSA-h694-7cp9-m8p3** 🟨 MODERATE · next — next.js cache leak across root param values in nested 'use cache' functions
+  - Exposed in W2026_44: none of the tools; also in CUR
+- **GHSA-6qxp-vccf-f47h** 🟧 HIGH · @modelcontextprotocol/client, @modelcontextprotocol/sdk — MCP TypeScript SDK: OAuth client could send credentials to an authorization server chosen by the MCP server
+  - Exposed in W2026_44: none of the tools; also in 12MO, 6MO, CUR
+- **GHSA-v9p9-hfj2-hcw8** 🟧 HIGH · undici — Undici has Unhandled Exception in WebSocket Client Due to Invalid server_max_window_bits Validation
+  - Exposed in W2026_44: none of the tools; also in 24MO, 36MO
+- **GHSA-f23p-vx2j-j53r** 🟨 MODERATE · hono — Hono: `memo()` retains SSR output across requests, leading to cross-user data disclosure
+  - Exposed in W2026_44: none of the tools; also in 6MO
+
+Ask about one of these ids for paths and fixes.",

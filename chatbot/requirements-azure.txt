@@ -1,0 +1,11 @@
+# Needed when the stores are switched to Azure (see DATA_INTERFACES.md).
+# Same versions as the repo-root requirements.txt, which the loader and writers/ use.
+-r requirements.txt
+pyodbc==5.3.0               # Azure SQL (also needs the Microsoft ODBC Driver 18 for SQL Server)
+pymssql>=2.3                # Azure SQL without ODBC: AZURE_SQL_DRIVER=pymssql (e.g. on a Mac)
+azure-cosmos==4.17.1        # Cosmos DB for NoSQL (writers/cosmos_search.py)
+azure-identity==1.26.0      # LakeRaw signs in with your Azure identity (az login / managed identity)
+azure-storage-blob==12.31.0 # LakeRaw: reads raw/models/all-MiniLM-L6-v2/ from the lake
+onnxruntime==1.31.1         # query embeddings with the lake's ONNX all-MiniLM-L6-v2 (writers/embedding.py)
+tokenizers==0.23.3          # its tokenizer.json
+gremlinpython==3.8.2        # Cosmos DB for Gremlin

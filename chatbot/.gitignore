@@ -1,0 +1,27 @@
+# Python environments
+.venv/
+venv/
+
+# Local settings with secrets (.env.example stays tracked)
+.env
+
+# Python caches
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS files
+.DS_Store
+
+# Backups of earlier versions
+backup_v1/
+app/static_backup_ui_v1/
+
+# Raw downloads from the data build (rebuilt by scripts/build_data.sh)
+data/raw/
+
+# Logs
+*.log
+
+# Local copy of Azure SQL (app/datasources/sql_mirror.py)
+data/cache/

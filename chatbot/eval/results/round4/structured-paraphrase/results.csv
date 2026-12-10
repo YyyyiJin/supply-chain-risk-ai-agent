@@ -1,0 +1,1731 @@
+﻿id,category,style,question,pass,fact_score,verdict_expected,verdict_got,verdict_ok,halluc_ids,tool_ok,tools_called,intent,mode,fallback,fallback_reason,elapsed_ms,missing_facts,expected_facts,sql_result,answer,error
+adv-01-p1,advisory,casual,tell me about GHSA-w8wr-v893-vjvp - how bad is it and what's the fix?,True,1.0,,yes,,[],True,[],advisory,structured,False,,4628,[],"[""GHSA-w8wr-v893-vjvp"", ""MODERATE"", [""tar""], [""7.5.18""]]","[[""GHSA-w8wr-v893-vjvp"", ""MODERATE"", ""npm:tar@2.2.2"", ""7.5.18""], [""GHSA-w8wr-v893-vjvp"", ""MODERATE"", ""npm:tar@6.2.1"", ""7.5.18""]]","**GHSA-w8wr-v893-vjvp is exposed in 3 of the tracked tools** (BASE): @angular/cli@18.2.9, create-react-app@5.0.1, nuxt@3.13.2.
+
+Snapshot: **BASE**
+
+**GHSA-w8wr-v893-vjvp** 🟨 MODERATE · published 2026-07-20
+
+> node-tar: Process crash via PAX numeric path type confusion
+
+**Exposed (3):** `@angular/cli@18.2.9` (BASE), `create-react-app@5.0.1` (BASE), `nuxt@3.13.2` (BASE)
+
+- **@angular/cli@18.2.9** installs `tar@6.2.1` (indirect)
+  - Path: `@angular/cli@18.2.9 → pacote@18.0.6 → tar@6.2.1`
+  - Fixed in **7.5.18** (released 2026-06-27)
+  - **Wait for upstream**: pacote@18.0.6 requires tar@""^6.1.11"", which does not allow 7.5.18. The fix arrives only when pacote (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls tar`
+- **create-react-app@5.0.1** installs `tar@2.2.2` (indirect)
+  - Path: `create-react-app@5.0.1 → tar-pack@3.4.1 → tar@2.2.2`
+  - Fixed in **7.5.18** (released 2026-06-27)
+  - **Wait for upstream**: tar-pack@3.4.1 requires tar@""^2.2.1"", which does not allow 7.5.18. The fix arrives only when tar-pack (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls tar`
+- **nuxt@3.13.2** installs `tar@6.2.1` (indirect)
+  - Path: `nuxt@3.13.2 → c12@1.11.2 → giget@1.2.5 → tar@6.2.1`
+  - Fixed in **7.5.18** (released 2026-06-27)
+  - **Wait for upstream**: giget@1.2.5 requires tar@""^6.2.1"", which does not allow 7.5.18. The fix arrives only when giget (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls tar`
+
+- **Fix:** `tar` fixed in **7.5.18** (released 2026-06-27); affected versions in our data: 2.2.2, 6.2.1
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| BASE | @angular/cli@18.2.9, create-react-app@5.0.1, nuxt@3.13.2 |
+
+</details>
+
+**✅ Action**
+
+1. Confirm the version your project really installs: `npm ls tar` (our data is the typical tree of each tool version, not your lockfile).
+2. **Option 1:** Force `tar@7.5.18` with an npm `overrides` entry. ⚠️ Risk: `pacote@18.0.6` only accepts `tar@""^6.1.11""`, so this combination was never released or tested by `pacote`; run your build and tests.
+3. **Option 2:** Force `tar@7.5.18` with an npm `overrides` entry. ⚠️ Risk: `tar-pack@3.4.1` only accepts `tar@""^2.2.1""`, so this combination was never released or tested by `tar-pack`; run your build and tests.
+4. **Option 3:** Force `tar@7.5.18` with an npm `overrides` entry. ⚠️ Risk: `giget@1.2.5` only accepts `tar@""^6.2.1""`, so this combination was never released or tested by `giget`; run your build and tests.
+5. Otherwise wait for a `pacote` release that allows `tar >= 7.5.18`. Upgrading `tar` on its own does not work because `pacote@18.0.6` only accepts `tar@""^6.1.11""`.
+6. Otherwise wait for a `tar-pack` release that allows `tar >= 7.5.18`. Upgrading `tar` on its own does not work because `tar-pack@3.4.1` only accepts `tar@""^2.2.1""`.
+7. Otherwise wait for a `giget` release that allows `tar >= 7.5.18`. Upgrading `tar` on its own does not work because `giget@1.2.5` only accepts `tar@""^6.2.1""`.",
+adv-01-p2,advisory,terse,GHSA-w8wr-v893-vjvp severity and fixed version,True,1.0,,yes,,[],True,[],advisory,structured,False,,4613,[],"[""GHSA-w8wr-v893-vjvp"", ""MODERATE"", [""tar""], [""7.5.18""]]","[[""GHSA-w8wr-v893-vjvp"", ""MODERATE"", ""npm:tar@2.2.2"", ""7.5.18""], [""GHSA-w8wr-v893-vjvp"", ""MODERATE"", ""npm:tar@6.2.1"", ""7.5.18""]]","**GHSA-w8wr-v893-vjvp is exposed in 3 of the tracked tools** (BASE): @angular/cli@18.2.9, create-react-app@5.0.1, nuxt@3.13.2.
+
+Snapshot: **BASE**
+
+**GHSA-w8wr-v893-vjvp** 🟨 MODERATE · published 2026-07-20
+
+> node-tar: Process crash via PAX numeric path type confusion
+
+**Exposed (3):** `@angular/cli@18.2.9` (BASE), `create-react-app@5.0.1` (BASE), `nuxt@3.13.2` (BASE)
+
+- **@angular/cli@18.2.9** installs `tar@6.2.1` (indirect)
+  - Path: `@angular/cli@18.2.9 → pacote@18.0.6 → tar@6.2.1`
+  - Fixed in **7.5.18** (released 2026-06-27)
+  - **Wait for upstream**: pacote@18.0.6 requires tar@""^6.1.11"", which does not allow 7.5.18. The fix arrives only when pacote (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls tar`
+- **create-react-app@5.0.1** installs `tar@2.2.2` (indirect)
+  - Path: `create-react-app@5.0.1 → tar-pack@3.4.1 → tar@2.2.2`
+  - Fixed in **7.5.18** (released 2026-06-27)
+  - **Wait for upstream**: tar-pack@3.4.1 requires tar@""^2.2.1"", which does not allow 7.5.18. The fix arrives only when tar-pack (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls tar`
+- **nuxt@3.13.2** installs `tar@6.2.1` (indirect)
+  - Path: `nuxt@3.13.2 → c12@1.11.2 → giget@1.2.5 → tar@6.2.1`
+  - Fixed in **7.5.18** (released 2026-06-27)
+  - **Wait for upstream**: giget@1.2.5 requires tar@""^6.2.1"", which does not allow 7.5.18. The fix arrives only when giget (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls tar`
+
+- **Fix:** `tar` fixed in **7.5.18** (released 2026-06-27); affected versions in our data: 2.2.2, 6.2.1
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| BASE | @angular/cli@18.2.9, create-react-app@5.0.1, nuxt@3.13.2 |
+
+</details>
+
+**✅ Action**
+
+1. Confirm the version your project really installs: `npm ls tar` (our data is the typical tree of each tool version, not your lockfile).
+2. **Option 1:** Force `tar@7.5.18` with an npm `overrides` entry. ⚠️ Risk: `pacote@18.0.6` only accepts `tar@""^6.1.11""`, so this combination was never released or tested by `pacote`; run your build and tests.
+3. **Option 2:** Force `tar@7.5.18` with an npm `overrides` entry. ⚠️ Risk: `tar-pack@3.4.1` only accepts `tar@""^2.2.1""`, so this combination was never released or tested by `tar-pack`; run your build and tests.
+4. **Option 3:** Force `tar@7.5.18` with an npm `overrides` entry. ⚠️ Risk: `giget@1.2.5` only accepts `tar@""^6.2.1""`, so this combination was never released or tested by `giget`; run your build and tests.
+5. Otherwise wait for a `pacote` release that allows `tar >= 7.5.18`. Upgrading `tar` on its own does not work because `pacote@18.0.6` only accepts `tar@""^6.1.11""`.
+6. Otherwise wait for a `tar-pack` release that allows `tar >= 7.5.18`. Upgrading `tar` on its own does not work because `tar-pack@3.4.1` only accepts `tar@""^2.2.1""`.
+7. Otherwise wait for a `giget` release that allows `tar >= 7.5.18`. Upgrading `tar` on its own does not work because `giget@1.2.5` only accepts `tar@""^6.2.1""`.",
+adv-01-p3,advisory,casual,Is GHSA-w8wr-v893-vjvp serious? What version should I upgrade to?,True,1.0,,yes,,[],True,[],advisory,structured,False,,4600,[],"[""GHSA-w8wr-v893-vjvp"", ""MODERATE"", [""tar""], [""7.5.18""]]","[[""GHSA-w8wr-v893-vjvp"", ""MODERATE"", ""npm:tar@2.2.2"", ""7.5.18""], [""GHSA-w8wr-v893-vjvp"", ""MODERATE"", ""npm:tar@6.2.1"", ""7.5.18""]]","**GHSA-w8wr-v893-vjvp is exposed in 3 of the tracked tools** (BASE): @angular/cli@18.2.9, create-react-app@5.0.1, nuxt@3.13.2.
+
+Snapshot: **BASE**
+
+**GHSA-w8wr-v893-vjvp** 🟨 MODERATE · published 2026-07-20
+
+> node-tar: Process crash via PAX numeric path type confusion
+
+**Exposed (3):** `@angular/cli@18.2.9` (BASE), `create-react-app@5.0.1` (BASE), `nuxt@3.13.2` (BASE)
+
+- **@angular/cli@18.2.9** installs `tar@6.2.1` (indirect)
+  - Path: `@angular/cli@18.2.9 → pacote@18.0.6 → tar@6.2.1`
+  - Fixed in **7.5.18** (released 2026-06-27)
+  - **Wait for upstream**: pacote@18.0.6 requires tar@""^6.1.11"", which does not allow 7.5.18. The fix arrives only when pacote (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls tar`
+- **create-react-app@5.0.1** installs `tar@2.2.2` (indirect)
+  - Path: `create-react-app@5.0.1 → tar-pack@3.4.1 → tar@2.2.2`
+  - Fixed in **7.5.18** (released 2026-06-27)
+  - **Wait for upstream**: tar-pack@3.4.1 requires tar@""^2.2.1"", which does not allow 7.5.18. The fix arrives only when tar-pack (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls tar`
+- **nuxt@3.13.2** installs `tar@6.2.1` (indirect)
+  - Path: `nuxt@3.13.2 → c12@1.11.2 → giget@1.2.5 → tar@6.2.1`
+  - Fixed in **7.5.18** (released 2026-06-27)
+  - **Wait for upstream**: giget@1.2.5 requires tar@""^6.2.1"", which does not allow 7.5.18. The fix arrives only when giget (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls tar`
+
+- **Fix:** `tar` fixed in **7.5.18** (released 2026-06-27); affected versions in our data: 2.2.2, 6.2.1
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| BASE | @angular/cli@18.2.9, create-react-app@5.0.1, nuxt@3.13.2 |
+
+</details>
+
+**✅ Action**
+
+1. Confirm the version your project really installs: `npm ls tar` (our data is the typical tree of each tool version, not your lockfile).
+2. **Option 1:** Force `tar@7.5.18` with an npm `overrides` entry. ⚠️ Risk: `pacote@18.0.6` only accepts `tar@""^6.1.11""`, so this combination was never released or tested by `pacote`; run your build and tests.
+3. **Option 2:** Force `tar@7.5.18` with an npm `overrides` entry. ⚠️ Risk: `tar-pack@3.4.1` only accepts `tar@""^2.2.1""`, so this combination was never released or tested by `tar-pack`; run your build and tests.
+4. **Option 3:** Force `tar@7.5.18` with an npm `overrides` entry. ⚠️ Risk: `giget@1.2.5` only accepts `tar@""^6.2.1""`, so this combination was never released or tested by `giget`; run your build and tests.
+5. Otherwise wait for a `pacote` release that allows `tar >= 7.5.18`. Upgrading `tar` on its own does not work because `pacote@18.0.6` only accepts `tar@""^6.1.11""`.
+6. Otherwise wait for a `tar-pack` release that allows `tar >= 7.5.18`. Upgrading `tar` on its own does not work because `tar-pack@3.4.1` only accepts `tar@""^2.2.1""`.
+7. Otherwise wait for a `giget` release that allows `tar >= 7.5.18`. Upgrading `tar` on its own does not work because `giget@1.2.5` only accepts `tar@""^6.2.1""`.",
+adv-01-p4,advisory,indirect,"A scanner flagged GHSA-w8wr-v893-vjvp. What does it mean, how severe is it and which version fixes it?",True,1.0,,yes,,[],True,[],advisory,structured,False,,4706,[],"[""GHSA-w8wr-v893-vjvp"", ""MODERATE"", [""tar""], [""7.5.18""]]","[[""GHSA-w8wr-v893-vjvp"", ""MODERATE"", ""npm:tar@2.2.2"", ""7.5.18""], [""GHSA-w8wr-v893-vjvp"", ""MODERATE"", ""npm:tar@6.2.1"", ""7.5.18""]]","**GHSA-w8wr-v893-vjvp is exposed in 3 of the tracked tools** (BASE): @angular/cli@18.2.9, create-react-app@5.0.1, nuxt@3.13.2.
+
+Snapshot: **BASE**
+
+**GHSA-w8wr-v893-vjvp** 🟨 MODERATE · published 2026-07-20
+
+> node-tar: Process crash via PAX numeric path type confusion
+
+**Exposed (3):** `@angular/cli@18.2.9` (BASE), `create-react-app@5.0.1` (BASE), `nuxt@3.13.2` (BASE)
+
+- **@angular/cli@18.2.9** installs `tar@6.2.1` (indirect)
+  - Path: `@angular/cli@18.2.9 → pacote@18.0.6 → tar@6.2.1`
+  - Fixed in **7.5.18** (released 2026-06-27)
+  - **Wait for upstream**: pacote@18.0.6 requires tar@""^6.1.11"", which does not allow 7.5.18. The fix arrives only when pacote (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls tar`
+- **create-react-app@5.0.1** installs `tar@2.2.2` (indirect)
+  - Path: `create-react-app@5.0.1 → tar-pack@3.4.1 → tar@2.2.2`
+  - Fixed in **7.5.18** (released 2026-06-27)
+  - **Wait for upstream**: tar-pack@3.4.1 requires tar@""^2.2.1"", which does not allow 7.5.18. The fix arrives only when tar-pack (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls tar`
+- **nuxt@3.13.2** installs `tar@6.2.1` (indirect)
+  - Path: `nuxt@3.13.2 → c12@1.11.2 → giget@1.2.5 → tar@6.2.1`
+  - Fixed in **7.5.18** (released 2026-06-27)
+  - **Wait for upstream**: giget@1.2.5 requires tar@""^6.2.1"", which does not allow 7.5.18. The fix arrives only when giget (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls tar`
+
+- **Fix:** `tar` fixed in **7.5.18** (released 2026-06-27); affected versions in our data: 2.2.2, 6.2.1
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| BASE | @angular/cli@18.2.9, create-react-app@5.0.1, nuxt@3.13.2 |
+
+</details>
+
+**✅ Action**
+
+1. Confirm the version your project really installs: `npm ls tar` (our data is the typical tree of each tool version, not your lockfile).
+2. **Option 1:** Force `tar@7.5.18` with an npm `overrides` entry. ⚠️ Risk: `pacote@18.0.6` only accepts `tar@""^6.1.11""`, so this combination was never released or tested by `pacote`; run your build and tests.
+3. **Option 2:** Force `tar@7.5.18` with an npm `overrides` entry. ⚠️ Risk: `tar-pack@3.4.1` only accepts `tar@""^2.2.1""`, so this combination was never released or tested by `tar-pack`; run your build and tests.
+4. **Option 3:** Force `tar@7.5.18` with an npm `overrides` entry. ⚠️ Risk: `giget@1.2.5` only accepts `tar@""^6.2.1""`, so this combination was never released or tested by `giget`; run your build and tests.
+5. Otherwise wait for a `pacote` release that allows `tar >= 7.5.18`. Upgrading `tar` on its own does not work because `pacote@18.0.6` only accepts `tar@""^6.1.11""`.
+6. Otherwise wait for a `tar-pack` release that allows `tar >= 7.5.18`. Upgrading `tar` on its own does not work because `tar-pack@3.4.1` only accepts `tar@""^2.2.1""`.
+7. Otherwise wait for a `giget` release that allows `tar >= 7.5.18`. Upgrading `tar` on its own does not work because `giget@1.2.5` only accepts `tar@""^6.2.1""`.",
+adv-02-p1,advisory,casual,tell me about GHSA-83g3-92jg-28cx - how bad is it and what's the fix?,True,1.0,,yes,,[],True,[],advisory,structured,False,,4615,[],"[""GHSA-83g3-92jg-28cx"", ""HIGH"", [""tar""], [""7.5.8""]]","[[""GHSA-83g3-92jg-28cx"", ""HIGH"", ""npm:tar@2.2.2"", ""7.5.8""], [""GHSA-83g3-92jg-28cx"", ""HIGH"", ""npm:tar@6.2.1"", ""7.5.8""]]","**GHSA-83g3-92jg-28cx is exposed in 3 of the tracked tools** (BASE): @angular/cli@18.2.9, create-react-app@5.0.1, nuxt@3.13.2.
+
+Snapshot: **BASE**
+
+**GHSA-83g3-92jg-28cx** 🟧 HIGH · published 2026-02-18
+
+> Arbitrary File Read/Write via Hardlink Target Escape Through Symlink Chain in node-tar Extraction
+
+**Exposed (3):** `@angular/cli@18.2.9` (BASE), `create-react-app@5.0.1` (BASE), `nuxt@3.13.2` (BASE)
+
+- **@angular/cli@18.2.9** installs `tar@6.2.1` (indirect)
+  - Path: `@angular/cli@18.2.9 → pacote@18.0.6 → tar@6.2.1`
+  - Fixed in **7.5.8** (released 2026-02-16)
+  - **Wait for upstream**: pacote@18.0.6 requires tar@""^6.1.11"", which does not allow 7.5.8. The fix arrives only when pacote (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls tar`
+- **create-react-app@5.0.1** installs `tar@2.2.2` (indirect)
+  - Path: `create-react-app@5.0.1 → tar-pack@3.4.1 → tar@2.2.2`
+  - Fixed in **7.5.8** (released 2026-02-16)
+  - **Wait for upstream**: tar-pack@3.4.1 requires tar@""^2.2.1"", which does not allow 7.5.8. The fix arrives only when tar-pack (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls tar`
+- **nuxt@3.13.2** installs `tar@6.2.1` (indirect)
+  - Path: `nuxt@3.13.2 → c12@1.11.2 → giget@1.2.5 → tar@6.2.1`
+  - Fixed in **7.5.8** (released 2026-02-16)
+  - **Wait for upstream**: giget@1.2.5 requires tar@""^6.2.1"", which does not allow 7.5.8. The fix arrives only when giget (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls tar`
+
+- **Fix:** `tar` fixed in **7.5.8** (released 2026-02-16); affected versions in our data: 2.2.2, 6.2.1
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| BASE | @angular/cli@18.2.9, create-react-app@5.0.1, nuxt@3.13.2 |
+
+</details>
+
+**✅ Action**
+
+1. Confirm the version your project really installs: `npm ls tar` (our data is the typical tree of each tool version, not your lockfile).
+2. **Option 1:** Force `tar@7.5.8` with an npm `overrides` entry. ⚠️ Risk: `pacote@18.0.6` only accepts `tar@""^6.1.11""`, so this combination was never released or tested by `pacote`; run your build and tests.
+3. **Option 2:** Force `tar@7.5.8` with an npm `overrides` entry. ⚠️ Risk: `tar-pack@3.4.1` only accepts `tar@""^2.2.1""`, so this combination was never released or tested by `tar-pack`; run your build and tests.
+4. **Option 3:** Force `tar@7.5.8` with an npm `overrides` entry. ⚠️ Risk: `giget@1.2.5` only accepts `tar@""^6.2.1""`, so this combination was never released or tested by `giget`; run your build and tests.
+5. Otherwise wait for a `pacote` release that allows `tar >= 7.5.8`. Upgrading `tar` on its own does not work because `pacote@18.0.6` only accepts `tar@""^6.1.11""`.
+6. Otherwise wait for a `tar-pack` release that allows `tar >= 7.5.8`. Upgrading `tar` on its own does not work because `tar-pack@3.4.1` only accepts `tar@""^2.2.1""`.
+7. Otherwise wait for a `giget` release that allows `tar >= 7.5.8`. Upgrading `tar` on its own does not work because `giget@1.2.5` only accepts `tar@""^6.2.1""`.",
+adv-02-p2,advisory,terse,GHSA-83g3-92jg-28cx severity and fixed version,True,1.0,,yes,,[],True,[],advisory,structured,False,,4684,[],"[""GHSA-83g3-92jg-28cx"", ""HIGH"", [""tar""], [""7.5.8""]]","[[""GHSA-83g3-92jg-28cx"", ""HIGH"", ""npm:tar@2.2.2"", ""7.5.8""], [""GHSA-83g3-92jg-28cx"", ""HIGH"", ""npm:tar@6.2.1"", ""7.5.8""]]","**GHSA-83g3-92jg-28cx is exposed in 3 of the tracked tools** (BASE): @angular/cli@18.2.9, create-react-app@5.0.1, nuxt@3.13.2.
+
+Snapshot: **BASE**
+
+**GHSA-83g3-92jg-28cx** 🟧 HIGH · published 2026-02-18
+
+> Arbitrary File Read/Write via Hardlink Target Escape Through Symlink Chain in node-tar Extraction
+
+**Exposed (3):** `@angular/cli@18.2.9` (BASE), `create-react-app@5.0.1` (BASE), `nuxt@3.13.2` (BASE)
+
+- **@angular/cli@18.2.9** installs `tar@6.2.1` (indirect)
+  - Path: `@angular/cli@18.2.9 → pacote@18.0.6 → tar@6.2.1`
+  - Fixed in **7.5.8** (released 2026-02-16)
+  - **Wait for upstream**: pacote@18.0.6 requires tar@""^6.1.11"", which does not allow 7.5.8. The fix arrives only when pacote (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls tar`
+- **create-react-app@5.0.1** installs `tar@2.2.2` (indirect)
+  - Path: `create-react-app@5.0.1 → tar-pack@3.4.1 → tar@2.2.2`
+  - Fixed in **7.5.8** (released 2026-02-16)
+  - **Wait for upstream**: tar-pack@3.4.1 requires tar@""^2.2.1"", which does not allow 7.5.8. The fix arrives only when tar-pack (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls tar`
+- **nuxt@3.13.2** installs `tar@6.2.1` (indirect)
+  - Path: `nuxt@3.13.2 → c12@1.11.2 → giget@1.2.5 → tar@6.2.1`
+  - Fixed in **7.5.8** (released 2026-02-16)
+  - **Wait for upstream**: giget@1.2.5 requires tar@""^6.2.1"", which does not allow 7.5.8. The fix arrives only when giget (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls tar`
+
+- **Fix:** `tar` fixed in **7.5.8** (released 2026-02-16); affected versions in our data: 2.2.2, 6.2.1
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| BASE | @angular/cli@18.2.9, create-react-app@5.0.1, nuxt@3.13.2 |
+
+</details>
+
+**✅ Action**
+
+1. Confirm the version your project really installs: `npm ls tar` (our data is the typical tree of each tool version, not your lockfile).
+2. **Option 1:** Force `tar@7.5.8` with an npm `overrides` entry. ⚠️ Risk: `pacote@18.0.6` only accepts `tar@""^6.1.11""`, so this combination was never released or tested by `pacote`; run your build and tests.
+3. **Option 2:** Force `tar@7.5.8` with an npm `overrides` entry. ⚠️ Risk: `tar-pack@3.4.1` only accepts `tar@""^2.2.1""`, so this combination was never released or tested by `tar-pack`; run your build and tests.
+4. **Option 3:** Force `tar@7.5.8` with an npm `overrides` entry. ⚠️ Risk: `giget@1.2.5` only accepts `tar@""^6.2.1""`, so this combination was never released or tested by `giget`; run your build and tests.
+5. Otherwise wait for a `pacote` release that allows `tar >= 7.5.8`. Upgrading `tar` on its own does not work because `pacote@18.0.6` only accepts `tar@""^6.1.11""`.
+6. Otherwise wait for a `tar-pack` release that allows `tar >= 7.5.8`. Upgrading `tar` on its own does not work because `tar-pack@3.4.1` only accepts `tar@""^2.2.1""`.
+7. Otherwise wait for a `giget` release that allows `tar >= 7.5.8`. Upgrading `tar` on its own does not work because `giget@1.2.5` only accepts `tar@""^6.2.1""`.",
+adv-02-p3,advisory,casual,Is GHSA-83g3-92jg-28cx serious? What version should I upgrade to?,True,1.0,,yes,,[],True,[],advisory,structured,False,,4695,[],"[""GHSA-83g3-92jg-28cx"", ""HIGH"", [""tar""], [""7.5.8""]]","[[""GHSA-83g3-92jg-28cx"", ""HIGH"", ""npm:tar@2.2.2"", ""7.5.8""], [""GHSA-83g3-92jg-28cx"", ""HIGH"", ""npm:tar@6.2.1"", ""7.5.8""]]","**GHSA-83g3-92jg-28cx is exposed in 3 of the tracked tools** (BASE): @angular/cli@18.2.9, create-react-app@5.0.1, nuxt@3.13.2.
+
+Snapshot: **BASE**
+
+**GHSA-83g3-92jg-28cx** 🟧 HIGH · published 2026-02-18
+
+> Arbitrary File Read/Write via Hardlink Target Escape Through Symlink Chain in node-tar Extraction
+
+**Exposed (3):** `@angular/cli@18.2.9` (BASE), `create-react-app@5.0.1` (BASE), `nuxt@3.13.2` (BASE)
+
+- **@angular/cli@18.2.9** installs `tar@6.2.1` (indirect)
+  - Path: `@angular/cli@18.2.9 → pacote@18.0.6 → tar@6.2.1`
+  - Fixed in **7.5.8** (released 2026-02-16)
+  - **Wait for upstream**: pacote@18.0.6 requires tar@""^6.1.11"", which does not allow 7.5.8. The fix arrives only when pacote (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls tar`
+- **create-react-app@5.0.1** installs `tar@2.2.2` (indirect)
+  - Path: `create-react-app@5.0.1 → tar-pack@3.4.1 → tar@2.2.2`
+  - Fixed in **7.5.8** (released 2026-02-16)
+  - **Wait for upstream**: tar-pack@3.4.1 requires tar@""^2.2.1"", which does not allow 7.5.8. The fix arrives only when tar-pack (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls tar`
+- **nuxt@3.13.2** installs `tar@6.2.1` (indirect)
+  - Path: `nuxt@3.13.2 → c12@1.11.2 → giget@1.2.5 → tar@6.2.1`
+  - Fixed in **7.5.8** (released 2026-02-16)
+  - **Wait for upstream**: giget@1.2.5 requires tar@""^6.2.1"", which does not allow 7.5.8. The fix arrives only when giget (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls tar`
+
+- **Fix:** `tar` fixed in **7.5.8** (released 2026-02-16); affected versions in our data: 2.2.2, 6.2.1
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| BASE | @angular/cli@18.2.9, create-react-app@5.0.1, nuxt@3.13.2 |
+
+</details>
+
+**✅ Action**
+
+1. Confirm the version your project really installs: `npm ls tar` (our data is the typical tree of each tool version, not your lockfile).
+2. **Option 1:** Force `tar@7.5.8` with an npm `overrides` entry. ⚠️ Risk: `pacote@18.0.6` only accepts `tar@""^6.1.11""`, so this combination was never released or tested by `pacote`; run your build and tests.
+3. **Option 2:** Force `tar@7.5.8` with an npm `overrides` entry. ⚠️ Risk: `tar-pack@3.4.1` only accepts `tar@""^2.2.1""`, so this combination was never released or tested by `tar-pack`; run your build and tests.
+4. **Option 3:** Force `tar@7.5.8` with an npm `overrides` entry. ⚠️ Risk: `giget@1.2.5` only accepts `tar@""^6.2.1""`, so this combination was never released or tested by `giget`; run your build and tests.
+5. Otherwise wait for a `pacote` release that allows `tar >= 7.5.8`. Upgrading `tar` on its own does not work because `pacote@18.0.6` only accepts `tar@""^6.1.11""`.
+6. Otherwise wait for a `tar-pack` release that allows `tar >= 7.5.8`. Upgrading `tar` on its own does not work because `tar-pack@3.4.1` only accepts `tar@""^2.2.1""`.
+7. Otherwise wait for a `giget` release that allows `tar >= 7.5.8`. Upgrading `tar` on its own does not work because `giget@1.2.5` only accepts `tar@""^6.2.1""`.",
+adv-02-p4,advisory,indirect,"A scanner flagged GHSA-83g3-92jg-28cx. What does it mean, how severe is it and which version fixes it?",True,1.0,,yes,,[],True,[],advisory,structured,False,,4606,[],"[""GHSA-83g3-92jg-28cx"", ""HIGH"", [""tar""], [""7.5.8""]]","[[""GHSA-83g3-92jg-28cx"", ""HIGH"", ""npm:tar@2.2.2"", ""7.5.8""], [""GHSA-83g3-92jg-28cx"", ""HIGH"", ""npm:tar@6.2.1"", ""7.5.8""]]","**GHSA-83g3-92jg-28cx is exposed in 3 of the tracked tools** (BASE): @angular/cli@18.2.9, create-react-app@5.0.1, nuxt@3.13.2.
+
+Snapshot: **BASE**
+
+**GHSA-83g3-92jg-28cx** 🟧 HIGH · published 2026-02-18
+
+> Arbitrary File Read/Write via Hardlink Target Escape Through Symlink Chain in node-tar Extraction
+
+**Exposed (3):** `@angular/cli@18.2.9` (BASE), `create-react-app@5.0.1` (BASE), `nuxt@3.13.2` (BASE)
+
+- **@angular/cli@18.2.9** installs `tar@6.2.1` (indirect)
+  - Path: `@angular/cli@18.2.9 → pacote@18.0.6 → tar@6.2.1`
+  - Fixed in **7.5.8** (released 2026-02-16)
+  - **Wait for upstream**: pacote@18.0.6 requires tar@""^6.1.11"", which does not allow 7.5.8. The fix arrives only when pacote (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls tar`
+- **create-react-app@5.0.1** installs `tar@2.2.2` (indirect)
+  - Path: `create-react-app@5.0.1 → tar-pack@3.4.1 → tar@2.2.2`
+  - Fixed in **7.5.8** (released 2026-02-16)
+  - **Wait for upstream**: tar-pack@3.4.1 requires tar@""^2.2.1"", which does not allow 7.5.8. The fix arrives only when tar-pack (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls tar`
+- **nuxt@3.13.2** installs `tar@6.2.1` (indirect)
+  - Path: `nuxt@3.13.2 → c12@1.11.2 → giget@1.2.5 → tar@6.2.1`
+  - Fixed in **7.5.8** (released 2026-02-16)
+  - **Wait for upstream**: giget@1.2.5 requires tar@""^6.2.1"", which does not allow 7.5.8. The fix arrives only when giget (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls tar`
+
+- **Fix:** `tar` fixed in **7.5.8** (released 2026-02-16); affected versions in our data: 2.2.2, 6.2.1
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| BASE | @angular/cli@18.2.9, create-react-app@5.0.1, nuxt@3.13.2 |
+
+</details>
+
+**✅ Action**
+
+1. Confirm the version your project really installs: `npm ls tar` (our data is the typical tree of each tool version, not your lockfile).
+2. **Option 1:** Force `tar@7.5.8` with an npm `overrides` entry. ⚠️ Risk: `pacote@18.0.6` only accepts `tar@""^6.1.11""`, so this combination was never released or tested by `pacote`; run your build and tests.
+3. **Option 2:** Force `tar@7.5.8` with an npm `overrides` entry. ⚠️ Risk: `tar-pack@3.4.1` only accepts `tar@""^2.2.1""`, so this combination was never released or tested by `tar-pack`; run your build and tests.
+4. **Option 3:** Force `tar@7.5.8` with an npm `overrides` entry. ⚠️ Risk: `giget@1.2.5` only accepts `tar@""^6.2.1""`, so this combination was never released or tested by `giget`; run your build and tests.
+5. Otherwise wait for a `pacote` release that allows `tar >= 7.5.8`. Upgrading `tar` on its own does not work because `pacote@18.0.6` only accepts `tar@""^6.1.11""`.
+6. Otherwise wait for a `tar-pack` release that allows `tar >= 7.5.8`. Upgrading `tar` on its own does not work because `tar-pack@3.4.1` only accepts `tar@""^2.2.1""`.
+7. Otherwise wait for a `giget` release that allows `tar >= 7.5.8`. Upgrading `tar` on its own does not work because `giget@1.2.5` only accepts `tar@""^6.2.1""`.",
+app-01-p1,app_exposure,casual,Does express 4.21.1 have any known security issues?,True,1.0,yes,yes,True,[],True,[],app,structured,False,,10954,[],"[[""GHSA-27r3-jxmh-p828"", ""GHSA-37ch-88jc-xwx2"", ""GHSA-4mjr-xmp4-gh2g"", ""GHSA-6pq8-jhm2-2vcw"", ""GHSA-6rw7-vpxm-498p"", ""GHSA-q8mj-m7cp-5q26"", ""GHSA-rhx6-c78j-4q9w"", ""GHSA-v422-hmwv-36x6"", ""GHSA-w7fw-mjwx-w883""]]","[[""GHSA-27r3-jxmh-p828"", ""HIGH"", ""npm:body-parser@1.20.3"", ""1.20.9"", ""DIRECT""], [""GHSA-37ch-88jc-xwx2"", ""HIGH"", ""npm:path-to-regexp@0.1.10"", ""0.1.13"", ""DIRECT""], [""GHSA-4mjr-xmp4-gh2g"", ""MODERATE"", ""npm:qs@6.13.0"", ""6.16.0"", ""DIRECT""], [""GHSA-6pq8-jhm2-2vcw"", ""MODERATE"", ""npm:qs@6.13.0"", ""6.16.1"", ""DIRECT""], [""GHSA-6rw7-vpxm-498p"", ""MODERATE"", ""npm:qs@6.13.0"", ""6.14.1"", ""DIRECT""], [""GHSA-q8mj-m7cp-5q26"", ""MODERATE"", ""npm:qs@6.13.0"", ""6.15.2"", ""DIRECT""]]","### express@4.21.1 (snapshot BASE)
+**Yes, express@4.21.1 is affected by 9 active advisories** in its dependency tree (HIGH 3, MODERATE 4, LOW 2).
+
+| Advisory | Severity | Affected version(s) | Summary |
+|---|---|---|---|
+| GHSA-27r3-jxmh-p828 | HIGH | body-parser@1.20.3 | body-parser vulnerable to Denial of Service via trailing bytes after a compressed request  |
+| GHSA-37ch-88jc-xwx2 | HIGH | path-to-regexp@0.1.10 | path-to-regexp vulnerable to Regular Expression Denial of Service via multiple route param |
+| GHSA-rhx6-c78j-4q9w | HIGH | path-to-regexp@0.1.10 | path-to-regexp contains a ReDoS |
+| GHSA-4mjr-xmp4-gh2g | MODERATE | qs@6.13.0 | qs: Denial of Service via Attacker Controlled isBuffer |
+| GHSA-6pq8-jhm2-2vcw | MODERATE | qs@6.13.0 | qs : qs.stringify with arrayFormat 'comma' throws an uncaught TypeError on array elements  |
+| GHSA-6rw7-vpxm-498p | MODERATE | qs@6.13.0 | qs's arrayLimit bypass in its bracket notation allows DoS via memory exhaustion |
+| GHSA-q8mj-m7cp-5q26 | MODERATE | qs@6.13.0 | qs has a remotely triggerable DoS: qs.stringify crashes with TypeError on null/undefined e |
+| GHSA-v422-hmwv-36x6 | LOW | body-parser@1.20.3 | body-parser vulnerable to denial of service when invalid limit value silently disables siz |
+| GHSA-w7fw-mjwx-w883 | LOW | qs@6.13.0 | qs's arrayLimit bypass in comma parsing allows denial of service |
+
+**Most severe, with paths and fixes:**
+
+**GHSA-27r3-jxmh-p828** 🟧 HIGH · published 2026-10-23
+
+> body-parser vulnerable to Denial of Service via trailing bytes after a compressed request body
+
+**Exposed (1):** `express@4.21.1` (BASE)
+
+- **express@4.21.1** installs `body-parser@1.20.3` (direct)
+  - Path: `express@4.21.1 → body-parser@1.20.3`
+  - Fixed in **1.20.9** (released 2026-10-22)
+  - **Wait for upstream**: express@4.21.1 pins body-parser@""1.20.3"", which does not allow 1.20.9. Upgrading body-parser on its own will not work; wait for a express release that depends on body-parser >= 1.20.9, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls body-parser`
+
+- **Fix:** `body-parser` fixed in **1.20.9** (released 2026-10-22); affected versions in our data: 1.20.3
+
+**GHSA-37ch-88jc-xwx2** 🟧 HIGH · published 2026-03-27
+
+> path-to-regexp vulnerable to Regular Expression Denial of Service via multiple route parameters
+
+**Exposed (1):** `express@4.21.1` (BASE)
+
+- **express@4.21.1** installs `path-to-regexp@0.1.10` (direct)
+  - Path: `express@4.21.1 → path-to-regexp@0.1.10`
+  - Fixed in **0.1.13** (released 2026-03-26)
+  - **Wait for upstream**: express@4.21.1 pins path-to-regexp@""0.1.10"", which does not allow 0.1.13. Upgrading path-to-regexp on its own will not work; wait for a express release that depends on path-to-regexp >= 0.1.13, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls path-to-regexp`
+
+- **Fix:** `path-to-regexp` fixed in **0.1.13** (released 2026-03-26); affected versions in our data: 0.1.10
+
+**GHSA-rhx6-c78j-4q9w** 🟧 HIGH · published 2024-12-05
+
+> path-to-regexp contains a ReDoS
+
+**Exposed (1):** `express@4.21.1` (BASE)
+
+- **express@4.21.1** installs `path-to-regexp@0.1.10` (direct)
+  - Path: `express@4.21.1 → path-to-regexp@0.1.10`
+  - Fixed in **0.1.12** (released 2024-12-05)
+  - **Wait for upstream**: express@4.21.1 pins path-to-regexp@""0.1.10"", which does not allow 0.1.12. Upgrading path-to-regexp on its own will not work; wait for a express release that depends on path-to-regexp >= 0.1.12, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls path-to-regexp`
+
+- **Fix:** `path-to-regexp` fixed in **0.1.12** (released 2024-12-05); affected versions in our data: 0.1.10
+
+**GHSA-4mjr-xmp4-gh2g** 🟨 MODERATE · published 2026-09-02
+
+> qs: Denial of Service via Attacker Controlled isBuffer
+
+**Exposed (1):** `express@4.21.1` (BASE)
+
+- **express@4.21.1** installs `qs@6.13.0` (direct)
+  - Path: `express@4.21.1 → qs@6.13.0`
+  - Fixed in **6.16.0** (released 2026-08-29)
+  - **Wait for upstream**: express@4.21.1 pins qs@""6.13.0"", which does not allow 6.16.0. Upgrading qs on its own will not work; wait for a express release that depends on qs >= 6.16.0, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls qs`
+- Also exposed in BASE: cypress@13.15.0
+
+- **Fix:** `qs` fixed in **6.16.0** (released 2026-08-29); affected versions in our data: 6.13.0, 6.14.3
+
+**✅ Action**
+
+1. Confirm what your project really installs: `npm ls body-parser`, `npm ls path-to-regexp`, `npm ls qs`.
+2. GHSA-27r3-jxmh-p828 (`body-parser@1.20.3`): wait for `express` to allow `body-parser >= 1.20.9` (`express@4.21.1` accepts only `""1.20.3""`); an npm `overrides` entry is the stop-gap (⚠️ untested combination).
+3. GHSA-37ch-88jc-xwx2 (`path-to-regexp@0.1.10`): wait for `express` to allow `path-to-regexp >= 0.1.13` (`express@4.21.1` accepts only `""0.1.10""`); an npm `overrides` entry is the stop-gap (⚠️ untested combination).
+4. GHSA-rhx6-c78j-4q9w (`path-to-regexp@0.1.10`): wait for `express` to allow `path-to-regexp >= 0.1.12` (`express@4.21.1` accepts only `""0.1.10""`); an npm `overrides` entry is the stop-gap (⚠️ untested combination).
+5. GHSA-4mjr-xmp4-gh2g (`qs@6.13.0`): wait for `express` to allow `qs >= 6.16.0` (`express@4.21.1` accepts only `""6.13.0""`); an npm `overrides` entry is the stop-gap (⚠️ untested combination).
+
+Covered versions: 4.21.1 (BASE)",
+app-01-p2,app_exposure,terse,express@4.21.1 vulnerabilities,True,1.0,yes,yes,True,[],True,[],app,structured,False,,10900,[],"[[""GHSA-27r3-jxmh-p828"", ""GHSA-37ch-88jc-xwx2"", ""GHSA-4mjr-xmp4-gh2g"", ""GHSA-6pq8-jhm2-2vcw"", ""GHSA-6rw7-vpxm-498p"", ""GHSA-q8mj-m7cp-5q26"", ""GHSA-rhx6-c78j-4q9w"", ""GHSA-v422-hmwv-36x6"", ""GHSA-w7fw-mjwx-w883""]]","[[""GHSA-27r3-jxmh-p828"", ""HIGH"", ""npm:body-parser@1.20.3"", ""1.20.9"", ""DIRECT""], [""GHSA-37ch-88jc-xwx2"", ""HIGH"", ""npm:path-to-regexp@0.1.10"", ""0.1.13"", ""DIRECT""], [""GHSA-4mjr-xmp4-gh2g"", ""MODERATE"", ""npm:qs@6.13.0"", ""6.16.0"", ""DIRECT""], [""GHSA-6pq8-jhm2-2vcw"", ""MODERATE"", ""npm:qs@6.13.0"", ""6.16.1"", ""DIRECT""], [""GHSA-6rw7-vpxm-498p"", ""MODERATE"", ""npm:qs@6.13.0"", ""6.14.1"", ""DIRECT""], [""GHSA-q8mj-m7cp-5q26"", ""MODERATE"", ""npm:qs@6.13.0"", ""6.15.2"", ""DIRECT""]]","### express@4.21.1 (snapshot BASE)
+**Yes, express@4.21.1 is affected by 9 active advisories** in its dependency tree (HIGH 3, MODERATE 4, LOW 2).
+
+| Advisory | Severity | Affected version(s) | Summary |
+|---|---|---|---|
+| GHSA-27r3-jxmh-p828 | HIGH | body-parser@1.20.3 | body-parser vulnerable to Denial of Service via trailing bytes after a compressed request  |
+| GHSA-37ch-88jc-xwx2 | HIGH | path-to-regexp@0.1.10 | path-to-regexp vulnerable to Regular Expression Denial of Service via multiple route param |
+| GHSA-rhx6-c78j-4q9w | HIGH | path-to-regexp@0.1.10 | path-to-regexp contains a ReDoS |
+| GHSA-4mjr-xmp4-gh2g | MODERATE | qs@6.13.0 | qs: Denial of Service via Attacker Controlled isBuffer |
+| GHSA-6pq8-jhm2-2vcw | MODERATE | qs@6.13.0 | qs : qs.stringify with arrayFormat 'comma' throws an uncaught TypeError on array elements  |
+| GHSA-6rw7-vpxm-498p | MODERATE | qs@6.13.0 | qs's arrayLimit bypass in its bracket notation allows DoS via memory exhaustion |
+| GHSA-q8mj-m7cp-5q26 | MODERATE | qs@6.13.0 | qs has a remotely triggerable DoS: qs.stringify crashes with TypeError on null/undefined e |
+| GHSA-v422-hmwv-36x6 | LOW | body-parser@1.20.3 | body-parser vulnerable to denial of service when invalid limit value silently disables siz |
+| GHSA-w7fw-mjwx-w883 | LOW | qs@6.13.0 | qs's arrayLimit bypass in comma parsing allows denial of service |
+
+**Most severe, with paths and fixes:**
+
+**GHSA-27r3-jxmh-p828** 🟧 HIGH · published 2026-10-23
+
+> body-parser vulnerable to Denial of Service via trailing bytes after a compressed request body
+
+**Exposed (1):** `express@4.21.1` (BASE)
+
+- **express@4.21.1** installs `body-parser@1.20.3` (direct)
+  - Path: `express@4.21.1 → body-parser@1.20.3`
+  - Fixed in **1.20.9** (released 2026-10-22)
+  - **Wait for upstream**: express@4.21.1 pins body-parser@""1.20.3"", which does not allow 1.20.9. Upgrading body-parser on its own will not work; wait for a express release that depends on body-parser >= 1.20.9, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls body-parser`
+
+- **Fix:** `body-parser` fixed in **1.20.9** (released 2026-10-22); affected versions in our data: 1.20.3
+
+**GHSA-37ch-88jc-xwx2** 🟧 HIGH · published 2026-03-27
+
+> path-to-regexp vulnerable to Regular Expression Denial of Service via multiple route parameters
+
+**Exposed (1):** `express@4.21.1` (BASE)
+
+- **express@4.21.1** installs `path-to-regexp@0.1.10` (direct)
+  - Path: `express@4.21.1 → path-to-regexp@0.1.10`
+  - Fixed in **0.1.13** (released 2026-03-26)
+  - **Wait for upstream**: express@4.21.1 pins path-to-regexp@""0.1.10"", which does not allow 0.1.13. Upgrading path-to-regexp on its own will not work; wait for a express release that depends on path-to-regexp >= 0.1.13, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls path-to-regexp`
+
+- **Fix:** `path-to-regexp` fixed in **0.1.13** (released 2026-03-26); affected versions in our data: 0.1.10
+
+**GHSA-rhx6-c78j-4q9w** 🟧 HIGH · published 2024-12-05
+
+> path-to-regexp contains a ReDoS
+
+**Exposed (1):** `express@4.21.1` (BASE)
+
+- **express@4.21.1** installs `path-to-regexp@0.1.10` (direct)
+  - Path: `express@4.21.1 → path-to-regexp@0.1.10`
+  - Fixed in **0.1.12** (released 2024-12-05)
+  - **Wait for upstream**: express@4.21.1 pins path-to-regexp@""0.1.10"", which does not allow 0.1.12. Upgrading path-to-regexp on its own will not work; wait for a express release that depends on path-to-regexp >= 0.1.12, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls path-to-regexp`
+
+- **Fix:** `path-to-regexp` fixed in **0.1.12** (released 2024-12-05); affected versions in our data: 0.1.10
+
+**GHSA-4mjr-xmp4-gh2g** 🟨 MODERATE · published 2026-09-02
+
+> qs: Denial of Service via Attacker Controlled isBuffer
+
+**Exposed (1):** `express@4.21.1` (BASE)
+
+- **express@4.21.1** installs `qs@6.13.0` (direct)
+  - Path: `express@4.21.1 → qs@6.13.0`
+  - Fixed in **6.16.0** (released 2026-08-29)
+  - **Wait for upstream**: express@4.21.1 pins qs@""6.13.0"", which does not allow 6.16.0. Upgrading qs on its own will not work; wait for a express release that depends on qs >= 6.16.0, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls qs`
+- Also exposed in BASE: cypress@13.15.0
+
+- **Fix:** `qs` fixed in **6.16.0** (released 2026-08-29); affected versions in our data: 6.13.0, 6.14.3
+
+**✅ Action**
+
+1. Confirm what your project really installs: `npm ls body-parser`, `npm ls path-to-regexp`, `npm ls qs`.
+2. GHSA-27r3-jxmh-p828 (`body-parser@1.20.3`): wait for `express` to allow `body-parser >= 1.20.9` (`express@4.21.1` accepts only `""1.20.3""`); an npm `overrides` entry is the stop-gap (⚠️ untested combination).
+3. GHSA-37ch-88jc-xwx2 (`path-to-regexp@0.1.10`): wait for `express` to allow `path-to-regexp >= 0.1.13` (`express@4.21.1` accepts only `""0.1.10""`); an npm `overrides` entry is the stop-gap (⚠️ untested combination).
+4. GHSA-rhx6-c78j-4q9w (`path-to-regexp@0.1.10`): wait for `express` to allow `path-to-regexp >= 0.1.12` (`express@4.21.1` accepts only `""0.1.10""`); an npm `overrides` entry is the stop-gap (⚠️ untested combination).
+5. GHSA-4mjr-xmp4-gh2g (`qs@6.13.0`): wait for `express` to allow `qs >= 6.16.0` (`express@4.21.1` accepts only `""6.13.0""`); an npm `overrides` entry is the stop-gap (⚠️ untested combination).
+
+Covered versions: 4.21.1 (BASE)",
+app-01-p3,app_exposure,casual,is express v4.21.1 safe to use?,True,1.0,yes,yes,True,[],True,[],app,structured,False,,10968,[],"[[""GHSA-27r3-jxmh-p828"", ""GHSA-37ch-88jc-xwx2"", ""GHSA-4mjr-xmp4-gh2g"", ""GHSA-6pq8-jhm2-2vcw"", ""GHSA-6rw7-vpxm-498p"", ""GHSA-q8mj-m7cp-5q26"", ""GHSA-rhx6-c78j-4q9w"", ""GHSA-v422-hmwv-36x6"", ""GHSA-w7fw-mjwx-w883""]]","[[""GHSA-27r3-jxmh-p828"", ""HIGH"", ""npm:body-parser@1.20.3"", ""1.20.9"", ""DIRECT""], [""GHSA-37ch-88jc-xwx2"", ""HIGH"", ""npm:path-to-regexp@0.1.10"", ""0.1.13"", ""DIRECT""], [""GHSA-4mjr-xmp4-gh2g"", ""MODERATE"", ""npm:qs@6.13.0"", ""6.16.0"", ""DIRECT""], [""GHSA-6pq8-jhm2-2vcw"", ""MODERATE"", ""npm:qs@6.13.0"", ""6.16.1"", ""DIRECT""], [""GHSA-6rw7-vpxm-498p"", ""MODERATE"", ""npm:qs@6.13.0"", ""6.14.1"", ""DIRECT""], [""GHSA-q8mj-m7cp-5q26"", ""MODERATE"", ""npm:qs@6.13.0"", ""6.15.2"", ""DIRECT""]]","### express@4.21.1 (snapshot BASE)
+**Yes, express@4.21.1 is affected by 9 active advisories** in its dependency tree (HIGH 3, MODERATE 4, LOW 2).
+
+| Advisory | Severity | Affected version(s) | Summary |
+|---|---|---|---|
+| GHSA-27r3-jxmh-p828 | HIGH | body-parser@1.20.3 | body-parser vulnerable to Denial of Service via trailing bytes after a compressed request  |
+| GHSA-37ch-88jc-xwx2 | HIGH | path-to-regexp@0.1.10 | path-to-regexp vulnerable to Regular Expression Denial of Service via multiple route param |
+| GHSA-rhx6-c78j-4q9w | HIGH | path-to-regexp@0.1.10 | path-to-regexp contains a ReDoS |
+| GHSA-4mjr-xmp4-gh2g | MODERATE | qs@6.13.0 | qs: Denial of Service via Attacker Controlled isBuffer |
+| GHSA-6pq8-jhm2-2vcw | MODERATE | qs@6.13.0 | qs : qs.stringify with arrayFormat 'comma' throws an uncaught TypeError on array elements  |
+| GHSA-6rw7-vpxm-498p | MODERATE | qs@6.13.0 | qs's arrayLimit bypass in its bracket notation allows DoS via memory exhaustion |
+| GHSA-q8mj-m7cp-5q26 | MODERATE | qs@6.13.0 | qs has a remotely triggerable DoS: qs.stringify crashes with TypeError on null/undefined e |
+| GHSA-v422-hmwv-36x6 | LOW | body-parser@1.20.3 | body-parser vulnerable to denial of service when invalid limit value silently disables siz |
+| GHSA-w7fw-mjwx-w883 | LOW | qs@6.13.0 | qs's arrayLimit bypass in comma parsing allows denial of service |
+
+**Most severe, with paths and fixes:**
+
+**GHSA-27r3-jxmh-p828** 🟧 HIGH · published 2026-10-23
+
+> body-parser vulnerable to Denial of Service via trailing bytes after a compressed request body
+
+**Exposed (1):** `express@4.21.1` (BASE)
+
+- **express@4.21.1** installs `body-parser@1.20.3` (direct)
+  - Path: `express@4.21.1 → body-parser@1.20.3`
+  - Fixed in **1.20.9** (released 2026-10-22)
+  - **Wait for upstream**: express@4.21.1 pins body-parser@""1.20.3"", which does not allow 1.20.9. Upgrading body-parser on its own will not work; wait for a express release that depends on body-parser >= 1.20.9, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls body-parser`
+
+- **Fix:** `body-parser` fixed in **1.20.9** (released 2026-10-22); affected versions in our data: 1.20.3
+
+**GHSA-37ch-88jc-xwx2** 🟧 HIGH · published 2026-03-27
+
+> path-to-regexp vulnerable to Regular Expression Denial of Service via multiple route parameters
+
+**Exposed (1):** `express@4.21.1` (BASE)
+
+- **express@4.21.1** installs `path-to-regexp@0.1.10` (direct)
+  - Path: `express@4.21.1 → path-to-regexp@0.1.10`
+  - Fixed in **0.1.13** (released 2026-03-26)
+  - **Wait for upstream**: express@4.21.1 pins path-to-regexp@""0.1.10"", which does not allow 0.1.13. Upgrading path-to-regexp on its own will not work; wait for a express release that depends on path-to-regexp >= 0.1.13, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls path-to-regexp`
+
+- **Fix:** `path-to-regexp` fixed in **0.1.13** (released 2026-03-26); affected versions in our data: 0.1.10
+
+**GHSA-rhx6-c78j-4q9w** 🟧 HIGH · published 2024-12-05
+
+> path-to-regexp contains a ReDoS
+
+**Exposed (1):** `express@4.21.1` (BASE)
+
+- **express@4.21.1** installs `path-to-regexp@0.1.10` (direct)
+  - Path: `express@4.21.1 → path-to-regexp@0.1.10`
+  - Fixed in **0.1.12** (released 2024-12-05)
+  - **Wait for upstream**: express@4.21.1 pins path-to-regexp@""0.1.10"", which does not allow 0.1.12. Upgrading path-to-regexp on its own will not work; wait for a express release that depends on path-to-regexp >= 0.1.12, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls path-to-regexp`
+
+- **Fix:** `path-to-regexp` fixed in **0.1.12** (released 2024-12-05); affected versions in our data: 0.1.10
+
+**GHSA-4mjr-xmp4-gh2g** 🟨 MODERATE · published 2026-09-02
+
+> qs: Denial of Service via Attacker Controlled isBuffer
+
+**Exposed (1):** `express@4.21.1` (BASE)
+
+- **express@4.21.1** installs `qs@6.13.0` (direct)
+  - Path: `express@4.21.1 → qs@6.13.0`
+  - Fixed in **6.16.0** (released 2026-08-29)
+  - **Wait for upstream**: express@4.21.1 pins qs@""6.13.0"", which does not allow 6.16.0. Upgrading qs on its own will not work; wait for a express release that depends on qs >= 6.16.0, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls qs`
+- Also exposed in BASE: cypress@13.15.0
+
+- **Fix:** `qs` fixed in **6.16.0** (released 2026-08-29); affected versions in our data: 6.13.0, 6.14.3
+
+**✅ Action**
+
+1. Confirm what your project really installs: `npm ls body-parser`, `npm ls path-to-regexp`, `npm ls qs`.
+2. GHSA-27r3-jxmh-p828 (`body-parser@1.20.3`): wait for `express` to allow `body-parser >= 1.20.9` (`express@4.21.1` accepts only `""1.20.3""`); an npm `overrides` entry is the stop-gap (⚠️ untested combination).
+3. GHSA-37ch-88jc-xwx2 (`path-to-regexp@0.1.10`): wait for `express` to allow `path-to-regexp >= 0.1.13` (`express@4.21.1` accepts only `""0.1.10""`); an npm `overrides` entry is the stop-gap (⚠️ untested combination).
+4. GHSA-rhx6-c78j-4q9w (`path-to-regexp@0.1.10`): wait for `express` to allow `path-to-regexp >= 0.1.12` (`express@4.21.1` accepts only `""0.1.10""`); an npm `overrides` entry is the stop-gap (⚠️ untested combination).
+5. GHSA-4mjr-xmp4-gh2g (`qs@6.13.0`): wait for `express` to allow `qs >= 6.16.0` (`express@4.21.1` accepts only `""6.13.0""`); an npm `overrides` entry is the stop-gap (⚠️ untested combination).
+
+Covered versions: 4.21.1 (BASE)",
+app-01-p4,app_exposure,indirect,Our team is still on express 4.21.1. Should we be worried about any advisories?,True,1.0,yes,yes,True,[],True,[],app,structured,False,,10929,[],"[[""GHSA-27r3-jxmh-p828"", ""GHSA-37ch-88jc-xwx2"", ""GHSA-4mjr-xmp4-gh2g"", ""GHSA-6pq8-jhm2-2vcw"", ""GHSA-6rw7-vpxm-498p"", ""GHSA-q8mj-m7cp-5q26"", ""GHSA-rhx6-c78j-4q9w"", ""GHSA-v422-hmwv-36x6"", ""GHSA-w7fw-mjwx-w883""]]","[[""GHSA-27r3-jxmh-p828"", ""HIGH"", ""npm:body-parser@1.20.3"", ""1.20.9"", ""DIRECT""], [""GHSA-37ch-88jc-xwx2"", ""HIGH"", ""npm:path-to-regexp@0.1.10"", ""0.1.13"", ""DIRECT""], [""GHSA-4mjr-xmp4-gh2g"", ""MODERATE"", ""npm:qs@6.13.0"", ""6.16.0"", ""DIRECT""], [""GHSA-6pq8-jhm2-2vcw"", ""MODERATE"", ""npm:qs@6.13.0"", ""6.16.1"", ""DIRECT""], [""GHSA-6rw7-vpxm-498p"", ""MODERATE"", ""npm:qs@6.13.0"", ""6.14.1"", ""DIRECT""], [""GHSA-q8mj-m7cp-5q26"", ""MODERATE"", ""npm:qs@6.13.0"", ""6.15.2"", ""DIRECT""]]","### express@4.21.1 (snapshot BASE)
+**Yes, express@4.21.1 is affected by 9 active advisories** in its dependency tree (HIGH 3, MODERATE 4, LOW 2).
+
+| Advisory | Severity | Affected version(s) | Summary |
+|---|---|---|---|
+| GHSA-27r3-jxmh-p828 | HIGH | body-parser@1.20.3 | body-parser vulnerable to Denial of Service via trailing bytes after a compressed request  |
+| GHSA-37ch-88jc-xwx2 | HIGH | path-to-regexp@0.1.10 | path-to-regexp vulnerable to Regular Expression Denial of Service via multiple route param |
+| GHSA-rhx6-c78j-4q9w | HIGH | path-to-regexp@0.1.10 | path-to-regexp contains a ReDoS |
+| GHSA-4mjr-xmp4-gh2g | MODERATE | qs@6.13.0 | qs: Denial of Service via Attacker Controlled isBuffer |
+| GHSA-6pq8-jhm2-2vcw | MODERATE | qs@6.13.0 | qs : qs.stringify with arrayFormat 'comma' throws an uncaught TypeError on array elements  |
+| GHSA-6rw7-vpxm-498p | MODERATE | qs@6.13.0 | qs's arrayLimit bypass in its bracket notation allows DoS via memory exhaustion |
+| GHSA-q8mj-m7cp-5q26 | MODERATE | qs@6.13.0 | qs has a remotely triggerable DoS: qs.stringify crashes with TypeError on null/undefined e |
+| GHSA-v422-hmwv-36x6 | LOW | body-parser@1.20.3 | body-parser vulnerable to denial of service when invalid limit value silently disables siz |
+| GHSA-w7fw-mjwx-w883 | LOW | qs@6.13.0 | qs's arrayLimit bypass in comma parsing allows denial of service |
+
+**Most severe, with paths and fixes:**
+
+**GHSA-27r3-jxmh-p828** 🟧 HIGH · published 2026-10-23
+
+> body-parser vulnerable to Denial of Service via trailing bytes after a compressed request body
+
+**Exposed (1):** `express@4.21.1` (BASE)
+
+- **express@4.21.1** installs `body-parser@1.20.3` (direct)
+  - Path: `express@4.21.1 → body-parser@1.20.3`
+  - Fixed in **1.20.9** (released 2026-10-22)
+  - **Wait for upstream**: express@4.21.1 pins body-parser@""1.20.3"", which does not allow 1.20.9. Upgrading body-parser on its own will not work; wait for a express release that depends on body-parser >= 1.20.9, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls body-parser`
+
+- **Fix:** `body-parser` fixed in **1.20.9** (released 2026-10-22); affected versions in our data: 1.20.3
+
+**GHSA-37ch-88jc-xwx2** 🟧 HIGH · published 2026-03-27
+
+> path-to-regexp vulnerable to Regular Expression Denial of Service via multiple route parameters
+
+**Exposed (1):** `express@4.21.1` (BASE)
+
+- **express@4.21.1** installs `path-to-regexp@0.1.10` (direct)
+  - Path: `express@4.21.1 → path-to-regexp@0.1.10`
+  - Fixed in **0.1.13** (released 2026-03-26)
+  - **Wait for upstream**: express@4.21.1 pins path-to-regexp@""0.1.10"", which does not allow 0.1.13. Upgrading path-to-regexp on its own will not work; wait for a express release that depends on path-to-regexp >= 0.1.13, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls path-to-regexp`
+
+- **Fix:** `path-to-regexp` fixed in **0.1.13** (released 2026-03-26); affected versions in our data: 0.1.10
+
+**GHSA-rhx6-c78j-4q9w** 🟧 HIGH · published 2024-12-05
+
+> path-to-regexp contains a ReDoS
+
+**Exposed (1):** `express@4.21.1` (BASE)
+
+- **express@4.21.1** installs `path-to-regexp@0.1.10` (direct)
+  - Path: `express@4.21.1 → path-to-regexp@0.1.10`
+  - Fixed in **0.1.12** (released 2024-12-05)
+  - **Wait for upstream**: express@4.21.1 pins path-to-regexp@""0.1.10"", which does not allow 0.1.12. Upgrading path-to-regexp on its own will not work; wait for a express release that depends on path-to-regexp >= 0.1.12, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls path-to-regexp`
+
+- **Fix:** `path-to-regexp` fixed in **0.1.12** (released 2024-12-05); affected versions in our data: 0.1.10
+
+**GHSA-4mjr-xmp4-gh2g** 🟨 MODERATE · published 2026-09-02
+
+> qs: Denial of Service via Attacker Controlled isBuffer
+
+**Exposed (1):** `express@4.21.1` (BASE)
+
+- **express@4.21.1** installs `qs@6.13.0` (direct)
+  - Path: `express@4.21.1 → qs@6.13.0`
+  - Fixed in **6.16.0** (released 2026-08-29)
+  - **Wait for upstream**: express@4.21.1 pins qs@""6.13.0"", which does not allow 6.16.0. Upgrading qs on its own will not work; wait for a express release that depends on qs >= 6.16.0, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls qs`
+- Also exposed in BASE: cypress@13.15.0
+
+- **Fix:** `qs` fixed in **6.16.0** (released 2026-08-29); affected versions in our data: 6.13.0, 6.14.3
+
+**✅ Action**
+
+1. Confirm what your project really installs: `npm ls body-parser`, `npm ls path-to-regexp`, `npm ls qs`.
+2. GHSA-27r3-jxmh-p828 (`body-parser@1.20.3`): wait for `express` to allow `body-parser >= 1.20.9` (`express@4.21.1` accepts only `""1.20.3""`); an npm `overrides` entry is the stop-gap (⚠️ untested combination).
+3. GHSA-37ch-88jc-xwx2 (`path-to-regexp@0.1.10`): wait for `express` to allow `path-to-regexp >= 0.1.13` (`express@4.21.1` accepts only `""0.1.10""`); an npm `overrides` entry is the stop-gap (⚠️ untested combination).
+4. GHSA-rhx6-c78j-4q9w (`path-to-regexp@0.1.10`): wait for `express` to allow `path-to-regexp >= 0.1.12` (`express@4.21.1` accepts only `""0.1.10""`); an npm `overrides` entry is the stop-gap (⚠️ untested combination).
+5. GHSA-4mjr-xmp4-gh2g (`qs@6.13.0`): wait for `express` to allow `qs >= 6.16.0` (`express@4.21.1` accepts only `""6.13.0""`); an npm `overrides` entry is the stop-gap (⚠️ untested combination).
+
+Covered versions: 4.21.1 (BASE)",
+app-02-p1,app_exposure,casual,Does rollup 4.24.0 have any known security issues?,True,1.0,yes,yes,True,[],True,[],app,structured,False,,1458,[],"[[""GHSA-mw96-cpmx-2vgc""]]","[[""GHSA-mw96-cpmx-2vgc"", ""HIGH"", ""npm:rollup@4.24.0"", ""4.59.0"", ""SELF""]]","### rollup@4.24.0 (snapshot BASE)
+**Yes, rollup@4.24.0 is affected by 1 active advisories** in its dependency tree (HIGH 1).
+
+| Advisory | Severity | Affected version(s) | Summary |
+|---|---|---|---|
+| GHSA-mw96-cpmx-2vgc | HIGH | rollup@4.24.0 | Rollup 4 has Arbitrary File Write via Path Traversal |
+
+**Most severe, with paths and fixes:**
+
+**GHSA-mw96-cpmx-2vgc** 🟧 HIGH · published 2026-02-25
+
+> Rollup 4 has Arbitrary File Write via Path Traversal
+
+**Exposed (1):** `rollup@4.24.0` (BASE)
+
+- **rollup@4.24.0** installs `rollup@4.24.0` (self)
+  - Path: `rollup@4.24.0`
+  - Fixed in **4.59.0** (released 2026-02-22)
+  - **Upgrade ourselves**: The application itself is affected; upgrade rollup to 4.59.0 or later.
+  - Confirm on your side: `npm ls rollup`
+
+- **Fix:** `rollup` fixed in **4.59.0** (released 2026-02-22); affected versions in our data: 4.24.0
+
+**✅ Action**
+
+1. Confirm what your project really installs: `npm ls rollup`.
+2. GHSA-mw96-cpmx-2vgc (`rollup@4.24.0`): upgrade `rollup` to 4.59.0 or later.
+
+Covered versions: 4.24.0 (BASE)",
+app-02-p2,app_exposure,terse,rollup@4.24.0 vulnerabilities,True,1.0,yes,yes,True,[],True,[],app,structured,False,,1445,[],"[[""GHSA-mw96-cpmx-2vgc""]]","[[""GHSA-mw96-cpmx-2vgc"", ""HIGH"", ""npm:rollup@4.24.0"", ""4.59.0"", ""SELF""]]","### rollup@4.24.0 (snapshot BASE)
+**Yes, rollup@4.24.0 is affected by 1 active advisories** in its dependency tree (HIGH 1).
+
+| Advisory | Severity | Affected version(s) | Summary |
+|---|---|---|---|
+| GHSA-mw96-cpmx-2vgc | HIGH | rollup@4.24.0 | Rollup 4 has Arbitrary File Write via Path Traversal |
+
+**Most severe, with paths and fixes:**
+
+**GHSA-mw96-cpmx-2vgc** 🟧 HIGH · published 2026-02-25
+
+> Rollup 4 has Arbitrary File Write via Path Traversal
+
+**Exposed (1):** `rollup@4.24.0` (BASE)
+
+- **rollup@4.24.0** installs `rollup@4.24.0` (self)
+  - Path: `rollup@4.24.0`
+  - Fixed in **4.59.0** (released 2026-02-22)
+  - **Upgrade ourselves**: The application itself is affected; upgrade rollup to 4.59.0 or later.
+  - Confirm on your side: `npm ls rollup`
+
+- **Fix:** `rollup` fixed in **4.59.0** (released 2026-02-22); affected versions in our data: 4.24.0
+
+**✅ Action**
+
+1. Confirm what your project really installs: `npm ls rollup`.
+2. GHSA-mw96-cpmx-2vgc (`rollup@4.24.0`): upgrade `rollup` to 4.59.0 or later.
+
+Covered versions: 4.24.0 (BASE)",
+app-02-p3,app_exposure,casual,is rollup v4.24.0 safe to use?,True,1.0,yes,yes,True,[],True,[],app,structured,False,,1439,[],"[[""GHSA-mw96-cpmx-2vgc""]]","[[""GHSA-mw96-cpmx-2vgc"", ""HIGH"", ""npm:rollup@4.24.0"", ""4.59.0"", ""SELF""]]","### rollup@4.24.0 (snapshot BASE)
+**Yes, rollup@4.24.0 is affected by 1 active advisories** in its dependency tree (HIGH 1).
+
+| Advisory | Severity | Affected version(s) | Summary |
+|---|---|---|---|
+| GHSA-mw96-cpmx-2vgc | HIGH | rollup@4.24.0 | Rollup 4 has Arbitrary File Write via Path Traversal |
+
+**Most severe, with paths and fixes:**
+
+**GHSA-mw96-cpmx-2vgc** 🟧 HIGH · published 2026-02-25
+
+> Rollup 4 has Arbitrary File Write via Path Traversal
+
+**Exposed (1):** `rollup@4.24.0` (BASE)
+
+- **rollup@4.24.0** installs `rollup@4.24.0` (self)
+  - Path: `rollup@4.24.0`
+  - Fixed in **4.59.0** (released 2026-02-22)
+  - **Upgrade ourselves**: The application itself is affected; upgrade rollup to 4.59.0 or later.
+  - Confirm on your side: `npm ls rollup`
+
+- **Fix:** `rollup` fixed in **4.59.0** (released 2026-02-22); affected versions in our data: 4.24.0
+
+**✅ Action**
+
+1. Confirm what your project really installs: `npm ls rollup`.
+2. GHSA-mw96-cpmx-2vgc (`rollup@4.24.0`): upgrade `rollup` to 4.59.0 or later.
+
+Covered versions: 4.24.0 (BASE)",
+app-02-p4,app_exposure,indirect,Our team is still on rollup 4.24.0. Should we be worried about any advisories?,True,1.0,yes,yes,True,[],True,[],app,structured,False,,1447,[],"[[""GHSA-mw96-cpmx-2vgc""]]","[[""GHSA-mw96-cpmx-2vgc"", ""HIGH"", ""npm:rollup@4.24.0"", ""4.59.0"", ""SELF""]]","### rollup@4.24.0 (snapshot BASE)
+**Yes, rollup@4.24.0 is affected by 1 active advisories** in its dependency tree (HIGH 1).
+
+| Advisory | Severity | Affected version(s) | Summary |
+|---|---|---|---|
+| GHSA-mw96-cpmx-2vgc | HIGH | rollup@4.24.0 | Rollup 4 has Arbitrary File Write via Path Traversal |
+
+**Most severe, with paths and fixes:**
+
+**GHSA-mw96-cpmx-2vgc** 🟧 HIGH · published 2026-02-25
+
+> Rollup 4 has Arbitrary File Write via Path Traversal
+
+**Exposed (1):** `rollup@4.24.0` (BASE)
+
+- **rollup@4.24.0** installs `rollup@4.24.0` (self)
+  - Path: `rollup@4.24.0`
+  - Fixed in **4.59.0** (released 2026-02-22)
+  - **Upgrade ourselves**: The application itself is affected; upgrade rollup to 4.59.0 or later.
+  - Confirm on your side: `npm ls rollup`
+
+- **Fix:** `rollup` fixed in **4.59.0** (released 2026-02-22); affected versions in our data: 4.24.0
+
+**✅ Action**
+
+1. Confirm what your project really installs: `npm ls rollup`.
+2. GHSA-mw96-cpmx-2vgc (`rollup@4.24.0`): upgrade `rollup` to 4.59.0 or later.
+
+Covered versions: 4.24.0 (BASE)",
+aff-01-p1,affects_me,casual,We're on express 4.21.1. Are we hit by GHSA-rhx6-c78j-4q9w?,True,1.0,yes,yes,True,[],True,[],advisory,structured,False,,1359,[],"[[""path-to-regexp@0.1.10""], [""0.1.12""]]","[[""GHSA-rhx6-c78j-4q9w"", ""HIGH"", ""npm:path-to-regexp@0.1.10"", ""0.1.12"", ""DIRECT""]]","**Yes, GHSA-rhx6-c78j-4q9w affects express@4.21.1**: its dependency tree installs `path-to-regexp@0.1.10` (direct), which is in the affected range.
+
+Snapshot: **BASE**
+
+**GHSA-rhx6-c78j-4q9w** 🟧 HIGH · published 2024-12-05
+
+> path-to-regexp contains a ReDoS
+
+**Exposed (1):** `express@4.21.1` (BASE)
+
+- **express@4.21.1** installs `path-to-regexp@0.1.10` (direct)
+  - Path: `express@4.21.1 → path-to-regexp@0.1.10`
+  - Fixed in **0.1.12** (released 2024-12-05)
+  - **Wait for upstream**: express@4.21.1 pins path-to-regexp@""0.1.10"", which does not allow 0.1.12. Upgrading path-to-regexp on its own will not work; wait for a express release that depends on path-to-regexp >= 0.1.12, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls path-to-regexp`
+
+- **Fix:** `path-to-regexp` fixed in **0.1.12** (released 2024-12-05); affected versions in our data: 0.1.10
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| BASE | express@4.21.1 |
+
+</details>
+
+**✅ Action**
+
+1. Confirm the version your project really installs: `npm ls path-to-regexp` (our data is the typical tree of each tool version, not your lockfile).
+2. Force `path-to-regexp@0.1.12` with an npm `overrides` entry. ⚠️ Risk: `express@4.21.1` only accepts `path-to-regexp@""0.1.10""`, so this combination was never released or tested by `express`; run your build and tests.
+3. Otherwise wait for a `express` release that allows `path-to-regexp >= 0.1.12`. Upgrading `path-to-regexp` on its own does not work because `express@4.21.1` only accepts `path-to-regexp@""0.1.10""`.",
+aff-01-p2,affects_me,terse,GHSA-rhx6-c78j-4q9w impact on express@4.21.1?,True,1.0,yes,yes,True,[],True,[],advisory,structured,False,,1359,[],"[[""path-to-regexp@0.1.10""], [""0.1.12""]]","[[""GHSA-rhx6-c78j-4q9w"", ""HIGH"", ""npm:path-to-regexp@0.1.10"", ""0.1.12"", ""DIRECT""]]","**Yes, GHSA-rhx6-c78j-4q9w affects express@4.21.1**: its dependency tree installs `path-to-regexp@0.1.10` (direct), which is in the affected range.
+
+Snapshot: **BASE**
+
+**GHSA-rhx6-c78j-4q9w** 🟧 HIGH · published 2024-12-05
+
+> path-to-regexp contains a ReDoS
+
+**Exposed (1):** `express@4.21.1` (BASE)
+
+- **express@4.21.1** installs `path-to-regexp@0.1.10` (direct)
+  - Path: `express@4.21.1 → path-to-regexp@0.1.10`
+  - Fixed in **0.1.12** (released 2024-12-05)
+  - **Wait for upstream**: express@4.21.1 pins path-to-regexp@""0.1.10"", which does not allow 0.1.12. Upgrading path-to-regexp on its own will not work; wait for a express release that depends on path-to-regexp >= 0.1.12, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls path-to-regexp`
+
+- **Fix:** `path-to-regexp` fixed in **0.1.12** (released 2024-12-05); affected versions in our data: 0.1.10
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| BASE | express@4.21.1 |
+
+</details>
+
+**✅ Action**
+
+1. Confirm the version your project really installs: `npm ls path-to-regexp` (our data is the typical tree of each tool version, not your lockfile).
+2. Force `path-to-regexp@0.1.12` with an npm `overrides` entry. ⚠️ Risk: `express@4.21.1` only accepts `path-to-regexp@""0.1.10""`, so this combination was never released or tested by `express`; run your build and tests.
+3. Otherwise wait for a `express` release that allows `path-to-regexp >= 0.1.12`. Upgrading `path-to-regexp` on its own does not work because `express@4.21.1` only accepts `path-to-regexp@""0.1.10""`.",
+aff-01-p3,affects_me,indirect,Security asked whether GHSA-rhx6-c78j-4q9w matters for a project built on express 4.21.1. Does it?,True,1.0,yes,yes,True,[],True,[],advisory,structured,False,,1395,[],"[[""path-to-regexp@0.1.10""], [""0.1.12""]]","[[""GHSA-rhx6-c78j-4q9w"", ""HIGH"", ""npm:path-to-regexp@0.1.10"", ""0.1.12"", ""DIRECT""]]","**Yes, GHSA-rhx6-c78j-4q9w affects express@4.21.1**: its dependency tree installs `path-to-regexp@0.1.10` (direct), which is in the affected range.
+
+Snapshot: **BASE**
+
+**GHSA-rhx6-c78j-4q9w** 🟧 HIGH · published 2024-12-05
+
+> path-to-regexp contains a ReDoS
+
+**Exposed (1):** `express@4.21.1` (BASE)
+
+- **express@4.21.1** installs `path-to-regexp@0.1.10` (direct)
+  - Path: `express@4.21.1 → path-to-regexp@0.1.10`
+  - Fixed in **0.1.12** (released 2024-12-05)
+  - **Wait for upstream**: express@4.21.1 pins path-to-regexp@""0.1.10"", which does not allow 0.1.12. Upgrading path-to-regexp on its own will not work; wait for a express release that depends on path-to-regexp >= 0.1.12, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls path-to-regexp`
+
+- **Fix:** `path-to-regexp` fixed in **0.1.12** (released 2024-12-05); affected versions in our data: 0.1.10
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| BASE | express@4.21.1 |
+
+</details>
+
+**✅ Action**
+
+1. Confirm the version your project really installs: `npm ls path-to-regexp` (our data is the typical tree of each tool version, not your lockfile).
+2. Force `path-to-regexp@0.1.12` with an npm `overrides` entry. ⚠️ Risk: `express@4.21.1` only accepts `path-to-regexp@""0.1.10""`, so this combination was never released or tested by `express`; run your build and tests.
+3. Otherwise wait for a `express` release that allows `path-to-regexp >= 0.1.12`. Upgrading `path-to-regexp` on its own does not work because `express@4.21.1` only accepts `path-to-regexp@""0.1.10""`.",
+aff-02-p1,affects_me,casual,We're on rollup 4.24.0. Are we hit by GHSA-mw96-cpmx-2vgc?,True,1.0,yes,yes,True,[],True,[],advisory,structured,False,,1095,[],"[[""rollup@4.24.0""], [""4.59.0""]]","[[""GHSA-mw96-cpmx-2vgc"", ""HIGH"", ""npm:rollup@4.24.0"", ""4.59.0"", ""SELF""]]","**Yes, GHSA-mw96-cpmx-2vgc affects rollup@4.24.0**: its dependency tree installs `rollup@4.24.0` (self), which is in the affected range.
+
+Snapshot: **BASE**
+
+**GHSA-mw96-cpmx-2vgc** 🟧 HIGH · published 2026-02-25
+
+> Rollup 4 has Arbitrary File Write via Path Traversal
+
+**Exposed (1):** `rollup@4.24.0` (BASE)
+
+- **rollup@4.24.0** installs `rollup@4.24.0` (self)
+  - Path: `rollup@4.24.0`
+  - Fixed in **4.59.0** (released 2026-02-22)
+  - **Upgrade ourselves**: The application itself is affected; upgrade rollup to 4.59.0 or later.
+  - Confirm on your side: `npm ls rollup`
+
+- **Fix:** `rollup` fixed in **4.59.0** (released 2026-02-22); affected versions in our data: 4.24.0
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| BASE | rollup@4.24.0 |
+
+</details>
+
+**✅ Action**
+
+1. Confirm the version your project really installs: `npm ls rollup` (our data is the typical tree of each tool version, not your lockfile).
+2. Upgrade `rollup` to **4.59.0** or later. Risk: low, same major version; still run your tests.",
+aff-02-p2,affects_me,terse,GHSA-mw96-cpmx-2vgc impact on rollup@4.24.0?,True,1.0,yes,yes,True,[],True,[],advisory,structured,False,,1129,[],"[[""rollup@4.24.0""], [""4.59.0""]]","[[""GHSA-mw96-cpmx-2vgc"", ""HIGH"", ""npm:rollup@4.24.0"", ""4.59.0"", ""SELF""]]","**Yes, GHSA-mw96-cpmx-2vgc affects rollup@4.24.0**: its dependency tree installs `rollup@4.24.0` (self), which is in the affected range.
+
+Snapshot: **BASE**
+
+**GHSA-mw96-cpmx-2vgc** 🟧 HIGH · published 2026-02-25
+
+> Rollup 4 has Arbitrary File Write via Path Traversal
+
+**Exposed (1):** `rollup@4.24.0` (BASE)
+
+- **rollup@4.24.0** installs `rollup@4.24.0` (self)
+  - Path: `rollup@4.24.0`
+  - Fixed in **4.59.0** (released 2026-02-22)
+  - **Upgrade ourselves**: The application itself is affected; upgrade rollup to 4.59.0 or later.
+  - Confirm on your side: `npm ls rollup`
+
+- **Fix:** `rollup` fixed in **4.59.0** (released 2026-02-22); affected versions in our data: 4.24.0
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| BASE | rollup@4.24.0 |
+
+</details>
+
+**✅ Action**
+
+1. Confirm the version your project really installs: `npm ls rollup` (our data is the typical tree of each tool version, not your lockfile).
+2. Upgrade `rollup` to **4.59.0** or later. Risk: low, same major version; still run your tests.",
+aff-02-p3,affects_me,indirect,Security asked whether GHSA-mw96-cpmx-2vgc matters for a project built on rollup 4.24.0. Does it?,True,1.0,yes,yes,True,[],True,[],advisory,structured,False,,1100,[],"[[""rollup@4.24.0""], [""4.59.0""]]","[[""GHSA-mw96-cpmx-2vgc"", ""HIGH"", ""npm:rollup@4.24.0"", ""4.59.0"", ""SELF""]]","**Yes, GHSA-mw96-cpmx-2vgc affects rollup@4.24.0**: its dependency tree installs `rollup@4.24.0` (self), which is in the affected range.
+
+Snapshot: **BASE**
+
+**GHSA-mw96-cpmx-2vgc** 🟧 HIGH · published 2026-02-25
+
+> Rollup 4 has Arbitrary File Write via Path Traversal
+
+**Exposed (1):** `rollup@4.24.0` (BASE)
+
+- **rollup@4.24.0** installs `rollup@4.24.0` (self)
+  - Path: `rollup@4.24.0`
+  - Fixed in **4.59.0** (released 2026-02-22)
+  - **Upgrade ourselves**: The application itself is affected; upgrade rollup to 4.59.0 or later.
+  - Confirm on your side: `npm ls rollup`
+
+- **Fix:** `rollup` fixed in **4.59.0** (released 2026-02-22); affected versions in our data: 4.24.0
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| BASE | rollup@4.24.0 |
+
+</details>
+
+**✅ Action**
+
+1. Confirm the version your project really installs: `npm ls rollup` (our data is the typical tree of each tool version, not your lockfile).
+2. Upgrade `rollup` to **4.59.0** or later. Risk: low, same major version; still run your tests.",
+pkg-01-p1,package,casual,any known CVEs for path-to-regexp@0.1.10?,True,1.0,,,,[],True,[],package,structured,False,,4379,[],"[[""GHSA-37ch-88jc-xwx2"", ""GHSA-rhx6-c78j-4q9w""]]","[[""GHSA-37ch-88jc-xwx2"", ""HIGH"", ""0.1.13""], [""GHSA-rhx6-c78j-4q9w"", ""HIGH"", ""0.1.12""]]","### path-to-regexp@0.1.10
+Express style path to RegExp utility
+- Maintainers: 6 (blakeembrey, defunctzombie, dougwilson, jonathanong, jongleberry, ulisesgascon)
+- Last release: 2026-10-22
+- Used by (BASE): express@4.21.1
+  - `express@4.21.1 → path-to-regexp@0.1.10`
+- Advisories on stored versions: GHSA-37ch-88jc-xwx2 (HIGH), GHSA-rhx6-c78j-4q9w (HIGH)
+
+**GHSA-37ch-88jc-xwx2** 🟧 HIGH · published 2026-03-27
+
+> path-to-regexp vulnerable to Regular Expression Denial of Service via multiple route parameters
+
+**Exposed (1):** `express@4.21.1` (BASE)
+
+- **express@4.21.1** installs `path-to-regexp@0.1.10` (direct)
+  - Path: `express@4.21.1 → path-to-regexp@0.1.10`
+  - Fixed in **0.1.13** (released 2026-03-26)
+  - **Wait for upstream**: express@4.21.1 pins path-to-regexp@""0.1.10"", which does not allow 0.1.13. Upgrading path-to-regexp on its own will not work; wait for a express release that depends on path-to-regexp >= 0.1.13, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls path-to-regexp`
+
+- **Fix:** `path-to-regexp` fixed in **0.1.13** (released 2026-03-26); affected versions in our data: 0.1.10
+
+**GHSA-rhx6-c78j-4q9w** 🟧 HIGH · published 2024-12-05
+
+> path-to-regexp contains a ReDoS
+
+**Exposed (1):** `express@4.21.1` (BASE)
+
+- **express@4.21.1** installs `path-to-regexp@0.1.10` (direct)
+  - Path: `express@4.21.1 → path-to-regexp@0.1.10`
+  - Fixed in **0.1.12** (released 2024-12-05)
+  - **Wait for upstream**: express@4.21.1 pins path-to-regexp@""0.1.10"", which does not allow 0.1.12. Upgrading path-to-regexp on its own will not work; wait for a express release that depends on path-to-regexp >= 0.1.12, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls path-to-regexp`
+
+- **Fix:** `path-to-regexp` fixed in **0.1.12** (released 2024-12-05); affected versions in our data: 0.1.10",
+pkg-01-p2,package,terse,is path-to-regexp 0.1.10 vulnerable?,True,1.0,,,,[],True,[],package,structured,False,,5570,[],"[[""GHSA-37ch-88jc-xwx2"", ""GHSA-rhx6-c78j-4q9w""]]","[[""GHSA-37ch-88jc-xwx2"", ""HIGH"", ""0.1.13""], [""GHSA-rhx6-c78j-4q9w"", ""HIGH"", ""0.1.12""]]","### path-to-regexp
+Express style path to RegExp utility
+- Maintainers: 6 (blakeembrey, defunctzombie, dougwilson, jonathanong, jongleberry, ulisesgascon)
+- Last release: 2026-10-22
+- Used by (BASE): express@4.21.1, storybook@8.3.5
+  - `express@4.21.1 → path-to-regexp@0.1.10`
+  - `storybook@8.3.5 → @storybook/core@8.3.5 → express@4.22.3 → path-to-regexp@0.1.13`
+- Advisories on stored versions: GHSA-37ch-88jc-xwx2 (HIGH), GHSA-rhx6-c78j-4q9w (HIGH)
+
+**GHSA-37ch-88jc-xwx2** 🟧 HIGH · published 2026-03-27
+
+> path-to-regexp vulnerable to Regular Expression Denial of Service via multiple route parameters
+
+**Exposed (1):** `express@4.21.1` (BASE)
+
+- **express@4.21.1** installs `path-to-regexp@0.1.10` (direct)
+  - Path: `express@4.21.1 → path-to-regexp@0.1.10`
+  - Fixed in **0.1.13** (released 2026-03-26)
+  - **Wait for upstream**: express@4.21.1 pins path-to-regexp@""0.1.10"", which does not allow 0.1.13. Upgrading path-to-regexp on its own will not work; wait for a express release that depends on path-to-regexp >= 0.1.13, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls path-to-regexp`
+
+- **Fix:** `path-to-regexp` fixed in **0.1.13** (released 2026-03-26); affected versions in our data: 0.1.10
+
+**GHSA-rhx6-c78j-4q9w** 🟧 HIGH · published 2024-12-05
+
+> path-to-regexp contains a ReDoS
+
+**Exposed (1):** `express@4.21.1` (BASE)
+
+- **express@4.21.1** installs `path-to-regexp@0.1.10` (direct)
+  - Path: `express@4.21.1 → path-to-regexp@0.1.10`
+  - Fixed in **0.1.12** (released 2024-12-05)
+  - **Wait for upstream**: express@4.21.1 pins path-to-regexp@""0.1.10"", which does not allow 0.1.12. Upgrading path-to-regexp on its own will not work; wait for a express release that depends on path-to-regexp >= 0.1.12, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls path-to-regexp`
+
+- **Fix:** `path-to-regexp` fixed in **0.1.12** (released 2024-12-05); affected versions in our data: 0.1.10",
+pkg-01-p3,package,indirect,We found path-to-regexp@0.1.10 in our lockfile. Which advisories apply to it?,True,1.0,,,,[],True,[],package,structured,False,,4377,[],"[[""GHSA-37ch-88jc-xwx2"", ""GHSA-rhx6-c78j-4q9w""]]","[[""GHSA-37ch-88jc-xwx2"", ""HIGH"", ""0.1.13""], [""GHSA-rhx6-c78j-4q9w"", ""HIGH"", ""0.1.12""]]","### path-to-regexp@0.1.10
+Express style path to RegExp utility
+- Maintainers: 6 (blakeembrey, defunctzombie, dougwilson, jonathanong, jongleberry, ulisesgascon)
+- Last release: 2026-10-22
+- Used by (BASE): express@4.21.1
+  - `express@4.21.1 → path-to-regexp@0.1.10`
+- Advisories on stored versions: GHSA-37ch-88jc-xwx2 (HIGH), GHSA-rhx6-c78j-4q9w (HIGH)
+
+**GHSA-37ch-88jc-xwx2** 🟧 HIGH · published 2026-03-27
+
+> path-to-regexp vulnerable to Regular Expression Denial of Service via multiple route parameters
+
+**Exposed (1):** `express@4.21.1` (BASE)
+
+- **express@4.21.1** installs `path-to-regexp@0.1.10` (direct)
+  - Path: `express@4.21.1 → path-to-regexp@0.1.10`
+  - Fixed in **0.1.13** (released 2026-03-26)
+  - **Wait for upstream**: express@4.21.1 pins path-to-regexp@""0.1.10"", which does not allow 0.1.13. Upgrading path-to-regexp on its own will not work; wait for a express release that depends on path-to-regexp >= 0.1.13, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls path-to-regexp`
+
+- **Fix:** `path-to-regexp` fixed in **0.1.13** (released 2026-03-26); affected versions in our data: 0.1.10
+
+**GHSA-rhx6-c78j-4q9w** 🟧 HIGH · published 2024-12-05
+
+> path-to-regexp contains a ReDoS
+
+**Exposed (1):** `express@4.21.1` (BASE)
+
+- **express@4.21.1** installs `path-to-regexp@0.1.10` (direct)
+  - Path: `express@4.21.1 → path-to-regexp@0.1.10`
+  - Fixed in **0.1.12** (released 2024-12-05)
+  - **Wait for upstream**: express@4.21.1 pins path-to-regexp@""0.1.10"", which does not allow 0.1.12. Upgrading path-to-regexp on its own will not work; wait for a express release that depends on path-to-regexp >= 0.1.12, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls path-to-regexp`
+
+- **Fix:** `path-to-regexp` fixed in **0.1.12** (released 2024-12-05); affected versions in our data: 0.1.10",
+pkg-02-p1,package,casual,any known CVEs for @storybook/core@8.3.5?,True,1.0,,,,[],True,[],package,structured,False,,5120,[],"[[""GHSA-f2ph-cmg5-wxc8"", ""GHSA-px85-f4q5-jh77""]]","[[""GHSA-f2ph-cmg5-wxc8"", ""CRITICAL"", ""8.6.19""], [""GHSA-px85-f4q5-jh77"", ""HIGH"", ""8.6.19""]]","### @storybook/core@8.3.5
+Storybook framework-agnostic API
+- Maintainers: 12 (domyen, huang-julien, jreinhold, kasperpeulen, kylegach, ndelangen)
+- Last release: 2026-10-12
+- Used by (BASE): storybook@8.3.5
+  - `storybook@8.3.5 → @storybook/core@8.3.5`
+- Advisories on stored versions: GHSA-f2ph-cmg5-wxc8 (CRITICAL), GHSA-px85-f4q5-jh77 (HIGH)
+
+**GHSA-f2ph-cmg5-wxc8** 🟥 CRITICAL · published 2026-10-21
+
+> Storybook: Missing origin validation in Storybook preview allows code injection from malicious websites
+
+**Exposed (1):** `storybook@8.3.5` (BASE)
+
+- **storybook@8.3.5** installs `@storybook/core@8.3.5` (direct)
+  - Path: `storybook@8.3.5 → @storybook/core@8.3.5`
+  - Fixed in **8.6.19** (released 2026-10-12)
+  - **Wait for upstream**: storybook@8.3.5 pins @storybook/core@""8.3.5"", which does not allow 8.6.19. Upgrading @storybook/core on its own will not work; wait for a storybook release that depends on @storybook/core >= 8.6.19, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls @storybook/core`
+- **storybook@8.3.5** installs `storybook@8.3.5` (self)
+  - Path: `storybook@8.3.5`
+  - Fixed in **8.6.19** (released 2026-10-12)
+  - **Upgrade ourselves**: The application itself is affected; upgrade storybook to 8.6.19 or later.
+  - Confirm on your side: `npm ls storybook`
+
+- **Fix:** `@storybook/core` fixed in **8.6.19** (released 2026-10-12); affected versions in our data: 8.3.5
+- **Fix:** `storybook` fixed in **8.6.19** (released 2026-10-12); affected versions in our data: 8.3.5
+
+**GHSA-px85-f4q5-jh77** 🟧 HIGH · published 2026-10-22
+
+> Storybook dev server vulnerable to code injection from the local network
+
+**Exposed (1):** `storybook@8.3.5` (BASE)
+
+- **storybook@8.3.5** installs `@storybook/core@8.3.5` (direct)
+  - Path: `storybook@8.3.5 → @storybook/core@8.3.5`
+  - Fixed in **8.6.19** (released 2026-10-12)
+  - **Wait for upstream**: storybook@8.3.5 pins @storybook/core@""8.3.5"", which does not allow 8.6.19. Upgrading @storybook/core on its own will not work; wait for a storybook release that depends on @storybook/core >= 8.6.19, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls @storybook/core`
+- **storybook@8.3.5** installs `storybook@8.3.5` (self)
+  - Path: `storybook@8.3.5`
+  - Fixed in **8.6.19** (released 2026-10-12)
+  - **Upgrade ourselves**: The application itself is affected; upgrade storybook to 8.6.19 or later.
+  - Confirm on your side: `npm ls storybook`
+
+- **Fix:** `@storybook/core` fixed in **8.6.19** (released 2026-10-12); affected versions in our data: 8.3.5
+- **Fix:** `storybook` fixed in **8.6.19** (released 2026-10-12); affected versions in our data: 8.3.5",
+pkg-02-p2,package,terse,is @storybook/core 8.3.5 vulnerable?,True,1.0,,,,[],True,[],package,structured,False,,5112,[],"[[""GHSA-f2ph-cmg5-wxc8"", ""GHSA-px85-f4q5-jh77""]]","[[""GHSA-f2ph-cmg5-wxc8"", ""CRITICAL"", ""8.6.19""], [""GHSA-px85-f4q5-jh77"", ""HIGH"", ""8.6.19""]]","### @storybook/core
+Storybook framework-agnostic API
+- Maintainers: 12 (domyen, huang-julien, jreinhold, kasperpeulen, kylegach, ndelangen)
+- Last release: 2026-10-12
+- Used by (BASE): storybook@8.3.5
+  - `storybook@8.3.5 → @storybook/core@8.3.5`
+- Advisories on stored versions: GHSA-f2ph-cmg5-wxc8 (CRITICAL), GHSA-px85-f4q5-jh77 (HIGH)
+
+**GHSA-f2ph-cmg5-wxc8** 🟥 CRITICAL · published 2026-10-21
+
+> Storybook: Missing origin validation in Storybook preview allows code injection from malicious websites
+
+**Exposed (1):** `storybook@8.3.5` (BASE)
+
+- **storybook@8.3.5** installs `@storybook/core@8.3.5` (direct)
+  - Path: `storybook@8.3.5 → @storybook/core@8.3.5`
+  - Fixed in **8.6.19** (released 2026-10-12)
+  - **Wait for upstream**: storybook@8.3.5 pins @storybook/core@""8.3.5"", which does not allow 8.6.19. Upgrading @storybook/core on its own will not work; wait for a storybook release that depends on @storybook/core >= 8.6.19, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls @storybook/core`
+- **storybook@8.3.5** installs `storybook@8.3.5` (self)
+  - Path: `storybook@8.3.5`
+  - Fixed in **8.6.19** (released 2026-10-12)
+  - **Upgrade ourselves**: The application itself is affected; upgrade storybook to 8.6.19 or later.
+  - Confirm on your side: `npm ls storybook`
+
+- **Fix:** `@storybook/core` fixed in **8.6.19** (released 2026-10-12); affected versions in our data: 8.3.5
+- **Fix:** `storybook` fixed in **8.6.19** (released 2026-10-12); affected versions in our data: 8.3.5
+
+**GHSA-px85-f4q5-jh77** 🟧 HIGH · published 2026-10-22
+
+> Storybook dev server vulnerable to code injection from the local network
+
+**Exposed (1):** `storybook@8.3.5` (BASE)
+
+- **storybook@8.3.5** installs `@storybook/core@8.3.5` (direct)
+  - Path: `storybook@8.3.5 → @storybook/core@8.3.5`
+  - Fixed in **8.6.19** (released 2026-10-12)
+  - **Wait for upstream**: storybook@8.3.5 pins @storybook/core@""8.3.5"", which does not allow 8.6.19. Upgrading @storybook/core on its own will not work; wait for a storybook release that depends on @storybook/core >= 8.6.19, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls @storybook/core`
+- **storybook@8.3.5** installs `storybook@8.3.5` (self)
+  - Path: `storybook@8.3.5`
+  - Fixed in **8.6.19** (released 2026-10-12)
+  - **Upgrade ourselves**: The application itself is affected; upgrade storybook to 8.6.19 or later.
+  - Confirm on your side: `npm ls storybook`
+
+- **Fix:** `@storybook/core` fixed in **8.6.19** (released 2026-10-12); affected versions in our data: 8.3.5
+- **Fix:** `storybook` fixed in **8.6.19** (released 2026-10-12); affected versions in our data: 8.3.5",
+pkg-02-p3,package,indirect,We found @storybook/core@8.3.5 in our lockfile. Which advisories apply to it?,True,1.0,,,,[],True,[],package,structured,False,,5087,[],"[[""GHSA-f2ph-cmg5-wxc8"", ""GHSA-px85-f4q5-jh77""]]","[[""GHSA-f2ph-cmg5-wxc8"", ""CRITICAL"", ""8.6.19""], [""GHSA-px85-f4q5-jh77"", ""HIGH"", ""8.6.19""]]","### @storybook/core@8.3.5
+Storybook framework-agnostic API
+- Maintainers: 12 (domyen, huang-julien, jreinhold, kasperpeulen, kylegach, ndelangen)
+- Last release: 2026-10-12
+- Used by (BASE): storybook@8.3.5
+  - `storybook@8.3.5 → @storybook/core@8.3.5`
+- Advisories on stored versions: GHSA-f2ph-cmg5-wxc8 (CRITICAL), GHSA-px85-f4q5-jh77 (HIGH)
+
+**GHSA-f2ph-cmg5-wxc8** 🟥 CRITICAL · published 2026-10-21
+
+> Storybook: Missing origin validation in Storybook preview allows code injection from malicious websites
+
+**Exposed (1):** `storybook@8.3.5` (BASE)
+
+- **storybook@8.3.5** installs `@storybook/core@8.3.5` (direct)
+  - Path: `storybook@8.3.5 → @storybook/core@8.3.5`
+  - Fixed in **8.6.19** (released 2026-10-12)
+  - **Wait for upstream**: storybook@8.3.5 pins @storybook/core@""8.3.5"", which does not allow 8.6.19. Upgrading @storybook/core on its own will not work; wait for a storybook release that depends on @storybook/core >= 8.6.19, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls @storybook/core`
+- **storybook@8.3.5** installs `storybook@8.3.5` (self)
+  - Path: `storybook@8.3.5`
+  - Fixed in **8.6.19** (released 2026-10-12)
+  - **Upgrade ourselves**: The application itself is affected; upgrade storybook to 8.6.19 or later.
+  - Confirm on your side: `npm ls storybook`
+
+- **Fix:** `@storybook/core` fixed in **8.6.19** (released 2026-10-12); affected versions in our data: 8.3.5
+- **Fix:** `storybook` fixed in **8.6.19** (released 2026-10-12); affected versions in our data: 8.3.5
+
+**GHSA-px85-f4q5-jh77** 🟧 HIGH · published 2026-10-22
+
+> Storybook dev server vulnerable to code injection from the local network
+
+**Exposed (1):** `storybook@8.3.5` (BASE)
+
+- **storybook@8.3.5** installs `@storybook/core@8.3.5` (direct)
+  - Path: `storybook@8.3.5 → @storybook/core@8.3.5`
+  - Fixed in **8.6.19** (released 2026-10-12)
+  - **Wait for upstream**: storybook@8.3.5 pins @storybook/core@""8.3.5"", which does not allow 8.6.19. Upgrading @storybook/core on its own will not work; wait for a storybook release that depends on @storybook/core >= 8.6.19, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls @storybook/core`
+- **storybook@8.3.5** installs `storybook@8.3.5` (self)
+  - Path: `storybook@8.3.5`
+  - Fixed in **8.6.19** (released 2026-10-12)
+  - **Upgrade ourselves**: The application itself is affected; upgrade storybook to 8.6.19 or later.
+  - Confirm on your side: `npm ls storybook`
+
+- **Fix:** `@storybook/core` fixed in **8.6.19** (released 2026-10-12); affected versions in our data: 8.3.5
+- **Fix:** `storybook` fixed in **8.6.19** (released 2026-10-12); affected versions in our data: 8.3.5",
+path-01-p1,dependency_path,casual,how does express 4.21.1 end up pulling in qs?,True,1.0,,,,[],True,[],package,structured,False,,9266,[],"[""qs@6.13.0""]","[[""npm:qs@6.13.0"", ""DIRECT""]]","### qs
+A querystring parser that supports nesting and arrays, with a depth limit
+- Maintainers: 2 (ljharb, nlf)
+- Last release: 2026-10-28
+- Used by (BASE): express@4.21.1
+  - `express@4.21.1 → qs@6.13.0`
+- Advisories on stored versions: GHSA-4mjr-xmp4-gh2g (MODERATE), GHSA-6pq8-jhm2-2vcw (MODERATE), GHSA-6rw7-vpxm-498p (MODERATE), GHSA-q8mj-m7cp-5q26 (MODERATE), GHSA-w7fw-mjwx-w883 (LOW), GHSA-x5fp-wj9c-mxmx (MODERATE)
+
+**GHSA-4mjr-xmp4-gh2g** 🟨 MODERATE · published 2026-09-02
+
+> qs: Denial of Service via Attacker Controlled isBuffer
+
+**Exposed (1):** `express@4.21.1` (BASE)
+
+- **express@4.21.1** installs `qs@6.13.0` (direct)
+  - Path: `express@4.21.1 → qs@6.13.0`
+  - Fixed in **6.16.0** (released 2026-08-29)
+  - **Wait for upstream**: express@4.21.1 pins qs@""6.13.0"", which does not allow 6.16.0. Upgrading qs on its own will not work; wait for a express release that depends on qs >= 6.16.0, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls qs`
+- Also exposed in BASE: cypress@13.15.0
+
+- **Fix:** `qs` fixed in **6.16.0** (released 2026-08-29); affected versions in our data: 6.13.0, 6.14.3
+
+**GHSA-6pq8-jhm2-2vcw** 🟨 MODERATE · published 2026-10-27
+
+> qs : qs.stringify with arrayFormat 'comma' throws an uncaught TypeError on array elements carrying a non-callable own toString (DoS)
+
+**Exposed (1):** `express@4.21.1` (BASE)
+
+- **express@4.21.1** installs `qs@6.13.0` (direct)
+  - Path: `express@4.21.1 → qs@6.13.0`
+  - Fixed in **6.16.1** (released 2026-10-14)
+  - **Wait for upstream**: express@4.21.1 pins qs@""6.13.0"", which does not allow 6.16.1. Upgrading qs on its own will not work; wait for a express release that depends on qs >= 6.16.1, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls qs`
+- Also exposed in BASE: cypress@13.15.0
+
+- **Fix:** `qs` fixed in **6.16.1** (released 2026-10-14); affected versions in our data: 6.13.0, 6.14.3
+
+**GHSA-6rw7-vpxm-498p** 🟨 MODERATE · published 2025-12-30
+
+> qs's arrayLimit bypass in its bracket notation allows DoS via memory exhaustion
+
+**Exposed (1):** `express@4.21.1` (BASE)
+
+- **express@4.21.1** installs `qs@6.13.0` (direct)
+  - Path: `express@4.21.1 → qs@6.13.0`
+  - Fixed in **6.14.1** (released 2025-12-29)
+  - **Wait for upstream**: express@4.21.1 pins qs@""6.13.0"", which does not allow 6.14.1. Upgrading qs on its own will not work; wait for a express release that depends on qs >= 6.14.1, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls qs`
+
+- **Fix:** `qs` fixed in **6.14.1** (released 2025-12-29); affected versions in our data: 6.13.0",
+path-01-p2,dependency_path,terse,qs version in express 4.21.1,True,1.0,,,,[],True,[],package,structured,False,,9096,[],"[""qs@6.13.0""]","[[""npm:qs@6.13.0"", ""DIRECT""]]","### qs
+A querystring parser that supports nesting and arrays, with a depth limit
+- Maintainers: 2 (ljharb, nlf)
+- Last release: 2026-10-28
+- Used by (BASE): express@4.21.1
+  - `express@4.21.1 → qs@6.13.0`
+- Advisories on stored versions: GHSA-4mjr-xmp4-gh2g (MODERATE), GHSA-6pq8-jhm2-2vcw (MODERATE), GHSA-6rw7-vpxm-498p (MODERATE), GHSA-q8mj-m7cp-5q26 (MODERATE), GHSA-w7fw-mjwx-w883 (LOW), GHSA-x5fp-wj9c-mxmx (MODERATE)
+
+**GHSA-4mjr-xmp4-gh2g** 🟨 MODERATE · published 2026-09-02
+
+> qs: Denial of Service via Attacker Controlled isBuffer
+
+**Exposed (1):** `express@4.21.1` (BASE)
+
+- **express@4.21.1** installs `qs@6.13.0` (direct)
+  - Path: `express@4.21.1 → qs@6.13.0`
+  - Fixed in **6.16.0** (released 2026-08-29)
+  - **Wait for upstream**: express@4.21.1 pins qs@""6.13.0"", which does not allow 6.16.0. Upgrading qs on its own will not work; wait for a express release that depends on qs >= 6.16.0, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls qs`
+- Also exposed in BASE: cypress@13.15.0
+
+- **Fix:** `qs` fixed in **6.16.0** (released 2026-08-29); affected versions in our data: 6.13.0, 6.14.3
+
+**GHSA-6pq8-jhm2-2vcw** 🟨 MODERATE · published 2026-10-27
+
+> qs : qs.stringify with arrayFormat 'comma' throws an uncaught TypeError on array elements carrying a non-callable own toString (DoS)
+
+**Exposed (1):** `express@4.21.1` (BASE)
+
+- **express@4.21.1** installs `qs@6.13.0` (direct)
+  - Path: `express@4.21.1 → qs@6.13.0`
+  - Fixed in **6.16.1** (released 2026-10-14)
+  - **Wait for upstream**: express@4.21.1 pins qs@""6.13.0"", which does not allow 6.16.1. Upgrading qs on its own will not work; wait for a express release that depends on qs >= 6.16.1, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls qs`
+- Also exposed in BASE: cypress@13.15.0
+
+- **Fix:** `qs` fixed in **6.16.1** (released 2026-10-14); affected versions in our data: 6.13.0, 6.14.3
+
+**GHSA-6rw7-vpxm-498p** 🟨 MODERATE · published 2025-12-30
+
+> qs's arrayLimit bypass in its bracket notation allows DoS via memory exhaustion
+
+**Exposed (1):** `express@4.21.1` (BASE)
+
+- **express@4.21.1** installs `qs@6.13.0` (direct)
+  - Path: `express@4.21.1 → qs@6.13.0`
+  - Fixed in **6.14.1** (released 2025-12-29)
+  - **Wait for upstream**: express@4.21.1 pins qs@""6.13.0"", which does not allow 6.14.1. Upgrading qs on its own will not work; wait for a express release that depends on qs >= 6.14.1, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls qs`
+
+- **Fix:** `qs` fixed in **6.14.1** (released 2025-12-29); affected versions in our data: 6.13.0",
+path-01-p3,dependency_path,indirect,Our lockfile for express 4.21.1 lists qs. Which version is it and what pulls it in?,True,1.0,,,,[],True,[],package,structured,False,,9070,[],"[""qs@6.13.0""]","[[""npm:qs@6.13.0"", ""DIRECT""]]","### qs
+A querystring parser that supports nesting and arrays, with a depth limit
+- Maintainers: 2 (ljharb, nlf)
+- Last release: 2026-10-28
+- Used by (BASE): express@4.21.1
+  - `express@4.21.1 → qs@6.13.0`
+- Advisories on stored versions: GHSA-4mjr-xmp4-gh2g (MODERATE), GHSA-6pq8-jhm2-2vcw (MODERATE), GHSA-6rw7-vpxm-498p (MODERATE), GHSA-q8mj-m7cp-5q26 (MODERATE), GHSA-w7fw-mjwx-w883 (LOW), GHSA-x5fp-wj9c-mxmx (MODERATE)
+
+**GHSA-4mjr-xmp4-gh2g** 🟨 MODERATE · published 2026-09-02
+
+> qs: Denial of Service via Attacker Controlled isBuffer
+
+**Exposed (1):** `express@4.21.1` (BASE)
+
+- **express@4.21.1** installs `qs@6.13.0` (direct)
+  - Path: `express@4.21.1 → qs@6.13.0`
+  - Fixed in **6.16.0** (released 2026-08-29)
+  - **Wait for upstream**: express@4.21.1 pins qs@""6.13.0"", which does not allow 6.16.0. Upgrading qs on its own will not work; wait for a express release that depends on qs >= 6.16.0, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls qs`
+- Also exposed in BASE: cypress@13.15.0
+
+- **Fix:** `qs` fixed in **6.16.0** (released 2026-08-29); affected versions in our data: 6.13.0, 6.14.3
+
+**GHSA-6pq8-jhm2-2vcw** 🟨 MODERATE · published 2026-10-27
+
+> qs : qs.stringify with arrayFormat 'comma' throws an uncaught TypeError on array elements carrying a non-callable own toString (DoS)
+
+**Exposed (1):** `express@4.21.1` (BASE)
+
+- **express@4.21.1** installs `qs@6.13.0` (direct)
+  - Path: `express@4.21.1 → qs@6.13.0`
+  - Fixed in **6.16.1** (released 2026-10-14)
+  - **Wait for upstream**: express@4.21.1 pins qs@""6.13.0"", which does not allow 6.16.1. Upgrading qs on its own will not work; wait for a express release that depends on qs >= 6.16.1, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls qs`
+- Also exposed in BASE: cypress@13.15.0
+
+- **Fix:** `qs` fixed in **6.16.1** (released 2026-10-14); affected versions in our data: 6.13.0, 6.14.3
+
+**GHSA-6rw7-vpxm-498p** 🟨 MODERATE · published 2025-12-30
+
+> qs's arrayLimit bypass in its bracket notation allows DoS via memory exhaustion
+
+**Exposed (1):** `express@4.21.1` (BASE)
+
+- **express@4.21.1** installs `qs@6.13.0` (direct)
+  - Path: `express@4.21.1 → qs@6.13.0`
+  - Fixed in **6.14.1** (released 2025-12-29)
+  - **Wait for upstream**: express@4.21.1 pins qs@""6.13.0"", which does not allow 6.14.1. Upgrading qs on its own will not work; wait for a express release that depends on qs >= 6.14.1, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls qs`
+
+- **Fix:** `qs` fixed in **6.14.1** (released 2025-12-29); affected versions in our data: 6.13.0",
+path-02-p1,dependency_path,casual,how does eslint 9.12.0 end up pulling in @eslint/plugin-kit?,True,1.0,,yes,,[],True,[],package,structured,False,,3151,[],"[""@eslint/plugin-kit@0.2.8""]","[[""npm:@eslint/plugin-kit@0.2.8"", ""DIRECT""]]","### @eslint/plugin-kit
+Utilities for building ESLint plugins.
+- Maintainers: 2 (eslintbot, openjsfoundation)
+- Last release: 2026-09-03
+- Used by (BASE): eslint@9.12.0
+  - `eslint@9.12.0 → @eslint/plugin-kit@0.2.8`
+- Advisories on stored versions: GHSA-xffm-g5w8-qvg7 (LOW)
+
+**GHSA-xffm-g5w8-qvg7** 🟩 LOW · published 2025-07-18
+
+> @eslint/plugin-kit is vulnerable to Regular Expression Denial of Service attacks through ConfigCommentParser
+
+**Exposed (1):** `eslint@9.12.0` (BASE)
+
+- **eslint@9.12.0** installs `@eslint/plugin-kit@0.2.8` (direct)
+  - Path: `eslint@9.12.0 → @eslint/plugin-kit@0.2.8`
+  - Fixed in **0.3.4** (released 2025-07-21)
+  - **Wait for upstream**: eslint@9.12.0 pins @eslint/plugin-kit@""^0.2.0"", which does not allow 0.3.4. Upgrading @eslint/plugin-kit on its own will not work; wait for a eslint release that depends on @eslint/plugin-kit >= 0.3.4, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls @eslint/plugin-kit`
+
+- **Fix:** `@eslint/plugin-kit` fixed in **0.3.4** (released 2025-07-21); affected versions in our data: 0.2.8",
+path-02-p2,dependency_path,terse,@eslint/plugin-kit version in eslint 9.12.0,True,1.0,,yes,,[],True,[],package,structured,False,,3134,[],"[""@eslint/plugin-kit@0.2.8""]","[[""npm:@eslint/plugin-kit@0.2.8"", ""DIRECT""]]","### @eslint/plugin-kit
+Utilities for building ESLint plugins.
+- Maintainers: 2 (eslintbot, openjsfoundation)
+- Last release: 2026-09-03
+- Used by (BASE): eslint@9.12.0
+  - `eslint@9.12.0 → @eslint/plugin-kit@0.2.8`
+- Advisories on stored versions: GHSA-xffm-g5w8-qvg7 (LOW)
+
+**GHSA-xffm-g5w8-qvg7** 🟩 LOW · published 2025-07-18
+
+> @eslint/plugin-kit is vulnerable to Regular Expression Denial of Service attacks through ConfigCommentParser
+
+**Exposed (1):** `eslint@9.12.0` (BASE)
+
+- **eslint@9.12.0** installs `@eslint/plugin-kit@0.2.8` (direct)
+  - Path: `eslint@9.12.0 → @eslint/plugin-kit@0.2.8`
+  - Fixed in **0.3.4** (released 2025-07-21)
+  - **Wait for upstream**: eslint@9.12.0 pins @eslint/plugin-kit@""^0.2.0"", which does not allow 0.3.4. Upgrading @eslint/plugin-kit on its own will not work; wait for a eslint release that depends on @eslint/plugin-kit >= 0.3.4, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls @eslint/plugin-kit`
+
+- **Fix:** `@eslint/plugin-kit` fixed in **0.3.4** (released 2025-07-21); affected versions in our data: 0.2.8",
+path-02-p3,dependency_path,indirect,Our lockfile for eslint 9.12.0 lists @eslint/plugin-kit. Which version is it and what pulls it in?,True,1.0,,yes,,[],True,[],package,structured,False,,3162,[],"[""@eslint/plugin-kit@0.2.8""]","[[""npm:@eslint/plugin-kit@0.2.8"", ""DIRECT""]]","### @eslint/plugin-kit
+Utilities for building ESLint plugins.
+- Maintainers: 2 (eslintbot, openjsfoundation)
+- Last release: 2026-09-03
+- Used by (BASE): eslint@9.12.0
+  - `eslint@9.12.0 → @eslint/plugin-kit@0.2.8`
+- Advisories on stored versions: GHSA-xffm-g5w8-qvg7 (LOW)
+
+**GHSA-xffm-g5w8-qvg7** 🟩 LOW · published 2025-07-18
+
+> @eslint/plugin-kit is vulnerable to Regular Expression Denial of Service attacks through ConfigCommentParser
+
+**Exposed (1):** `eslint@9.12.0` (BASE)
+
+- **eslint@9.12.0** installs `@eslint/plugin-kit@0.2.8` (direct)
+  - Path: `eslint@9.12.0 → @eslint/plugin-kit@0.2.8`
+  - Fixed in **0.3.4** (released 2025-07-21)
+  - **Wait for upstream**: eslint@9.12.0 pins @eslint/plugin-kit@""^0.2.0"", which does not allow 0.3.4. Upgrading @eslint/plugin-kit on its own will not work; wait for a eslint release that depends on @eslint/plugin-kit >= 0.3.4, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls @eslint/plugin-kit`
+
+- **Fix:** `@eslint/plugin-kit` fixed in **0.3.4** (released 2025-07-21); affected versions in our data: 0.2.8",
+mnt-01-p1,maintainer,casual,who are the maintainers of extract-zip?,True,1.0,,,,[],True,[],package,structured,False,,4373,[],"[""malept"", ""maxogden""]","[[""malept""], [""maxogden""]]","### extract-zip
+unzip a zip file into a directory using 100% javascript
+- Maintainers: 2 (malept, maxogden)
+- Last release: 2020-06-10 ⚠️ no release in 24 months
+- ⚠️ Flagged as unmaintained in the package record
+- Used by (BASE): cypress@13.15.0
+  - `cypress@13.15.0 → extract-zip@2.0.1`
+- Advisories on stored versions: GHSA-7pqw-9j4j-h8q3 (HIGH), GHSA-jmr9-qjv8-65gv (HIGH)
+
+**GHSA-7pqw-9j4j-h8q3** 🟧 HIGH · published 2026-08-17
+
+> extract-zip allows arbitrary file writes through symlink archive entries
+
+**Exposed (1):** `cypress@13.15.0` (BASE)
+
+- **cypress@13.15.0** installs `extract-zip@2.0.1` (direct)
+  - Path: `cypress@13.15.0 → extract-zip@2.0.1`
+  - **Replace the package or accept and monitor**: No fixed version of extract-zip has been published for this advisory.
+  - Confirm on your side: `npm ls extract-zip`
+
+- **Fix:** no fixed version of `extract-zip` is published yet; affected versions in our data: 2.0.1
+
+**GHSA-jmr9-qjv8-65gv** 🟧 HIGH · published 2026-06-26
+
+> extract-zip unvalidated symlink path traversal
+
+**Exposed (1):** `cypress@13.15.0` (BASE)
+
+- **cypress@13.15.0** installs `extract-zip@2.0.1` (direct)
+  - Path: `cypress@13.15.0 → extract-zip@2.0.1`
+  - **Replace the package or accept and monitor**: No fixed version of extract-zip has been published for this advisory.
+  - Confirm on your side: `npm ls extract-zip`
+
+- **Fix:** no fixed version of `extract-zip` is published yet; affected versions in our data: 2.0.1",
+mnt-01-p2,maintainer,terse,extract-zip maintainers,True,1.0,,,,[],True,[],package,structured,False,,4405,[],"[""malept"", ""maxogden""]","[[""malept""], [""maxogden""]]","### extract-zip
+unzip a zip file into a directory using 100% javascript
+- Maintainers: 2 (malept, maxogden)
+- Last release: 2020-06-10 ⚠️ no release in 24 months
+- ⚠️ Flagged as unmaintained in the package record
+- Used by (BASE): cypress@13.15.0
+  - `cypress@13.15.0 → extract-zip@2.0.1`
+- Advisories on stored versions: GHSA-7pqw-9j4j-h8q3 (HIGH), GHSA-jmr9-qjv8-65gv (HIGH)
+
+**GHSA-7pqw-9j4j-h8q3** 🟧 HIGH · published 2026-08-17
+
+> extract-zip allows arbitrary file writes through symlink archive entries
+
+**Exposed (1):** `cypress@13.15.0` (BASE)
+
+- **cypress@13.15.0** installs `extract-zip@2.0.1` (direct)
+  - Path: `cypress@13.15.0 → extract-zip@2.0.1`
+  - **Replace the package or accept and monitor**: No fixed version of extract-zip has been published for this advisory.
+  - Confirm on your side: `npm ls extract-zip`
+
+- **Fix:** no fixed version of `extract-zip` is published yet; affected versions in our data: 2.0.1
+
+**GHSA-jmr9-qjv8-65gv** 🟧 HIGH · published 2026-06-26
+
+> extract-zip unvalidated symlink path traversal
+
+**Exposed (1):** `cypress@13.15.0` (BASE)
+
+- **cypress@13.15.0** installs `extract-zip@2.0.1` (direct)
+  - Path: `cypress@13.15.0 → extract-zip@2.0.1`
+  - **Replace the package or accept and monitor**: No fixed version of extract-zip has been published for this advisory.
+  - Confirm on your side: `npm ls extract-zip`
+
+- **Fix:** no fixed version of `extract-zip` is published yet; affected versions in our data: 2.0.1",
+mnt-01-p3,maintainer,indirect,"Before we rely on extract-zip, who actually maintains it?",True,1.0,,,,[],True,[],package,structured,False,,4449,[],"[""malept"", ""maxogden""]","[[""malept""], [""maxogden""]]","### extract-zip
+unzip a zip file into a directory using 100% javascript
+- Maintainers: 2 (malept, maxogden)
+- Last release: 2020-06-10 ⚠️ no release in 24 months
+- ⚠️ Flagged as unmaintained in the package record
+- Used by (BASE): cypress@13.15.0
+  - `cypress@13.15.0 → extract-zip@2.0.1`
+- Advisories on stored versions: GHSA-7pqw-9j4j-h8q3 (HIGH), GHSA-jmr9-qjv8-65gv (HIGH)
+
+**GHSA-7pqw-9j4j-h8q3** 🟧 HIGH · published 2026-08-17
+
+> extract-zip allows arbitrary file writes through symlink archive entries
+
+**Exposed (1):** `cypress@13.15.0` (BASE)
+
+- **cypress@13.15.0** installs `extract-zip@2.0.1` (direct)
+  - Path: `cypress@13.15.0 → extract-zip@2.0.1`
+  - **Replace the package or accept and monitor**: No fixed version of extract-zip has been published for this advisory.
+  - Confirm on your side: `npm ls extract-zip`
+
+- **Fix:** no fixed version of `extract-zip` is published yet; affected versions in our data: 2.0.1
+
+**GHSA-jmr9-qjv8-65gv** 🟧 HIGH · published 2026-06-26
+
+> extract-zip unvalidated symlink path traversal
+
+**Exposed (1):** `cypress@13.15.0` (BASE)
+
+- **cypress@13.15.0** installs `extract-zip@2.0.1` (direct)
+  - Path: `cypress@13.15.0 → extract-zip@2.0.1`
+  - **Replace the package or accept and monitor**: No fixed version of extract-zip has been published for this advisory.
+  - Confirm on your side: `npm ls extract-zip`
+
+- **Fix:** no fixed version of `extract-zip` is published yet; affected versions in our data: 2.0.1",
+mnt-02-p1,maintainer,casual,who are the maintainers of glob?,True,1.0,,,,[],True,[],package,structured,False,,15774,[],"[""isaacs""]","[[""isaacs""]]","### glob
+the most correct and second fastest glob implementation in JavaScript
+- Maintainers: 1 (isaacs) ⚠️ single maintainer
+- Last release: 2026-11-06
+- Used by (BASE): @angular/cli@18.2.9, @nestjs/cli@10.4.5, create-react-app@5.0.1, jest@29.7.0, nuxt@3.13.2, typeorm@0.3.20
+  - `@angular/cli@18.2.9 → pacote@18.0.6 → @npmcli/package-json@5.2.1 → glob@10.5.0`
+  - `@nestjs/cli@10.4.5 → glob@10.4.2`
+  - `create-react-app@5.0.1 → tar-pack@3.4.1 → rimraf@2.7.1 → glob@7.2.3`
+  - `jest@29.7.0 → @jest/core@29.7.0 → @jest/reporters@29.7.0 → glob@7.2.3`
+  - `nuxt@3.13.2 → nitropack@2.13.6 → @vercel/nft@1.11.1 → glob@13.0.6`
+- Advisories on stored versions: GHSA-3g3m-2fjr-6pw4 (MODERATE), GHSA-5j98-mcp5-4vw2 (HIGH)
+
+**GHSA-3g3m-2fjr-6pw4** 🟨 MODERATE · published 2026-10-30
+
+> Glob: AbortSignal cancellation bypass allows post-timeout filesystem traversal
+
+**Exposed (4):** `@angular/cli@18.2.9` (BASE), `@nestjs/cli@10.4.5` (BASE), `nuxt@3.13.2` (BASE), `typeorm@0.3.20` (BASE)
+
+- **@angular/cli@18.2.9** installs `glob@10.5.0` (indirect)
+  - Path: `@angular/cli@18.2.9 → pacote@18.0.6 → @npmcli/package-json@5.2.1 → glob@10.5.0`
+  - Fixed in **14.0.2** (released 2026-10-27)
+  - **Wait for upstream**: @npmcli/package-json@5.2.1 requires glob@""^10.2.2"", which does not allow 14.0.2. The fix arrives only when @npmcli/package-json (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls glob`
+- **@nestjs/cli@10.4.5** installs `glob@10.4.2` (direct)
+  - Path: `@nestjs/cli@10.4.5 → glob@10.4.2`
+  - Fixed in **14.0.2** (released 2026-10-27)
+  - **Wait for upstream**: @nestjs/cli@10.4.5 pins glob@""10.4.2"", which does not allow 14.0.2. Upgrading glob on its own will not work; wait for a @nestjs/cli release that depends on glob >= 14.0.2, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls glob`
+- **nuxt@3.13.2** installs `glob@13.0.6` (indirect)
+  - Path: `nuxt@3.13.2 → nitropack@2.13.6 → @vercel/nft@1.11.1 → glob@13.0.6`
+  - Fixed in **14.0.2** (released 2026-10-27)
+  - **Wait for upstream**: @vercel/nft@1.11.1 requires glob@""^13.0.0"", which does not allow 14.0.2. The fix arrives only when @vercel/nft (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls glob`
+- **typeorm@0.3.20** installs `glob@10.5.0` (direct)
+  - Path: `typeorm@0.3.20 → glob@10.5.0`
+  - Fixed in **14.0.2** (released 2026-10-27)
+  - **Wait for upstream**: typeorm@0.3.20 pins glob@""^10.3.10"", which does not allow 14.0.2. Upgrading glob on its own will not work; wait for a typeorm release that depends on glob >= 14.0.2, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls glob`
+
+- **Fix:** `glob` fixed in **14.0.2** (released 2026-10-27); affected versions in our data: 10.4.2, 10.5.0, 13.0.6
+
+**GHSA-5j98-mcp5-4vw2** 🟧 HIGH · published 2025-11-17
+
+> glob CLI: Command injection via -c/--cmd executes matches with shell:true
+
+**Exposed (1):** `@nestjs/cli@10.4.5` (BASE)
+
+- **@nestjs/cli@10.4.5** installs `glob@10.4.2` (direct)
+  - Path: `@nestjs/cli@10.4.5 → glob@10.4.2`
+  - Fixed in **10.5.0** (released 2025-11-18)
+  - **Wait for upstream**: @nestjs/cli@10.4.5 pins glob@""10.4.2"", which does not allow 10.5.0. Upgrading glob on its own will not work; wait for a @nestjs/cli release that depends on glob >= 10.5.0, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls glob`
+
+- **Fix:** `glob` fixed in **10.5.0** (released 2025-11-18); affected versions in our data: 10.4.2",
+mnt-02-p2,maintainer,terse,glob maintainers,True,1.0,,,,[],True,[],package,structured,False,,15830,[],"[""isaacs""]","[[""isaacs""]]","### glob
+the most correct and second fastest glob implementation in JavaScript
+- Maintainers: 1 (isaacs) ⚠️ single maintainer
+- Last release: 2026-11-06
+- Used by (BASE): @angular/cli@18.2.9, @nestjs/cli@10.4.5, create-react-app@5.0.1, jest@29.7.0, nuxt@3.13.2, typeorm@0.3.20
+  - `@angular/cli@18.2.9 → pacote@18.0.6 → @npmcli/package-json@5.2.1 → glob@10.5.0`
+  - `@nestjs/cli@10.4.5 → glob@10.4.2`
+  - `create-react-app@5.0.1 → tar-pack@3.4.1 → rimraf@2.7.1 → glob@7.2.3`
+  - `jest@29.7.0 → @jest/core@29.7.0 → @jest/reporters@29.7.0 → glob@7.2.3`
+  - `nuxt@3.13.2 → nitropack@2.13.6 → @vercel/nft@1.11.1 → glob@13.0.6`
+- Advisories on stored versions: GHSA-3g3m-2fjr-6pw4 (MODERATE), GHSA-5j98-mcp5-4vw2 (HIGH)
+
+**GHSA-3g3m-2fjr-6pw4** 🟨 MODERATE · published 2026-10-30
+
+> Glob: AbortSignal cancellation bypass allows post-timeout filesystem traversal
+
+**Exposed (4):** `@angular/cli@18.2.9` (BASE), `@nestjs/cli@10.4.5` (BASE), `nuxt@3.13.2` (BASE), `typeorm@0.3.20` (BASE)
+
+- **@angular/cli@18.2.9** installs `glob@10.5.0` (indirect)
+  - Path: `@angular/cli@18.2.9 → pacote@18.0.6 → @npmcli/package-json@5.2.1 → glob@10.5.0`
+  - Fixed in **14.0.2** (released 2026-10-27)
+  - **Wait for upstream**: @npmcli/package-json@5.2.1 requires glob@""^10.2.2"", which does not allow 14.0.2. The fix arrives only when @npmcli/package-json (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls glob`
+- **@nestjs/cli@10.4.5** installs `glob@10.4.2` (direct)
+  - Path: `@nestjs/cli@10.4.5 → glob@10.4.2`
+  - Fixed in **14.0.2** (released 2026-10-27)
+  - **Wait for upstream**: @nestjs/cli@10.4.5 pins glob@""10.4.2"", which does not allow 14.0.2. Upgrading glob on its own will not work; wait for a @nestjs/cli release that depends on glob >= 14.0.2, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls glob`
+- **nuxt@3.13.2** installs `glob@13.0.6` (indirect)
+  - Path: `nuxt@3.13.2 → nitropack@2.13.6 → @vercel/nft@1.11.1 → glob@13.0.6`
+  - Fixed in **14.0.2** (released 2026-10-27)
+  - **Wait for upstream**: @vercel/nft@1.11.1 requires glob@""^13.0.0"", which does not allow 14.0.2. The fix arrives only when @vercel/nft (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls glob`
+- **typeorm@0.3.20** installs `glob@10.5.0` (direct)
+  - Path: `typeorm@0.3.20 → glob@10.5.0`
+  - Fixed in **14.0.2** (released 2026-10-27)
+  - **Wait for upstream**: typeorm@0.3.20 pins glob@""^10.3.10"", which does not allow 14.0.2. Upgrading glob on its own will not work; wait for a typeorm release that depends on glob >= 14.0.2, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls glob`
+
+- **Fix:** `glob` fixed in **14.0.2** (released 2026-10-27); affected versions in our data: 10.4.2, 10.5.0, 13.0.6
+
+**GHSA-5j98-mcp5-4vw2** 🟧 HIGH · published 2025-11-17
+
+> glob CLI: Command injection via -c/--cmd executes matches with shell:true
+
+**Exposed (1):** `@nestjs/cli@10.4.5` (BASE)
+
+- **@nestjs/cli@10.4.5** installs `glob@10.4.2` (direct)
+  - Path: `@nestjs/cli@10.4.5 → glob@10.4.2`
+  - Fixed in **10.5.0** (released 2025-11-18)
+  - **Wait for upstream**: @nestjs/cli@10.4.5 pins glob@""10.4.2"", which does not allow 10.5.0. Upgrading glob on its own will not work; wait for a @nestjs/cli release that depends on glob >= 10.5.0, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls glob`
+
+- **Fix:** `glob` fixed in **10.5.0** (released 2025-11-18); affected versions in our data: 10.4.2",
+mnt-02-p3,maintainer,indirect,"Before we rely on glob, who actually maintains it?",True,1.0,,,,[],True,[],package,structured,False,,15775,[],"[""isaacs""]","[[""isaacs""]]","### glob
+the most correct and second fastest glob implementation in JavaScript
+- Maintainers: 1 (isaacs) ⚠️ single maintainer
+- Last release: 2026-11-06
+- Used by (BASE): @angular/cli@18.2.9, @nestjs/cli@10.4.5, create-react-app@5.0.1, jest@29.7.0, nuxt@3.13.2, typeorm@0.3.20
+  - `@angular/cli@18.2.9 → pacote@18.0.6 → @npmcli/package-json@5.2.1 → glob@10.5.0`
+  - `@nestjs/cli@10.4.5 → glob@10.4.2`
+  - `create-react-app@5.0.1 → tar-pack@3.4.1 → rimraf@2.7.1 → glob@7.2.3`
+  - `jest@29.7.0 → @jest/core@29.7.0 → @jest/reporters@29.7.0 → glob@7.2.3`
+  - `nuxt@3.13.2 → nitropack@2.13.6 → @vercel/nft@1.11.1 → glob@13.0.6`
+- Advisories on stored versions: GHSA-3g3m-2fjr-6pw4 (MODERATE), GHSA-5j98-mcp5-4vw2 (HIGH)
+
+**GHSA-3g3m-2fjr-6pw4** 🟨 MODERATE · published 2026-10-30
+
+> Glob: AbortSignal cancellation bypass allows post-timeout filesystem traversal
+
+**Exposed (4):** `@angular/cli@18.2.9` (BASE), `@nestjs/cli@10.4.5` (BASE), `nuxt@3.13.2` (BASE), `typeorm@0.3.20` (BASE)
+
+- **@angular/cli@18.2.9** installs `glob@10.5.0` (indirect)
+  - Path: `@angular/cli@18.2.9 → pacote@18.0.6 → @npmcli/package-json@5.2.1 → glob@10.5.0`
+  - Fixed in **14.0.2** (released 2026-10-27)
+  - **Wait for upstream**: @npmcli/package-json@5.2.1 requires glob@""^10.2.2"", which does not allow 14.0.2. The fix arrives only when @npmcli/package-json (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls glob`
+- **@nestjs/cli@10.4.5** installs `glob@10.4.2` (direct)
+  - Path: `@nestjs/cli@10.4.5 → glob@10.4.2`
+  - Fixed in **14.0.2** (released 2026-10-27)
+  - **Wait for upstream**: @nestjs/cli@10.4.5 pins glob@""10.4.2"", which does not allow 14.0.2. Upgrading glob on its own will not work; wait for a @nestjs/cli release that depends on glob >= 14.0.2, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls glob`
+- **nuxt@3.13.2** installs `glob@13.0.6` (indirect)
+  - Path: `nuxt@3.13.2 → nitropack@2.13.6 → @vercel/nft@1.11.1 → glob@13.0.6`
+  - Fixed in **14.0.2** (released 2026-10-27)
+  - **Wait for upstream**: @vercel/nft@1.11.1 requires glob@""^13.0.0"", which does not allow 14.0.2. The fix arrives only when @vercel/nft (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls glob`
+- **typeorm@0.3.20** installs `glob@10.5.0` (direct)
+  - Path: `typeorm@0.3.20 → glob@10.5.0`
+  - Fixed in **14.0.2** (released 2026-10-27)
+  - **Wait for upstream**: typeorm@0.3.20 pins glob@""^10.3.10"", which does not allow 14.0.2. Upgrading glob on its own will not work; wait for a typeorm release that depends on glob >= 14.0.2, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls glob`
+
+- **Fix:** `glob` fixed in **14.0.2** (released 2026-10-27); affected versions in our data: 10.4.2, 10.5.0, 13.0.6
+
+**GHSA-5j98-mcp5-4vw2** 🟧 HIGH · published 2025-11-17
+
+> glob CLI: Command injection via -c/--cmd executes matches with shell:true
+
+**Exposed (1):** `@nestjs/cli@10.4.5` (BASE)
+
+- **@nestjs/cli@10.4.5** installs `glob@10.4.2` (direct)
+  - Path: `@nestjs/cli@10.4.5 → glob@10.4.2`
+  - Fixed in **10.5.0** (released 2025-11-18)
+  - **Wait for upstream**: @nestjs/cli@10.4.5 pins glob@""10.4.2"", which does not allow 10.5.0. Upgrading glob on its own will not work; wait for a @nestjs/cli release that depends on glob >= 10.5.0, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls glob`
+
+- **Fix:** `glob` fixed in **10.5.0** (released 2025-11-18); affected versions in our data: 10.4.2",
+conc-01-p1,concentration,casual,Which dependencies are shared by the most tools?,True,,,,,[],True,[],concentration,structured,False,,77,[],[],[],"### Packages the most tools rest on (snapshot BASE)
+| Package version | Tools above it | Maintainers | Last release |
+|---|---|---|---|",
+conc-01-p2,concentration,casual,What are the most common transitive dependencies across the tracked tools?,True,,,,,[],True,[],concentration,structured,False,,72,[],[],[],"### Packages the most tools rest on (snapshot BASE)
+| Package version | Tools above it | Maintainers | Last release |
+|---|---|---|---|",
+conc-01-p3,concentration,terse,top shared dependencies,True,,,,,[],True,[],concentration,structured,False,,80,[],[],[],"### Packages the most tools rest on (snapshot BASE)
+| Package version | Tools above it | Maintainers | Last release |
+|---|---|---|---|",
+conc-01-p4,concentration,indirect,"If one package broke, which ones would hit the most tracked tools?",True,,,,,[],True,[],concentration,structured,False,,82,[],[],[],"### Packages the most tools rest on (snapshot BASE)
+| Package version | Tools above it | Maintainers | Last release |
+|---|---|---|---|",

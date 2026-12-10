@@ -1,0 +1,1634 @@
+﻿id,category,style,question,pass,fact_score,verdict_expected,verdict_got,verdict_ok,halluc_ids,tool_ok,tools_called,intent,mode,fallback,fallback_reason,elapsed_ms,missing_facts,expected_facts,sql_result,answer,error
+adv-01-p1,advisory,casual,tell me about GHSA-fxqj-rqcc-2cmp - how bad is it and what's the fix?,True,1.0,,no,,[],True,[],advisory,structured,False,,1,[],"[""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", [""postcss""], [""8.5.23""]]","[[""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", ""npm:postcss@8.4.31"", ""8.5.23""], [""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", ""npm:postcss@8.5.8"", ""8.5.23""], [""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", ""npm:postcss@8.5.6"", ""8.5.23""], [""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", ""npm:postcss@8.5.3"", ""8.5.23""], [""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", ""npm:postcss@8.4.47"", ""8.5.23""], [""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", ""npm:postcss@8.4.14"", ""8.5.23""]]","Snapshot: **W2026_47**
+
+**GHSA-fxqj-rqcc-2cmp** 🟨 MODERATE · published 2026-08-03
+
+> PostCSS: incomplete fix of GHSA-6g55-p6wh-862q — attacker-controlled sourceMappingURL reads arbitrary .map files when `from` is unset
+
+No tool in the selected snapshot installs an affected version.
+
+- **Fix:** `postcss` fixed in **8.5.23** (released 2026-07-24); affected versions in our data: 8.4.14, 8.4.30, 8.4.31, 8.4.47, 8.5.3, 8.5.6 and 1 more
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| 12MO | next@15.5.3, nuxt@4.1.2, vite@7.1.7 |
+| 18MO | next@15.2.3, nuxt@3.16.1, vite@6.2.2 |
+| 24MO | next@14.2.13, nuxt@3.13.2, vite@5.4.7 |
+| 36MO | next@13.5.2, nuxt@3.7.3, vite@4.4.9 |
+| 6MO | next@16.2.1, nuxt@4.4.2, vite@8.0.1 |
+| BASE | next@14.2.15 |
+
+</details>",
+adv-01-p2,advisory,terse,GHSA-fxqj-rqcc-2cmp severity and fixed version,True,1.0,,no,,[],True,[],advisory,structured,False,,0,[],"[""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", [""postcss""], [""8.5.23""]]","[[""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", ""npm:postcss@8.4.31"", ""8.5.23""], [""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", ""npm:postcss@8.5.8"", ""8.5.23""], [""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", ""npm:postcss@8.5.6"", ""8.5.23""], [""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", ""npm:postcss@8.5.3"", ""8.5.23""], [""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", ""npm:postcss@8.4.47"", ""8.5.23""], [""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", ""npm:postcss@8.4.14"", ""8.5.23""]]","Snapshot: **W2026_47**
+
+**GHSA-fxqj-rqcc-2cmp** 🟨 MODERATE · published 2026-08-03
+
+> PostCSS: incomplete fix of GHSA-6g55-p6wh-862q — attacker-controlled sourceMappingURL reads arbitrary .map files when `from` is unset
+
+No tool in the selected snapshot installs an affected version.
+
+- **Fix:** `postcss` fixed in **8.5.23** (released 2026-07-24); affected versions in our data: 8.4.14, 8.4.30, 8.4.31, 8.4.47, 8.5.3, 8.5.6 and 1 more
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| 12MO | next@15.5.3, nuxt@4.1.2, vite@7.1.7 |
+| 18MO | next@15.2.3, nuxt@3.16.1, vite@6.2.2 |
+| 24MO | next@14.2.13, nuxt@3.13.2, vite@5.4.7 |
+| 36MO | next@13.5.2, nuxt@3.7.3, vite@4.4.9 |
+| 6MO | next@16.2.1, nuxt@4.4.2, vite@8.0.1 |
+| BASE | next@14.2.15 |
+
+</details>",
+adv-01-p3,advisory,casual,Is GHSA-fxqj-rqcc-2cmp serious? What version should I upgrade to?,True,1.0,,no,,[],True,[],advisory,structured,False,,0,[],"[""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", [""postcss""], [""8.5.23""]]","[[""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", ""npm:postcss@8.4.31"", ""8.5.23""], [""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", ""npm:postcss@8.5.8"", ""8.5.23""], [""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", ""npm:postcss@8.5.6"", ""8.5.23""], [""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", ""npm:postcss@8.5.3"", ""8.5.23""], [""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", ""npm:postcss@8.4.47"", ""8.5.23""], [""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", ""npm:postcss@8.4.14"", ""8.5.23""]]","Snapshot: **W2026_47**
+
+**GHSA-fxqj-rqcc-2cmp** 🟨 MODERATE · published 2026-08-03
+
+> PostCSS: incomplete fix of GHSA-6g55-p6wh-862q — attacker-controlled sourceMappingURL reads arbitrary .map files when `from` is unset
+
+No tool in the selected snapshot installs an affected version.
+
+- **Fix:** `postcss` fixed in **8.5.23** (released 2026-07-24); affected versions in our data: 8.4.14, 8.4.30, 8.4.31, 8.4.47, 8.5.3, 8.5.6 and 1 more
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| 12MO | next@15.5.3, nuxt@4.1.2, vite@7.1.7 |
+| 18MO | next@15.2.3, nuxt@3.16.1, vite@6.2.2 |
+| 24MO | next@14.2.13, nuxt@3.13.2, vite@5.4.7 |
+| 36MO | next@13.5.2, nuxt@3.7.3, vite@4.4.9 |
+| 6MO | next@16.2.1, nuxt@4.4.2, vite@8.0.1 |
+| BASE | next@14.2.15 |
+
+</details>",
+adv-01-p4,advisory,indirect,"A scanner flagged GHSA-fxqj-rqcc-2cmp. What does it mean, how severe is it and which version fixes it?",True,1.0,,no,,[],True,[],advisory,structured,False,,1,[],"[""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", [""postcss""], [""8.5.23""]]","[[""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", ""npm:postcss@8.4.31"", ""8.5.23""], [""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", ""npm:postcss@8.5.8"", ""8.5.23""], [""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", ""npm:postcss@8.5.6"", ""8.5.23""], [""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", ""npm:postcss@8.5.3"", ""8.5.23""], [""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", ""npm:postcss@8.4.47"", ""8.5.23""], [""GHSA-fxqj-rqcc-2cmp"", ""MODERATE"", ""npm:postcss@8.4.14"", ""8.5.23""]]","Snapshot: **W2026_47**
+
+**GHSA-fxqj-rqcc-2cmp** 🟨 MODERATE · published 2026-08-03
+
+> PostCSS: incomplete fix of GHSA-6g55-p6wh-862q — attacker-controlled sourceMappingURL reads arbitrary .map files when `from` is unset
+
+No tool in the selected snapshot installs an affected version.
+
+- **Fix:** `postcss` fixed in **8.5.23** (released 2026-07-24); affected versions in our data: 8.4.14, 8.4.30, 8.4.31, 8.4.47, 8.5.3, 8.5.6 and 1 more
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| 12MO | next@15.5.3, nuxt@4.1.2, vite@7.1.7 |
+| 18MO | next@15.2.3, nuxt@3.16.1, vite@6.2.2 |
+| 24MO | next@14.2.13, nuxt@3.13.2, vite@5.4.7 |
+| 36MO | next@13.5.2, nuxt@3.7.3, vite@4.4.9 |
+| 6MO | next@16.2.1, nuxt@4.4.2, vite@8.0.1 |
+| BASE | next@14.2.15 |
+
+</details>",
+adv-02-p1,advisory,casual,tell me about GHSA-rq7h-c2jc-7f22 - how bad is it and what's the fix?,True,1.0,,no,,[],True,[],advisory,structured,False,,5,[],"[""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", [""vite""], [""6.4.4"", ""7.3.7"", ""8.1.6"", ""8.3.3""]]","[[""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", ""npm:vite@6.4.3"", ""6.4.4""], [""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", ""npm:vite@5.4.21"", ""6.4.4""], [""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", ""npm:vite@5.4.9"", ""6.4.4""], [""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", ""npm:vite@8.3.0"", ""8.3.3""], [""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", ""npm:vite@7.3.1"", ""7.3.7""], [""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", ""npm:vite@8.0.1"", ""8.1.6""]]","Snapshot: **W2026_47**
+
+**GHSA-rq7h-c2jc-7f22** 🟨 MODERATE · published 2026-10-21
+
+> Vite: Files outside `server.fs.allow` could be served when project paths match system paths on non-Windows machine
+
+No tool in the selected snapshot installs an affected version.
+
+- **Fix:** `vite` fixed in **6.4.4** (released 2026-10-06); affected versions in our data: 4.4.9, 5.4.7, 5.4.9, 5.4.21, 6.2.2, 6.4.3
+- **Fix:** `vite` fixed in **7.3.7** (released 2026-10-06); affected versions in our data: 7.1.7, 7.3.1
+- **Fix:** `vite` fixed in **8.1.6** (released 2026-10-06); affected versions in our data: 8.0.1
+- **Fix:** `vite` fixed in **8.3.3** (released 2026-10-06); affected versions in our data: 8.3.0
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| 12MO | nuxt@4.1.2, vite@7.1.7 |
+| 18MO | nuxt@3.16.1, vite@6.2.2 |
+| 24MO | nuxt@3.13.2, vite@5.4.7 |
+| 36MO | nuxt@3.7.3, vite@4.4.9 |
+| 6MO | nuxt@4.4.2, vite@8.0.1 |
+| BASE | nuxt@3.13.2, vite@5.4.9 |
+| CUR | nuxt@4.5.2, vite@8.3.0 |
+
+</details>",
+adv-02-p2,advisory,terse,GHSA-rq7h-c2jc-7f22 severity and fixed version,True,1.0,,no,,[],True,[],advisory,structured,False,,3,[],"[""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", [""vite""], [""6.4.4"", ""7.3.7"", ""8.1.6"", ""8.3.3""]]","[[""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", ""npm:vite@6.4.3"", ""6.4.4""], [""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", ""npm:vite@5.4.21"", ""6.4.4""], [""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", ""npm:vite@5.4.9"", ""6.4.4""], [""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", ""npm:vite@8.3.0"", ""8.3.3""], [""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", ""npm:vite@7.3.1"", ""7.3.7""], [""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", ""npm:vite@8.0.1"", ""8.1.6""]]","Snapshot: **W2026_47**
+
+**GHSA-rq7h-c2jc-7f22** 🟨 MODERATE · published 2026-10-21
+
+> Vite: Files outside `server.fs.allow` could be served when project paths match system paths on non-Windows machine
+
+No tool in the selected snapshot installs an affected version.
+
+- **Fix:** `vite` fixed in **6.4.4** (released 2026-10-06); affected versions in our data: 4.4.9, 5.4.7, 5.4.9, 5.4.21, 6.2.2, 6.4.3
+- **Fix:** `vite` fixed in **7.3.7** (released 2026-10-06); affected versions in our data: 7.1.7, 7.3.1
+- **Fix:** `vite` fixed in **8.1.6** (released 2026-10-06); affected versions in our data: 8.0.1
+- **Fix:** `vite` fixed in **8.3.3** (released 2026-10-06); affected versions in our data: 8.3.0
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| 12MO | nuxt@4.1.2, vite@7.1.7 |
+| 18MO | nuxt@3.16.1, vite@6.2.2 |
+| 24MO | nuxt@3.13.2, vite@5.4.7 |
+| 36MO | nuxt@3.7.3, vite@4.4.9 |
+| 6MO | nuxt@4.4.2, vite@8.0.1 |
+| BASE | nuxt@3.13.2, vite@5.4.9 |
+| CUR | nuxt@4.5.2, vite@8.3.0 |
+
+</details>",
+adv-02-p3,advisory,casual,Is GHSA-rq7h-c2jc-7f22 serious? What version should I upgrade to?,True,1.0,,no,,[],True,[],advisory,structured,False,,3,[],"[""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", [""vite""], [""6.4.4"", ""7.3.7"", ""8.1.6"", ""8.3.3""]]","[[""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", ""npm:vite@6.4.3"", ""6.4.4""], [""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", ""npm:vite@5.4.21"", ""6.4.4""], [""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", ""npm:vite@5.4.9"", ""6.4.4""], [""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", ""npm:vite@8.3.0"", ""8.3.3""], [""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", ""npm:vite@7.3.1"", ""7.3.7""], [""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", ""npm:vite@8.0.1"", ""8.1.6""]]","Snapshot: **W2026_47**
+
+**GHSA-rq7h-c2jc-7f22** 🟨 MODERATE · published 2026-10-21
+
+> Vite: Files outside `server.fs.allow` could be served when project paths match system paths on non-Windows machine
+
+No tool in the selected snapshot installs an affected version.
+
+- **Fix:** `vite` fixed in **6.4.4** (released 2026-10-06); affected versions in our data: 4.4.9, 5.4.7, 5.4.9, 5.4.21, 6.2.2, 6.4.3
+- **Fix:** `vite` fixed in **7.3.7** (released 2026-10-06); affected versions in our data: 7.1.7, 7.3.1
+- **Fix:** `vite` fixed in **8.1.6** (released 2026-10-06); affected versions in our data: 8.0.1
+- **Fix:** `vite` fixed in **8.3.3** (released 2026-10-06); affected versions in our data: 8.3.0
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| 12MO | nuxt@4.1.2, vite@7.1.7 |
+| 18MO | nuxt@3.16.1, vite@6.2.2 |
+| 24MO | nuxt@3.13.2, vite@5.4.7 |
+| 36MO | nuxt@3.7.3, vite@4.4.9 |
+| 6MO | nuxt@4.4.2, vite@8.0.1 |
+| BASE | nuxt@3.13.2, vite@5.4.9 |
+| CUR | nuxt@4.5.2, vite@8.3.0 |
+
+</details>",
+adv-02-p4,advisory,indirect,"A scanner flagged GHSA-rq7h-c2jc-7f22. What does it mean, how severe is it and which version fixes it?",True,1.0,,no,,[],True,[],advisory,structured,False,,3,[],"[""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", [""vite""], [""6.4.4"", ""7.3.7"", ""8.1.6"", ""8.3.3""]]","[[""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", ""npm:vite@6.4.3"", ""6.4.4""], [""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", ""npm:vite@5.4.21"", ""6.4.4""], [""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", ""npm:vite@5.4.9"", ""6.4.4""], [""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", ""npm:vite@8.3.0"", ""8.3.3""], [""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", ""npm:vite@7.3.1"", ""7.3.7""], [""GHSA-rq7h-c2jc-7f22"", ""MODERATE"", ""npm:vite@8.0.1"", ""8.1.6""]]","Snapshot: **W2026_47**
+
+**GHSA-rq7h-c2jc-7f22** 🟨 MODERATE · published 2026-10-21
+
+> Vite: Files outside `server.fs.allow` could be served when project paths match system paths on non-Windows machine
+
+No tool in the selected snapshot installs an affected version.
+
+- **Fix:** `vite` fixed in **6.4.4** (released 2026-10-06); affected versions in our data: 4.4.9, 5.4.7, 5.4.9, 5.4.21, 6.2.2, 6.4.3
+- **Fix:** `vite` fixed in **7.3.7** (released 2026-10-06); affected versions in our data: 7.1.7, 7.3.1
+- **Fix:** `vite` fixed in **8.1.6** (released 2026-10-06); affected versions in our data: 8.0.1
+- **Fix:** `vite` fixed in **8.3.3** (released 2026-10-06); affected versions in our data: 8.3.0
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| 12MO | nuxt@4.1.2, vite@7.1.7 |
+| 18MO | nuxt@3.16.1, vite@6.2.2 |
+| 24MO | nuxt@3.13.2, vite@5.4.7 |
+| 36MO | nuxt@3.7.3, vite@4.4.9 |
+| 6MO | nuxt@4.4.2, vite@8.0.1 |
+| BASE | nuxt@3.13.2, vite@5.4.9 |
+| CUR | nuxt@4.5.2, vite@8.3.0 |
+
+</details>",
+app-01-p1,app_exposure,casual,Does cypress 13.2.0 have any known security issues?,True,1.0,yes,yes,True,[],True,[],app,structured,False,,30,[],"[[""GHSA-23c5-xmqv-rm74"", ""GHSA-3jxr-9vmj-r5cp"", ""GHSA-3ppc-4f35-3m26"", ""GHSA-3xgq-45jj-v275"", ""GHSA-4mjr-xmp4-gh2g"", ""GHSA-52f5-9888-hmc6"", ""GHSA-6j4f-fj2g-mc7p"", ""GHSA-6pq8-jhm2-2vcw"", ""GHSA-6rw7-vpxm-498p"", ""GHSA-7pqw-9j4j-h8q3"", ""GHSA-7r86-cg39-jmmj"", ""GHSA-f886-m6hf-6m8v"", ""GHSA-fjxv-7rqg-78g4"", ""GHSA-hmw2-7cc7-3qxx"", ""GHSA-jmr9-qjv8-65gv"", ""GHSA-mh99-v99m-4gvg"", ""GHSA-ph9p-34f9-6g65"", ""GHSA-q2hr-2g5m-vwhr"", ""GHSA-qhr7-859c-m2p7"", ""GHSA-r5fr-rjxr-66jc"", ""GHSA-rgw5-rvv9-x895"", ""GHSA-v6h2-p8h4-qcjw"", ""GHSA-w5hq-g745-h8pq"", ""GHSA-w7fw-mjwx-w883"", ""GHSA-xxjr-mmjv-4gpg""]]","[[""GHSA-7pqw-9j4j-h8q3"", ""HIGH"", ""npm:extract-zip@2.0.1"", null, ""DIRECT""], [""GHSA-jmr9-qjv8-65gv"", ""HIGH"", ""npm:extract-zip@2.0.1"", null, ""DIRECT""], [""GHSA-w5hq-g745-h8pq"", ""MODERATE"", ""npm:uuid@8.3.2"", ""11.1.1"", ""INDIRECT""], [""GHSA-r5fr-rjxr-66jc"", ""HIGH"", ""npm:lodash@4.17.21"", ""4.18.0"", ""DIRECT""], [""GHSA-xxjr-mmjv-4gpg"", ""MODERATE"", ""npm:lodash@4.17.21"", ""4.17.23"", ""DIRECT""], [""GHSA-23c5-xmqv-rm74"", ""HIGH"", ""npm:minimatch@3.1.2"", ""3.1.4"", ""INDIRECT""]]","### cypress@13.2.0 (snapshot 36MO)
+**Yes, cypress@13.2.0 is affected by 25 active advisories** in its dependency tree (CRITICAL 1, HIGH 14, MODERATE 7, LOW 3).
+
+| Advisory | Severity | Affected version(s) | Summary |
+|---|---|---|---|
+| GHSA-fjxv-7rqg-78g4 | CRITICAL | form-data@2.3.3 | form-data uses unsafe random function in form-data for choosing boundary |
+| GHSA-23c5-xmqv-rm74 | HIGH | minimatch@3.1.2 | minimatch ReDoS: nested *() extglobs generate catastrophically backtracking regular expres |
+| GHSA-3jxr-9vmj-r5cp | HIGH | brace-expansion@1.1.11 | brace-expansion: DoS via exponential-time expansion of consecutive non-expanding {} groups |
+| GHSA-3ppc-4f35-3m26 | HIGH | minimatch@3.1.2 | minimatch has a ReDoS via repeated wildcards with non-matching literal in pattern |
+| GHSA-3xgq-45jj-v275 | HIGH | cross-spawn@7.0.3 | Regular Expression Denial of Service (ReDoS) in cross-spawn |
+| GHSA-6j4f-fj2g-mc7p | HIGH | brace-expansion@1.1.11 | brace-expansion: DoS via uncontrolled recursion in parseCommaParts causing stack exhaustio |
+| GHSA-7pqw-9j4j-h8q3 | HIGH | extract-zip@2.0.1 | extract-zip allows arbitrary file writes through symlink archive entries |
+| GHSA-7r86-cg39-jmmj | HIGH | minimatch@3.1.2 | minimatch has ReDoS: matchOne() combinatorial backtracking via multiple non-adjacent GLOBS |
+| GHSA-hmw2-7cc7-3qxx | HIGH | form-data@2.3.3 | form-data: CRLF injection in form-data via unescaped multipart field names and filenames |
+| GHSA-jmr9-qjv8-65gv | HIGH | extract-zip@2.0.1 | extract-zip unvalidated symlink path traversal |
+| GHSA-mh99-v99m-4gvg | HIGH | brace-expansion@1.1.11 | brace-expansion: DoS via unbounded expansion length causing an out-of-memory process crash |
+| GHSA-ph9p-34f9-6g65 | HIGH | tmp@0.2.1 | tmp has Path Traversal via unsanitized prefix/postfix that enables directory escape |
+| GHSA-qhr7-859c-m2p7 | HIGH | brace-expansion@1.1.11 | brace-expansion: DoS via uncontrolled recursion on nested brace groups causing stack exhau |
+| GHSA-r5fr-rjxr-66jc | HIGH | lodash@4.17.21 | lodash vulnerable to Code Injection via `_.template` imports key names |
+| GHSA-rgw5-rvv9-x895 | HIGH | brace-expansion@1.1.11 | brace-expansion: DoS via unbounded intermediate arrays, bypassing the CVE-2026-14257 mitig |
+| GHSA-4mjr-xmp4-gh2g | MODERATE | qs@6.10.4 | qs: Denial of Service via Attacker Controlled isBuffer |
+| GHSA-6pq8-jhm2-2vcw | MODERATE | qs@6.10.4 | qs : qs.stringify with arrayFormat 'comma' throws an uncaught TypeError on array elements  |
+| GHSA-6rw7-vpxm-498p | MODERATE | qs@6.10.4 | qs's arrayLimit bypass in its bracket notation allows DoS via memory exhaustion |
+| GHSA-f886-m6hf-6m8v | MODERATE | brace-expansion@1.1.11 | brace-expansion: Zero-step sequence causes process hang and memory exhaustion |
+| GHSA-q2hr-2g5m-vwhr | MODERATE | brace-expansion@1.1.11 | brace-expansion: Quadratic-time expansion of the `{a},b}` rewrite causes CPU denial of ser |
+
+**Most severe, with paths and fixes:**
+
+**GHSA-fjxv-7rqg-78g4** 🟥 CRITICAL · published 2025-07-21
+
+> form-data uses unsafe random function in form-data for choosing boundary
+
+**Exposed (1):** `cypress@13.2.0` (36MO)
+
+- **cypress@13.2.0** installs `form-data@2.3.3` (indirect)
+  - Path: `cypress@13.2.0 → @cypress/request@3.0.1 → form-data@2.3.3`
+  - Fixed in **2.5.4** (released 2025-07-17)
+  - **Wait for upstream**: @cypress/request@3.0.1 requires form-data@""~2.3.2"", which does not allow 2.5.4. The fix arrives only when @cypress/request (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls form-data`
+  - Upgrade target: cypress@13.15.0 (snapshot BASE) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 36MO: storybook@7.4.4
+
+- **Fix:** `form-data` fixed in **2.5.4** (released 2025-07-17); affected versions in our data: 2.3.3
+- **Fix:** `form-data` fixed in **4.0.4** (released 2025-07-17); affected versions in our data: 4.0.0, 4.0.2
+
+**GHSA-23c5-xmqv-rm74** 🟧 HIGH · CVSS 7.5 · published 2026-02-26
+
+> minimatch ReDoS: nested *() extglobs generate catastrophically backtracking regular expressions
+
+**Exposed (1):** `cypress@13.2.0` (36MO)
+
+- **cypress@13.2.0** installs `minimatch@3.1.2` (indirect)
+  - Path: `cypress@13.2.0 → tmp@0.2.1 → rimraf@3.0.2 → glob@7.2.3 → minimatch@3.1.2`
+  - Fixed in **3.1.4** (released 2026-02-25)
+  - **Upgrade ourselves**: glob@7.2.3 asks for minimatch@""^3.1.1"", which allows the fixed version 3.1.4. Refreshing the lockfile (or `npm update minimatch`) pulls it in.
+  - Confirm on your side: `npm ls minimatch`
+  - Upgrade target: cypress@13.14.2 (snapshot 24MO) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 36MO: @angular/cli@16.2.3, @nestjs/cli@10.1.18, create-react-app@5.0.1, eslint@8.50.0, jest@29.7.0, nodemon@3.0.1, nuxt@3.7.3, pm2@5.3.0, storybook@7.4.4, typeorm@0.3.17
+
+- **Fix:** `minimatch` fixed in **3.1.4** (released 2026-02-25); affected versions in our data: 3.0.8, 3.1.2
+- **Fix:** `minimatch` fixed in **5.1.8** (released 2026-02-25); affected versions in our data: 5.1.6
+- **Fix:** `minimatch` fixed in **8.0.6** (released 2026-02-25); affected versions in our data: 8.0.4
+- **Fix:** `minimatch` fixed in **9.0.7** (released 2026-02-25); affected versions in our data: 9.0.3, 9.0.5
+- (1 more affected packages)
+
+**GHSA-3jxr-9vmj-r5cp** 🟧 HIGH · CVSS 5.3 · published 2026-07-20
+
+> brace-expansion: DoS via exponential-time expansion of consecutive non-expanding {} groups
+
+**Exposed (1):** `cypress@13.2.0` (36MO)
+
+- **cypress@13.2.0** installs `brace-expansion@1.1.11` (indirect)
+  - Path: `cypress@13.2.0 → tmp@0.2.1 → rimraf@3.0.2 → glob@7.2.3 → minimatch@3.1.2 → brace-expansion@1.1.11`
+  - Fixed in **1.1.16** (released 2026-07-08)
+  - **Upgrade ourselves**: minimatch@3.1.2 asks for brace-expansion@""^1.1.7"", which allows the fixed version 1.1.16. Refreshing the lockfile (or `npm update brace-expansion`) pulls it in.
+  - Confirm on your side: `npm ls brace-expansion`
+  - Upgrade target: cypress@13.14.2 (snapshot 24MO) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 36MO: @angular/cli@16.2.3, @nestjs/cli@10.1.18, create-react-app@5.0.1, eslint@8.50.0, jest@29.7.0, nodemon@3.0.1, nuxt@3.7.3, pm2@5.3.0, storybook@7.4.4, typeorm@0.3.17
+
+- **Fix:** `brace-expansion` fixed in **1.1.16** (released 2026-07-08); affected versions in our data: 1.1.11, 1.1.12
+- **Fix:** `brace-expansion` fixed in **2.1.2** (released 2026-07-08); affected versions in our data: 2.0.1, 2.0.2
+- **Fix:** `brace-expansion` fixed in **5.0.7** (released 2026-06-29); affected versions in our data: 5.0.4
+
+**GHSA-3ppc-4f35-3m26** 🟧 HIGH · published 2026-02-18
+
+> minimatch has a ReDoS via repeated wildcards with non-matching literal in pattern
+
+**Exposed (1):** `cypress@13.2.0` (36MO)
+
+- **cypress@13.2.0** installs `minimatch@3.1.2` (indirect)
+  - Path: `cypress@13.2.0 → tmp@0.2.1 → rimraf@3.0.2 → glob@7.2.3 → minimatch@3.1.2`
+  - Fixed in **3.1.3** (released 2026-02-22)
+  - **Upgrade ourselves**: glob@7.2.3 asks for minimatch@""^3.1.1"", which allows the fixed version 3.1.3. Refreshing the lockfile (or `npm update minimatch`) pulls it in.
+  - Confirm on your side: `npm ls minimatch`
+  - Upgrade target: cypress@13.14.2 (snapshot 24MO) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 36MO: @angular/cli@16.2.3, @nestjs/cli@10.1.18, create-react-app@5.0.1, eslint@8.50.0, jest@29.7.0, nodemon@3.0.1, nuxt@3.7.3, pm2@5.3.0, storybook@7.4.4, typeorm@0.3.17
+
+- **Fix:** `minimatch` fixed in **3.1.3** (released 2026-02-22); affected versions in our data: 3.0.8, 3.1.2
+- **Fix:** `minimatch` fixed in **5.1.7** (released 2026-02-22); affected versions in our data: 5.1.6
+- **Fix:** `minimatch` fixed in **8.0.5** (released 2026-02-22); affected versions in our data: 8.0.4
+- **Fix:** `minimatch` fixed in **9.0.6** (released 2026-02-22); affected versions in our data: 9.0.3, 9.0.5
+- (1 more affected packages)
+
+**✅ Action**
+
+1. Confirm what your project really installs: `npm ls form-data`, `npm ls minimatch`, `npm ls brace-expansion`.
+2. GHSA-fjxv-7rqg-78g4 (`form-data@2.3.3`): wait for `@cypress/request` to allow `form-data >= 2.5.4` (`@cypress/request@3.0.1` accepts only `""~2.3.2""`); an npm `overrides` entry is the stop-gap (⚠️ untested combination).
+3. GHSA-23c5-xmqv-rm74 (`minimatch@3.1.2`): run `npm update minimatch` to get minimatch@3.1.4 (already allowed).
+4. GHSA-3jxr-9vmj-r5cp (`brace-expansion@1.1.11`): run `npm update brace-expansion` to get brace-expansion@1.1.16 (already allowed).
+5. GHSA-3ppc-4f35-3m26 (`minimatch@3.1.2`): run `npm update minimatch` to get minimatch@3.1.3 (already allowed).
+6. Lowest versions in our data without each advisory: **cypress@13.15.0** (GHSA-fjxv-7rqg-78g4); **cypress@13.14.2** (GHSA-23c5-xmqv-rm74, GHSA-3jxr-9vmj-r5cp, GHSA-3ppc-4f35-3m26).
+
+Covered versions: 13.15.0 (BASE), 16.1.0 (CUR), 15.12.0 (6MO), 15.2.0 (12MO), 14.2.0 (18MO), 13.14.2 (24MO), 13.2.0 (36MO), 16.3.0 (W2026_47)",
+app-01-p2,app_exposure,terse,cypress@13.2.0 vulnerabilities,True,1.0,yes,yes,True,[],True,[],app,structured,False,,28,[],"[[""GHSA-23c5-xmqv-rm74"", ""GHSA-3jxr-9vmj-r5cp"", ""GHSA-3ppc-4f35-3m26"", ""GHSA-3xgq-45jj-v275"", ""GHSA-4mjr-xmp4-gh2g"", ""GHSA-52f5-9888-hmc6"", ""GHSA-6j4f-fj2g-mc7p"", ""GHSA-6pq8-jhm2-2vcw"", ""GHSA-6rw7-vpxm-498p"", ""GHSA-7pqw-9j4j-h8q3"", ""GHSA-7r86-cg39-jmmj"", ""GHSA-f886-m6hf-6m8v"", ""GHSA-fjxv-7rqg-78g4"", ""GHSA-hmw2-7cc7-3qxx"", ""GHSA-jmr9-qjv8-65gv"", ""GHSA-mh99-v99m-4gvg"", ""GHSA-ph9p-34f9-6g65"", ""GHSA-q2hr-2g5m-vwhr"", ""GHSA-qhr7-859c-m2p7"", ""GHSA-r5fr-rjxr-66jc"", ""GHSA-rgw5-rvv9-x895"", ""GHSA-v6h2-p8h4-qcjw"", ""GHSA-w5hq-g745-h8pq"", ""GHSA-w7fw-mjwx-w883"", ""GHSA-xxjr-mmjv-4gpg""]]","[[""GHSA-7pqw-9j4j-h8q3"", ""HIGH"", ""npm:extract-zip@2.0.1"", null, ""DIRECT""], [""GHSA-jmr9-qjv8-65gv"", ""HIGH"", ""npm:extract-zip@2.0.1"", null, ""DIRECT""], [""GHSA-w5hq-g745-h8pq"", ""MODERATE"", ""npm:uuid@8.3.2"", ""11.1.1"", ""INDIRECT""], [""GHSA-r5fr-rjxr-66jc"", ""HIGH"", ""npm:lodash@4.17.21"", ""4.18.0"", ""DIRECT""], [""GHSA-xxjr-mmjv-4gpg"", ""MODERATE"", ""npm:lodash@4.17.21"", ""4.17.23"", ""DIRECT""], [""GHSA-23c5-xmqv-rm74"", ""HIGH"", ""npm:minimatch@3.1.2"", ""3.1.4"", ""INDIRECT""]]","### cypress@13.2.0 (snapshot 36MO)
+**Yes, cypress@13.2.0 is affected by 25 active advisories** in its dependency tree (CRITICAL 1, HIGH 14, MODERATE 7, LOW 3).
+
+| Advisory | Severity | Affected version(s) | Summary |
+|---|---|---|---|
+| GHSA-fjxv-7rqg-78g4 | CRITICAL | form-data@2.3.3 | form-data uses unsafe random function in form-data for choosing boundary |
+| GHSA-23c5-xmqv-rm74 | HIGH | minimatch@3.1.2 | minimatch ReDoS: nested *() extglobs generate catastrophically backtracking regular expres |
+| GHSA-3jxr-9vmj-r5cp | HIGH | brace-expansion@1.1.11 | brace-expansion: DoS via exponential-time expansion of consecutive non-expanding {} groups |
+| GHSA-3ppc-4f35-3m26 | HIGH | minimatch@3.1.2 | minimatch has a ReDoS via repeated wildcards with non-matching literal in pattern |
+| GHSA-3xgq-45jj-v275 | HIGH | cross-spawn@7.0.3 | Regular Expression Denial of Service (ReDoS) in cross-spawn |
+| GHSA-6j4f-fj2g-mc7p | HIGH | brace-expansion@1.1.11 | brace-expansion: DoS via uncontrolled recursion in parseCommaParts causing stack exhaustio |
+| GHSA-7pqw-9j4j-h8q3 | HIGH | extract-zip@2.0.1 | extract-zip allows arbitrary file writes through symlink archive entries |
+| GHSA-7r86-cg39-jmmj | HIGH | minimatch@3.1.2 | minimatch has ReDoS: matchOne() combinatorial backtracking via multiple non-adjacent GLOBS |
+| GHSA-hmw2-7cc7-3qxx | HIGH | form-data@2.3.3 | form-data: CRLF injection in form-data via unescaped multipart field names and filenames |
+| GHSA-jmr9-qjv8-65gv | HIGH | extract-zip@2.0.1 | extract-zip unvalidated symlink path traversal |
+| GHSA-mh99-v99m-4gvg | HIGH | brace-expansion@1.1.11 | brace-expansion: DoS via unbounded expansion length causing an out-of-memory process crash |
+| GHSA-ph9p-34f9-6g65 | HIGH | tmp@0.2.1 | tmp has Path Traversal via unsanitized prefix/postfix that enables directory escape |
+| GHSA-qhr7-859c-m2p7 | HIGH | brace-expansion@1.1.11 | brace-expansion: DoS via uncontrolled recursion on nested brace groups causing stack exhau |
+| GHSA-r5fr-rjxr-66jc | HIGH | lodash@4.17.21 | lodash vulnerable to Code Injection via `_.template` imports key names |
+| GHSA-rgw5-rvv9-x895 | HIGH | brace-expansion@1.1.11 | brace-expansion: DoS via unbounded intermediate arrays, bypassing the CVE-2026-14257 mitig |
+| GHSA-4mjr-xmp4-gh2g | MODERATE | qs@6.10.4 | qs: Denial of Service via Attacker Controlled isBuffer |
+| GHSA-6pq8-jhm2-2vcw | MODERATE | qs@6.10.4 | qs : qs.stringify with arrayFormat 'comma' throws an uncaught TypeError on array elements  |
+| GHSA-6rw7-vpxm-498p | MODERATE | qs@6.10.4 | qs's arrayLimit bypass in its bracket notation allows DoS via memory exhaustion |
+| GHSA-f886-m6hf-6m8v | MODERATE | brace-expansion@1.1.11 | brace-expansion: Zero-step sequence causes process hang and memory exhaustion |
+| GHSA-q2hr-2g5m-vwhr | MODERATE | brace-expansion@1.1.11 | brace-expansion: Quadratic-time expansion of the `{a},b}` rewrite causes CPU denial of ser |
+
+**Most severe, with paths and fixes:**
+
+**GHSA-fjxv-7rqg-78g4** 🟥 CRITICAL · published 2025-07-21
+
+> form-data uses unsafe random function in form-data for choosing boundary
+
+**Exposed (1):** `cypress@13.2.0` (36MO)
+
+- **cypress@13.2.0** installs `form-data@2.3.3` (indirect)
+  - Path: `cypress@13.2.0 → @cypress/request@3.0.1 → form-data@2.3.3`
+  - Fixed in **2.5.4** (released 2025-07-17)
+  - **Wait for upstream**: @cypress/request@3.0.1 requires form-data@""~2.3.2"", which does not allow 2.5.4. The fix arrives only when @cypress/request (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls form-data`
+  - Upgrade target: cypress@13.15.0 (snapshot BASE) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 36MO: storybook@7.4.4
+
+- **Fix:** `form-data` fixed in **2.5.4** (released 2025-07-17); affected versions in our data: 2.3.3
+- **Fix:** `form-data` fixed in **4.0.4** (released 2025-07-17); affected versions in our data: 4.0.0, 4.0.2
+
+**GHSA-23c5-xmqv-rm74** 🟧 HIGH · CVSS 7.5 · published 2026-02-26
+
+> minimatch ReDoS: nested *() extglobs generate catastrophically backtracking regular expressions
+
+**Exposed (1):** `cypress@13.2.0` (36MO)
+
+- **cypress@13.2.0** installs `minimatch@3.1.2` (indirect)
+  - Path: `cypress@13.2.0 → tmp@0.2.1 → rimraf@3.0.2 → glob@7.2.3 → minimatch@3.1.2`
+  - Fixed in **3.1.4** (released 2026-02-25)
+  - **Upgrade ourselves**: glob@7.2.3 asks for minimatch@""^3.1.1"", which allows the fixed version 3.1.4. Refreshing the lockfile (or `npm update minimatch`) pulls it in.
+  - Confirm on your side: `npm ls minimatch`
+  - Upgrade target: cypress@13.14.2 (snapshot 24MO) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 36MO: @angular/cli@16.2.3, @nestjs/cli@10.1.18, create-react-app@5.0.1, eslint@8.50.0, jest@29.7.0, nodemon@3.0.1, nuxt@3.7.3, pm2@5.3.0, storybook@7.4.4, typeorm@0.3.17
+
+- **Fix:** `minimatch` fixed in **3.1.4** (released 2026-02-25); affected versions in our data: 3.0.8, 3.1.2
+- **Fix:** `minimatch` fixed in **5.1.8** (released 2026-02-25); affected versions in our data: 5.1.6
+- **Fix:** `minimatch` fixed in **8.0.6** (released 2026-02-25); affected versions in our data: 8.0.4
+- **Fix:** `minimatch` fixed in **9.0.7** (released 2026-02-25); affected versions in our data: 9.0.3, 9.0.5
+- (1 more affected packages)
+
+**GHSA-3jxr-9vmj-r5cp** 🟧 HIGH · CVSS 5.3 · published 2026-07-20
+
+> brace-expansion: DoS via exponential-time expansion of consecutive non-expanding {} groups
+
+**Exposed (1):** `cypress@13.2.0` (36MO)
+
+- **cypress@13.2.0** installs `brace-expansion@1.1.11` (indirect)
+  - Path: `cypress@13.2.0 → tmp@0.2.1 → rimraf@3.0.2 → glob@7.2.3 → minimatch@3.1.2 → brace-expansion@1.1.11`
+  - Fixed in **1.1.16** (released 2026-07-08)
+  - **Upgrade ourselves**: minimatch@3.1.2 asks for brace-expansion@""^1.1.7"", which allows the fixed version 1.1.16. Refreshing the lockfile (or `npm update brace-expansion`) pulls it in.
+  - Confirm on your side: `npm ls brace-expansion`
+  - Upgrade target: cypress@13.14.2 (snapshot 24MO) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 36MO: @angular/cli@16.2.3, @nestjs/cli@10.1.18, create-react-app@5.0.1, eslint@8.50.0, jest@29.7.0, nodemon@3.0.1, nuxt@3.7.3, pm2@5.3.0, storybook@7.4.4, typeorm@0.3.17
+
+- **Fix:** `brace-expansion` fixed in **1.1.16** (released 2026-07-08); affected versions in our data: 1.1.11, 1.1.12
+- **Fix:** `brace-expansion` fixed in **2.1.2** (released 2026-07-08); affected versions in our data: 2.0.1, 2.0.2
+- **Fix:** `brace-expansion` fixed in **5.0.7** (released 2026-06-29); affected versions in our data: 5.0.4
+
+**GHSA-3ppc-4f35-3m26** 🟧 HIGH · published 2026-02-18
+
+> minimatch has a ReDoS via repeated wildcards with non-matching literal in pattern
+
+**Exposed (1):** `cypress@13.2.0` (36MO)
+
+- **cypress@13.2.0** installs `minimatch@3.1.2` (indirect)
+  - Path: `cypress@13.2.0 → tmp@0.2.1 → rimraf@3.0.2 → glob@7.2.3 → minimatch@3.1.2`
+  - Fixed in **3.1.3** (released 2026-02-22)
+  - **Upgrade ourselves**: glob@7.2.3 asks for minimatch@""^3.1.1"", which allows the fixed version 3.1.3. Refreshing the lockfile (or `npm update minimatch`) pulls it in.
+  - Confirm on your side: `npm ls minimatch`
+  - Upgrade target: cypress@13.14.2 (snapshot 24MO) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 36MO: @angular/cli@16.2.3, @nestjs/cli@10.1.18, create-react-app@5.0.1, eslint@8.50.0, jest@29.7.0, nodemon@3.0.1, nuxt@3.7.3, pm2@5.3.0, storybook@7.4.4, typeorm@0.3.17
+
+- **Fix:** `minimatch` fixed in **3.1.3** (released 2026-02-22); affected versions in our data: 3.0.8, 3.1.2
+- **Fix:** `minimatch` fixed in **5.1.7** (released 2026-02-22); affected versions in our data: 5.1.6
+- **Fix:** `minimatch` fixed in **8.0.5** (released 2026-02-22); affected versions in our data: 8.0.4
+- **Fix:** `minimatch` fixed in **9.0.6** (released 2026-02-22); affected versions in our data: 9.0.3, 9.0.5
+- (1 more affected packages)
+
+**✅ Action**
+
+1. Confirm what your project really installs: `npm ls form-data`, `npm ls minimatch`, `npm ls brace-expansion`.
+2. GHSA-fjxv-7rqg-78g4 (`form-data@2.3.3`): wait for `@cypress/request` to allow `form-data >= 2.5.4` (`@cypress/request@3.0.1` accepts only `""~2.3.2""`); an npm `overrides` entry is the stop-gap (⚠️ untested combination).
+3. GHSA-23c5-xmqv-rm74 (`minimatch@3.1.2`): run `npm update minimatch` to get minimatch@3.1.4 (already allowed).
+4. GHSA-3jxr-9vmj-r5cp (`brace-expansion@1.1.11`): run `npm update brace-expansion` to get brace-expansion@1.1.16 (already allowed).
+5. GHSA-3ppc-4f35-3m26 (`minimatch@3.1.2`): run `npm update minimatch` to get minimatch@3.1.3 (already allowed).
+6. Lowest versions in our data without each advisory: **cypress@13.15.0** (GHSA-fjxv-7rqg-78g4); **cypress@13.14.2** (GHSA-23c5-xmqv-rm74, GHSA-3jxr-9vmj-r5cp, GHSA-3ppc-4f35-3m26).
+
+Covered versions: 13.15.0 (BASE), 16.1.0 (CUR), 15.12.0 (6MO), 15.2.0 (12MO), 14.2.0 (18MO), 13.14.2 (24MO), 13.2.0 (36MO), 16.3.0 (W2026_47)",
+app-01-p3,app_exposure,casual,is cypress v13.2.0 safe to use?,True,1.0,yes,yes,True,[],True,[],app,structured,False,,28,[],"[[""GHSA-23c5-xmqv-rm74"", ""GHSA-3jxr-9vmj-r5cp"", ""GHSA-3ppc-4f35-3m26"", ""GHSA-3xgq-45jj-v275"", ""GHSA-4mjr-xmp4-gh2g"", ""GHSA-52f5-9888-hmc6"", ""GHSA-6j4f-fj2g-mc7p"", ""GHSA-6pq8-jhm2-2vcw"", ""GHSA-6rw7-vpxm-498p"", ""GHSA-7pqw-9j4j-h8q3"", ""GHSA-7r86-cg39-jmmj"", ""GHSA-f886-m6hf-6m8v"", ""GHSA-fjxv-7rqg-78g4"", ""GHSA-hmw2-7cc7-3qxx"", ""GHSA-jmr9-qjv8-65gv"", ""GHSA-mh99-v99m-4gvg"", ""GHSA-ph9p-34f9-6g65"", ""GHSA-q2hr-2g5m-vwhr"", ""GHSA-qhr7-859c-m2p7"", ""GHSA-r5fr-rjxr-66jc"", ""GHSA-rgw5-rvv9-x895"", ""GHSA-v6h2-p8h4-qcjw"", ""GHSA-w5hq-g745-h8pq"", ""GHSA-w7fw-mjwx-w883"", ""GHSA-xxjr-mmjv-4gpg""]]","[[""GHSA-7pqw-9j4j-h8q3"", ""HIGH"", ""npm:extract-zip@2.0.1"", null, ""DIRECT""], [""GHSA-jmr9-qjv8-65gv"", ""HIGH"", ""npm:extract-zip@2.0.1"", null, ""DIRECT""], [""GHSA-w5hq-g745-h8pq"", ""MODERATE"", ""npm:uuid@8.3.2"", ""11.1.1"", ""INDIRECT""], [""GHSA-r5fr-rjxr-66jc"", ""HIGH"", ""npm:lodash@4.17.21"", ""4.18.0"", ""DIRECT""], [""GHSA-xxjr-mmjv-4gpg"", ""MODERATE"", ""npm:lodash@4.17.21"", ""4.17.23"", ""DIRECT""], [""GHSA-23c5-xmqv-rm74"", ""HIGH"", ""npm:minimatch@3.1.2"", ""3.1.4"", ""INDIRECT""]]","### cypress@13.2.0 (snapshot 36MO)
+**Yes, cypress@13.2.0 is affected by 25 active advisories** in its dependency tree (CRITICAL 1, HIGH 14, MODERATE 7, LOW 3).
+
+| Advisory | Severity | Affected version(s) | Summary |
+|---|---|---|---|
+| GHSA-fjxv-7rqg-78g4 | CRITICAL | form-data@2.3.3 | form-data uses unsafe random function in form-data for choosing boundary |
+| GHSA-23c5-xmqv-rm74 | HIGH | minimatch@3.1.2 | minimatch ReDoS: nested *() extglobs generate catastrophically backtracking regular expres |
+| GHSA-3jxr-9vmj-r5cp | HIGH | brace-expansion@1.1.11 | brace-expansion: DoS via exponential-time expansion of consecutive non-expanding {} groups |
+| GHSA-3ppc-4f35-3m26 | HIGH | minimatch@3.1.2 | minimatch has a ReDoS via repeated wildcards with non-matching literal in pattern |
+| GHSA-3xgq-45jj-v275 | HIGH | cross-spawn@7.0.3 | Regular Expression Denial of Service (ReDoS) in cross-spawn |
+| GHSA-6j4f-fj2g-mc7p | HIGH | brace-expansion@1.1.11 | brace-expansion: DoS via uncontrolled recursion in parseCommaParts causing stack exhaustio |
+| GHSA-7pqw-9j4j-h8q3 | HIGH | extract-zip@2.0.1 | extract-zip allows arbitrary file writes through symlink archive entries |
+| GHSA-7r86-cg39-jmmj | HIGH | minimatch@3.1.2 | minimatch has ReDoS: matchOne() combinatorial backtracking via multiple non-adjacent GLOBS |
+| GHSA-hmw2-7cc7-3qxx | HIGH | form-data@2.3.3 | form-data: CRLF injection in form-data via unescaped multipart field names and filenames |
+| GHSA-jmr9-qjv8-65gv | HIGH | extract-zip@2.0.1 | extract-zip unvalidated symlink path traversal |
+| GHSA-mh99-v99m-4gvg | HIGH | brace-expansion@1.1.11 | brace-expansion: DoS via unbounded expansion length causing an out-of-memory process crash |
+| GHSA-ph9p-34f9-6g65 | HIGH | tmp@0.2.1 | tmp has Path Traversal via unsanitized prefix/postfix that enables directory escape |
+| GHSA-qhr7-859c-m2p7 | HIGH | brace-expansion@1.1.11 | brace-expansion: DoS via uncontrolled recursion on nested brace groups causing stack exhau |
+| GHSA-r5fr-rjxr-66jc | HIGH | lodash@4.17.21 | lodash vulnerable to Code Injection via `_.template` imports key names |
+| GHSA-rgw5-rvv9-x895 | HIGH | brace-expansion@1.1.11 | brace-expansion: DoS via unbounded intermediate arrays, bypassing the CVE-2026-14257 mitig |
+| GHSA-4mjr-xmp4-gh2g | MODERATE | qs@6.10.4 | qs: Denial of Service via Attacker Controlled isBuffer |
+| GHSA-6pq8-jhm2-2vcw | MODERATE | qs@6.10.4 | qs : qs.stringify with arrayFormat 'comma' throws an uncaught TypeError on array elements  |
+| GHSA-6rw7-vpxm-498p | MODERATE | qs@6.10.4 | qs's arrayLimit bypass in its bracket notation allows DoS via memory exhaustion |
+| GHSA-f886-m6hf-6m8v | MODERATE | brace-expansion@1.1.11 | brace-expansion: Zero-step sequence causes process hang and memory exhaustion |
+| GHSA-q2hr-2g5m-vwhr | MODERATE | brace-expansion@1.1.11 | brace-expansion: Quadratic-time expansion of the `{a},b}` rewrite causes CPU denial of ser |
+
+**Most severe, with paths and fixes:**
+
+**GHSA-fjxv-7rqg-78g4** 🟥 CRITICAL · published 2025-07-21
+
+> form-data uses unsafe random function in form-data for choosing boundary
+
+**Exposed (1):** `cypress@13.2.0` (36MO)
+
+- **cypress@13.2.0** installs `form-data@2.3.3` (indirect)
+  - Path: `cypress@13.2.0 → @cypress/request@3.0.1 → form-data@2.3.3`
+  - Fixed in **2.5.4** (released 2025-07-17)
+  - **Wait for upstream**: @cypress/request@3.0.1 requires form-data@""~2.3.2"", which does not allow 2.5.4. The fix arrives only when @cypress/request (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls form-data`
+  - Upgrade target: cypress@13.15.0 (snapshot BASE) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 36MO: storybook@7.4.4
+
+- **Fix:** `form-data` fixed in **2.5.4** (released 2025-07-17); affected versions in our data: 2.3.3
+- **Fix:** `form-data` fixed in **4.0.4** (released 2025-07-17); affected versions in our data: 4.0.0, 4.0.2
+
+**GHSA-23c5-xmqv-rm74** 🟧 HIGH · CVSS 7.5 · published 2026-02-26
+
+> minimatch ReDoS: nested *() extglobs generate catastrophically backtracking regular expressions
+
+**Exposed (1):** `cypress@13.2.0` (36MO)
+
+- **cypress@13.2.0** installs `minimatch@3.1.2` (indirect)
+  - Path: `cypress@13.2.0 → tmp@0.2.1 → rimraf@3.0.2 → glob@7.2.3 → minimatch@3.1.2`
+  - Fixed in **3.1.4** (released 2026-02-25)
+  - **Upgrade ourselves**: glob@7.2.3 asks for minimatch@""^3.1.1"", which allows the fixed version 3.1.4. Refreshing the lockfile (or `npm update minimatch`) pulls it in.
+  - Confirm on your side: `npm ls minimatch`
+  - Upgrade target: cypress@13.14.2 (snapshot 24MO) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 36MO: @angular/cli@16.2.3, @nestjs/cli@10.1.18, create-react-app@5.0.1, eslint@8.50.0, jest@29.7.0, nodemon@3.0.1, nuxt@3.7.3, pm2@5.3.0, storybook@7.4.4, typeorm@0.3.17
+
+- **Fix:** `minimatch` fixed in **3.1.4** (released 2026-02-25); affected versions in our data: 3.0.8, 3.1.2
+- **Fix:** `minimatch` fixed in **5.1.8** (released 2026-02-25); affected versions in our data: 5.1.6
+- **Fix:** `minimatch` fixed in **8.0.6** (released 2026-02-25); affected versions in our data: 8.0.4
+- **Fix:** `minimatch` fixed in **9.0.7** (released 2026-02-25); affected versions in our data: 9.0.3, 9.0.5
+- (1 more affected packages)
+
+**GHSA-3jxr-9vmj-r5cp** 🟧 HIGH · CVSS 5.3 · published 2026-07-20
+
+> brace-expansion: DoS via exponential-time expansion of consecutive non-expanding {} groups
+
+**Exposed (1):** `cypress@13.2.0` (36MO)
+
+- **cypress@13.2.0** installs `brace-expansion@1.1.11` (indirect)
+  - Path: `cypress@13.2.0 → tmp@0.2.1 → rimraf@3.0.2 → glob@7.2.3 → minimatch@3.1.2 → brace-expansion@1.1.11`
+  - Fixed in **1.1.16** (released 2026-07-08)
+  - **Upgrade ourselves**: minimatch@3.1.2 asks for brace-expansion@""^1.1.7"", which allows the fixed version 1.1.16. Refreshing the lockfile (or `npm update brace-expansion`) pulls it in.
+  - Confirm on your side: `npm ls brace-expansion`
+  - Upgrade target: cypress@13.14.2 (snapshot 24MO) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 36MO: @angular/cli@16.2.3, @nestjs/cli@10.1.18, create-react-app@5.0.1, eslint@8.50.0, jest@29.7.0, nodemon@3.0.1, nuxt@3.7.3, pm2@5.3.0, storybook@7.4.4, typeorm@0.3.17
+
+- **Fix:** `brace-expansion` fixed in **1.1.16** (released 2026-07-08); affected versions in our data: 1.1.11, 1.1.12
+- **Fix:** `brace-expansion` fixed in **2.1.2** (released 2026-07-08); affected versions in our data: 2.0.1, 2.0.2
+- **Fix:** `brace-expansion` fixed in **5.0.7** (released 2026-06-29); affected versions in our data: 5.0.4
+
+**GHSA-3ppc-4f35-3m26** 🟧 HIGH · published 2026-02-18
+
+> minimatch has a ReDoS via repeated wildcards with non-matching literal in pattern
+
+**Exposed (1):** `cypress@13.2.0` (36MO)
+
+- **cypress@13.2.0** installs `minimatch@3.1.2` (indirect)
+  - Path: `cypress@13.2.0 → tmp@0.2.1 → rimraf@3.0.2 → glob@7.2.3 → minimatch@3.1.2`
+  - Fixed in **3.1.3** (released 2026-02-22)
+  - **Upgrade ourselves**: glob@7.2.3 asks for minimatch@""^3.1.1"", which allows the fixed version 3.1.3. Refreshing the lockfile (or `npm update minimatch`) pulls it in.
+  - Confirm on your side: `npm ls minimatch`
+  - Upgrade target: cypress@13.14.2 (snapshot 24MO) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 36MO: @angular/cli@16.2.3, @nestjs/cli@10.1.18, create-react-app@5.0.1, eslint@8.50.0, jest@29.7.0, nodemon@3.0.1, nuxt@3.7.3, pm2@5.3.0, storybook@7.4.4, typeorm@0.3.17
+
+- **Fix:** `minimatch` fixed in **3.1.3** (released 2026-02-22); affected versions in our data: 3.0.8, 3.1.2
+- **Fix:** `minimatch` fixed in **5.1.7** (released 2026-02-22); affected versions in our data: 5.1.6
+- **Fix:** `minimatch` fixed in **8.0.5** (released 2026-02-22); affected versions in our data: 8.0.4
+- **Fix:** `minimatch` fixed in **9.0.6** (released 2026-02-22); affected versions in our data: 9.0.3, 9.0.5
+- (1 more affected packages)
+
+**✅ Action**
+
+1. Confirm what your project really installs: `npm ls form-data`, `npm ls minimatch`, `npm ls brace-expansion`.
+2. GHSA-fjxv-7rqg-78g4 (`form-data@2.3.3`): wait for `@cypress/request` to allow `form-data >= 2.5.4` (`@cypress/request@3.0.1` accepts only `""~2.3.2""`); an npm `overrides` entry is the stop-gap (⚠️ untested combination).
+3. GHSA-23c5-xmqv-rm74 (`minimatch@3.1.2`): run `npm update minimatch` to get minimatch@3.1.4 (already allowed).
+4. GHSA-3jxr-9vmj-r5cp (`brace-expansion@1.1.11`): run `npm update brace-expansion` to get brace-expansion@1.1.16 (already allowed).
+5. GHSA-3ppc-4f35-3m26 (`minimatch@3.1.2`): run `npm update minimatch` to get minimatch@3.1.3 (already allowed).
+6. Lowest versions in our data without each advisory: **cypress@13.15.0** (GHSA-fjxv-7rqg-78g4); **cypress@13.14.2** (GHSA-23c5-xmqv-rm74, GHSA-3jxr-9vmj-r5cp, GHSA-3ppc-4f35-3m26).
+
+Covered versions: 13.15.0 (BASE), 16.1.0 (CUR), 15.12.0 (6MO), 15.2.0 (12MO), 14.2.0 (18MO), 13.14.2 (24MO), 13.2.0 (36MO), 16.3.0 (W2026_47)",
+app-01-p4,app_exposure,indirect,Our team is still on cypress 13.2.0. Should we be worried about any advisories?,True,1.0,yes,yes,True,[],True,[],app,structured,False,,28,[],"[[""GHSA-23c5-xmqv-rm74"", ""GHSA-3jxr-9vmj-r5cp"", ""GHSA-3ppc-4f35-3m26"", ""GHSA-3xgq-45jj-v275"", ""GHSA-4mjr-xmp4-gh2g"", ""GHSA-52f5-9888-hmc6"", ""GHSA-6j4f-fj2g-mc7p"", ""GHSA-6pq8-jhm2-2vcw"", ""GHSA-6rw7-vpxm-498p"", ""GHSA-7pqw-9j4j-h8q3"", ""GHSA-7r86-cg39-jmmj"", ""GHSA-f886-m6hf-6m8v"", ""GHSA-fjxv-7rqg-78g4"", ""GHSA-hmw2-7cc7-3qxx"", ""GHSA-jmr9-qjv8-65gv"", ""GHSA-mh99-v99m-4gvg"", ""GHSA-ph9p-34f9-6g65"", ""GHSA-q2hr-2g5m-vwhr"", ""GHSA-qhr7-859c-m2p7"", ""GHSA-r5fr-rjxr-66jc"", ""GHSA-rgw5-rvv9-x895"", ""GHSA-v6h2-p8h4-qcjw"", ""GHSA-w5hq-g745-h8pq"", ""GHSA-w7fw-mjwx-w883"", ""GHSA-xxjr-mmjv-4gpg""]]","[[""GHSA-7pqw-9j4j-h8q3"", ""HIGH"", ""npm:extract-zip@2.0.1"", null, ""DIRECT""], [""GHSA-jmr9-qjv8-65gv"", ""HIGH"", ""npm:extract-zip@2.0.1"", null, ""DIRECT""], [""GHSA-w5hq-g745-h8pq"", ""MODERATE"", ""npm:uuid@8.3.2"", ""11.1.1"", ""INDIRECT""], [""GHSA-r5fr-rjxr-66jc"", ""HIGH"", ""npm:lodash@4.17.21"", ""4.18.0"", ""DIRECT""], [""GHSA-xxjr-mmjv-4gpg"", ""MODERATE"", ""npm:lodash@4.17.21"", ""4.17.23"", ""DIRECT""], [""GHSA-23c5-xmqv-rm74"", ""HIGH"", ""npm:minimatch@3.1.2"", ""3.1.4"", ""INDIRECT""]]","### cypress@13.2.0 (snapshot 36MO)
+**Yes, cypress@13.2.0 is affected by 25 active advisories** in its dependency tree (CRITICAL 1, HIGH 14, MODERATE 7, LOW 3).
+
+| Advisory | Severity | Affected version(s) | Summary |
+|---|---|---|---|
+| GHSA-fjxv-7rqg-78g4 | CRITICAL | form-data@2.3.3 | form-data uses unsafe random function in form-data for choosing boundary |
+| GHSA-23c5-xmqv-rm74 | HIGH | minimatch@3.1.2 | minimatch ReDoS: nested *() extglobs generate catastrophically backtracking regular expres |
+| GHSA-3jxr-9vmj-r5cp | HIGH | brace-expansion@1.1.11 | brace-expansion: DoS via exponential-time expansion of consecutive non-expanding {} groups |
+| GHSA-3ppc-4f35-3m26 | HIGH | minimatch@3.1.2 | minimatch has a ReDoS via repeated wildcards with non-matching literal in pattern |
+| GHSA-3xgq-45jj-v275 | HIGH | cross-spawn@7.0.3 | Regular Expression Denial of Service (ReDoS) in cross-spawn |
+| GHSA-6j4f-fj2g-mc7p | HIGH | brace-expansion@1.1.11 | brace-expansion: DoS via uncontrolled recursion in parseCommaParts causing stack exhaustio |
+| GHSA-7pqw-9j4j-h8q3 | HIGH | extract-zip@2.0.1 | extract-zip allows arbitrary file writes through symlink archive entries |
+| GHSA-7r86-cg39-jmmj | HIGH | minimatch@3.1.2 | minimatch has ReDoS: matchOne() combinatorial backtracking via multiple non-adjacent GLOBS |
+| GHSA-hmw2-7cc7-3qxx | HIGH | form-data@2.3.3 | form-data: CRLF injection in form-data via unescaped multipart field names and filenames |
+| GHSA-jmr9-qjv8-65gv | HIGH | extract-zip@2.0.1 | extract-zip unvalidated symlink path traversal |
+| GHSA-mh99-v99m-4gvg | HIGH | brace-expansion@1.1.11 | brace-expansion: DoS via unbounded expansion length causing an out-of-memory process crash |
+| GHSA-ph9p-34f9-6g65 | HIGH | tmp@0.2.1 | tmp has Path Traversal via unsanitized prefix/postfix that enables directory escape |
+| GHSA-qhr7-859c-m2p7 | HIGH | brace-expansion@1.1.11 | brace-expansion: DoS via uncontrolled recursion on nested brace groups causing stack exhau |
+| GHSA-r5fr-rjxr-66jc | HIGH | lodash@4.17.21 | lodash vulnerable to Code Injection via `_.template` imports key names |
+| GHSA-rgw5-rvv9-x895 | HIGH | brace-expansion@1.1.11 | brace-expansion: DoS via unbounded intermediate arrays, bypassing the CVE-2026-14257 mitig |
+| GHSA-4mjr-xmp4-gh2g | MODERATE | qs@6.10.4 | qs: Denial of Service via Attacker Controlled isBuffer |
+| GHSA-6pq8-jhm2-2vcw | MODERATE | qs@6.10.4 | qs : qs.stringify with arrayFormat 'comma' throws an uncaught TypeError on array elements  |
+| GHSA-6rw7-vpxm-498p | MODERATE | qs@6.10.4 | qs's arrayLimit bypass in its bracket notation allows DoS via memory exhaustion |
+| GHSA-f886-m6hf-6m8v | MODERATE | brace-expansion@1.1.11 | brace-expansion: Zero-step sequence causes process hang and memory exhaustion |
+| GHSA-q2hr-2g5m-vwhr | MODERATE | brace-expansion@1.1.11 | brace-expansion: Quadratic-time expansion of the `{a},b}` rewrite causes CPU denial of ser |
+
+**Most severe, with paths and fixes:**
+
+**GHSA-fjxv-7rqg-78g4** 🟥 CRITICAL · published 2025-07-21
+
+> form-data uses unsafe random function in form-data for choosing boundary
+
+**Exposed (1):** `cypress@13.2.0` (36MO)
+
+- **cypress@13.2.0** installs `form-data@2.3.3` (indirect)
+  - Path: `cypress@13.2.0 → @cypress/request@3.0.1 → form-data@2.3.3`
+  - Fixed in **2.5.4** (released 2025-07-17)
+  - **Wait for upstream**: @cypress/request@3.0.1 requires form-data@""~2.3.2"", which does not allow 2.5.4. The fix arrives only when @cypress/request (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls form-data`
+  - Upgrade target: cypress@13.15.0 (snapshot BASE) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 36MO: storybook@7.4.4
+
+- **Fix:** `form-data` fixed in **2.5.4** (released 2025-07-17); affected versions in our data: 2.3.3
+- **Fix:** `form-data` fixed in **4.0.4** (released 2025-07-17); affected versions in our data: 4.0.0, 4.0.2
+
+**GHSA-23c5-xmqv-rm74** 🟧 HIGH · CVSS 7.5 · published 2026-02-26
+
+> minimatch ReDoS: nested *() extglobs generate catastrophically backtracking regular expressions
+
+**Exposed (1):** `cypress@13.2.0` (36MO)
+
+- **cypress@13.2.0** installs `minimatch@3.1.2` (indirect)
+  - Path: `cypress@13.2.0 → tmp@0.2.1 → rimraf@3.0.2 → glob@7.2.3 → minimatch@3.1.2`
+  - Fixed in **3.1.4** (released 2026-02-25)
+  - **Upgrade ourselves**: glob@7.2.3 asks for minimatch@""^3.1.1"", which allows the fixed version 3.1.4. Refreshing the lockfile (or `npm update minimatch`) pulls it in.
+  - Confirm on your side: `npm ls minimatch`
+  - Upgrade target: cypress@13.14.2 (snapshot 24MO) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 36MO: @angular/cli@16.2.3, @nestjs/cli@10.1.18, create-react-app@5.0.1, eslint@8.50.0, jest@29.7.0, nodemon@3.0.1, nuxt@3.7.3, pm2@5.3.0, storybook@7.4.4, typeorm@0.3.17
+
+- **Fix:** `minimatch` fixed in **3.1.4** (released 2026-02-25); affected versions in our data: 3.0.8, 3.1.2
+- **Fix:** `minimatch` fixed in **5.1.8** (released 2026-02-25); affected versions in our data: 5.1.6
+- **Fix:** `minimatch` fixed in **8.0.6** (released 2026-02-25); affected versions in our data: 8.0.4
+- **Fix:** `minimatch` fixed in **9.0.7** (released 2026-02-25); affected versions in our data: 9.0.3, 9.0.5
+- (1 more affected packages)
+
+**GHSA-3jxr-9vmj-r5cp** 🟧 HIGH · CVSS 5.3 · published 2026-07-20
+
+> brace-expansion: DoS via exponential-time expansion of consecutive non-expanding {} groups
+
+**Exposed (1):** `cypress@13.2.0` (36MO)
+
+- **cypress@13.2.0** installs `brace-expansion@1.1.11` (indirect)
+  - Path: `cypress@13.2.0 → tmp@0.2.1 → rimraf@3.0.2 → glob@7.2.3 → minimatch@3.1.2 → brace-expansion@1.1.11`
+  - Fixed in **1.1.16** (released 2026-07-08)
+  - **Upgrade ourselves**: minimatch@3.1.2 asks for brace-expansion@""^1.1.7"", which allows the fixed version 1.1.16. Refreshing the lockfile (or `npm update brace-expansion`) pulls it in.
+  - Confirm on your side: `npm ls brace-expansion`
+  - Upgrade target: cypress@13.14.2 (snapshot 24MO) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 36MO: @angular/cli@16.2.3, @nestjs/cli@10.1.18, create-react-app@5.0.1, eslint@8.50.0, jest@29.7.0, nodemon@3.0.1, nuxt@3.7.3, pm2@5.3.0, storybook@7.4.4, typeorm@0.3.17
+
+- **Fix:** `brace-expansion` fixed in **1.1.16** (released 2026-07-08); affected versions in our data: 1.1.11, 1.1.12
+- **Fix:** `brace-expansion` fixed in **2.1.2** (released 2026-07-08); affected versions in our data: 2.0.1, 2.0.2
+- **Fix:** `brace-expansion` fixed in **5.0.7** (released 2026-06-29); affected versions in our data: 5.0.4
+
+**GHSA-3ppc-4f35-3m26** 🟧 HIGH · published 2026-02-18
+
+> minimatch has a ReDoS via repeated wildcards with non-matching literal in pattern
+
+**Exposed (1):** `cypress@13.2.0` (36MO)
+
+- **cypress@13.2.0** installs `minimatch@3.1.2` (indirect)
+  - Path: `cypress@13.2.0 → tmp@0.2.1 → rimraf@3.0.2 → glob@7.2.3 → minimatch@3.1.2`
+  - Fixed in **3.1.3** (released 2026-02-22)
+  - **Upgrade ourselves**: glob@7.2.3 asks for minimatch@""^3.1.1"", which allows the fixed version 3.1.3. Refreshing the lockfile (or `npm update minimatch`) pulls it in.
+  - Confirm on your side: `npm ls minimatch`
+  - Upgrade target: cypress@13.14.2 (snapshot 24MO) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 36MO: @angular/cli@16.2.3, @nestjs/cli@10.1.18, create-react-app@5.0.1, eslint@8.50.0, jest@29.7.0, nodemon@3.0.1, nuxt@3.7.3, pm2@5.3.0, storybook@7.4.4, typeorm@0.3.17
+
+- **Fix:** `minimatch` fixed in **3.1.3** (released 2026-02-22); affected versions in our data: 3.0.8, 3.1.2
+- **Fix:** `minimatch` fixed in **5.1.7** (released 2026-02-22); affected versions in our data: 5.1.6
+- **Fix:** `minimatch` fixed in **8.0.5** (released 2026-02-22); affected versions in our data: 8.0.4
+- **Fix:** `minimatch` fixed in **9.0.6** (released 2026-02-22); affected versions in our data: 9.0.3, 9.0.5
+- (1 more affected packages)
+
+**✅ Action**
+
+1. Confirm what your project really installs: `npm ls form-data`, `npm ls minimatch`, `npm ls brace-expansion`.
+2. GHSA-fjxv-7rqg-78g4 (`form-data@2.3.3`): wait for `@cypress/request` to allow `form-data >= 2.5.4` (`@cypress/request@3.0.1` accepts only `""~2.3.2""`); an npm `overrides` entry is the stop-gap (⚠️ untested combination).
+3. GHSA-23c5-xmqv-rm74 (`minimatch@3.1.2`): run `npm update minimatch` to get minimatch@3.1.4 (already allowed).
+4. GHSA-3jxr-9vmj-r5cp (`brace-expansion@1.1.11`): run `npm update brace-expansion` to get brace-expansion@1.1.16 (already allowed).
+5. GHSA-3ppc-4f35-3m26 (`minimatch@3.1.2`): run `npm update minimatch` to get minimatch@3.1.3 (already allowed).
+6. Lowest versions in our data without each advisory: **cypress@13.15.0** (GHSA-fjxv-7rqg-78g4); **cypress@13.14.2** (GHSA-23c5-xmqv-rm74, GHSA-3jxr-9vmj-r5cp, GHSA-3ppc-4f35-3m26).
+
+Covered versions: 13.15.0 (BASE), 16.1.0 (CUR), 15.12.0 (6MO), 15.2.0 (12MO), 14.2.0 (18MO), 13.14.2 (24MO), 13.2.0 (36MO), 16.3.0 (W2026_47)",
+app-02-p1,app_exposure,casual,Does prisma 7.5.0 have any known security issues?,True,1.0,yes,yes,True,[],True,[],app,structured,False,,8,[],"[[""GHSA-26pp-8wgv-hjvm"", ""GHSA-2gcr-mfcq-wcc3"", ""GHSA-38f7-945m-qr2g"", ""GHSA-3f6p-5ww8-9rcr"", ""GHSA-3gg2-335m-rxc6"", ""GHSA-3hrh-pfw6-9m5x"", ""GHSA-458j-xx4x-4375"", ""GHSA-46wx-v44x-9hh2"", ""GHSA-4h7h-rv7c-7m2v"", ""GHSA-4m76-xfj5-7975"", ""GHSA-5pq2-9x2x-5p6w"", ""GHSA-5qjj-4xww-7phc"", ""GHSA-69xw-7hcm-h432"", ""GHSA-6wqw-2p9w-4vw4"", ""GHSA-737v-mqg7-c878"", ""GHSA-79qm-7rj5-m7r9"", ""GHSA-88fw-hqm2-52qc"", ""GHSA-8j4g-w8fx-2239"", ""GHSA-92pp-h63x-v22m"", ""GHSA-9r54-q6cx-xmh5"", ""GHSA-9vqf-7f2p-gf9v"", ""GHSA-crvj-82cr-hjcx"", ""GHSA-f23p-vx2j-j53r"", ""GHSA-f577-qrjj-4474"", ""GHSA-frvp-7c67-39w9"", ""GHSA-g6gw-c38x-mqfc"", ""GHSA-ggr8-5vv4-36mx"", ""GHSA-gq3j-xvxp-8hrf"", ""GHSA-gqvv-2mrq-wpjv"", ""GHSA-h7mg-cq63-vhpq"", ""GHSA-hm8q-7f3q-5f36"", ""GHSA-hxh3-vqpv-xpqv"", ""GHSA-j6c9-x7qj-28xf"", ""GHSA-jpvv-r467-5p4w"", ""GHSA-p6xx-57qc-3wxr"", ""GHSA-p77w-8qqv-26rm"", ""GHSA-q5qw-h33p-qvwr"", ""GHSA-qp7p-654g-cw7p"", ""GHSA-r354-f388-2fhh"", ""GHSA-r5fr-rjxr-66jc"", ""GHSA-r5rp-j6wh-rvv4"", ""GHSA-rgwj-5xj2-c3m3"", ""GHSA-rv63-4mwf-qqc2"", ""GHSA-v8w9-8mx6-g223"", ""GHSA-w332-q679-j88p"", ""GHSA-w62v-xxxg-mg59"", ""GHSA-wc8c-qw6v-h7f6"", ""GHSA-wgpf-jwqj-8h8p"", ""GHSA-wmmm-f939-6g9c"", ""GHSA-wwfh-h76j-fc44"", ""GHSA-xf4j-xp2r-rqqx"", ""GHSA-xgm2-5f3f-mvvc"", ""GHSA-xpcf-pg52-r92g"", ""GHSA-xrhx-7g5j-rcj5"", ""GHSA-xxjr-mmjv-4gpg""]]","[[""GHSA-3f6p-5ww8-9rcr"", ""HIGH"", ""npm:mysql2@3.15.3"", ""3.22.0"", ""DIRECT""], [""GHSA-rgwj-5xj2-c3m3"", ""MODERATE"", ""npm:mysql2@3.15.3"", ""3.23.1"", ""DIRECT""], [""GHSA-ggr8-5vv4-36mx"", ""HIGH"", ""npm:deepmerge-ts@7.1.5"", ""8.0.0"", ""INDIRECT""], [""GHSA-737v-mqg7-c878"", ""HIGH"", ""npm:defu@6.1.4"", ""6.1.5"", ""INDIRECT""], [""GHSA-38f7-945m-qr2g"", ""HIGH"", ""npm:effect@3.18.4"", ""3.20.0"", ""INDIRECT""], [""GHSA-92pp-h63x-v22m"", ""MODERATE"", ""npm:@hono/node-server@1.19.9"", ""1.19.13"", ""INDIRECT""]]","### prisma@7.5.0 (snapshot 6MO)
+**Yes, prisma@7.5.0 is affected by 55 active advisories** in its dependency tree (HIGH 8, MODERATE 43, LOW 4).
+
+| Advisory | Severity | Affected version(s) | Summary |
+|---|---|---|---|
+| GHSA-38f7-945m-qr2g | HIGH | effect@3.18.4 | Effect `AsyncLocalStorage` context lost/contaminated inside Effect fibers under concurrent |
+| GHSA-3f6p-5ww8-9rcr | HIGH | mysql2@3.15.3 | MySQL2: Auth Plugin Downgrade to mysql_clear_password Leaks Plaintext Credentials |
+| GHSA-737v-mqg7-c878 | HIGH | defu@6.1.4 | defu: Prototype pollution via `__proto__` key in defaults argument |
+| GHSA-88fw-hqm2-52qc | HIGH | hono@4.11.4 | hono: CORS Middleware reflects any Origin with credentials when `origin` defaults to the w |
+| GHSA-ggr8-5vv4-36mx | HIGH | deepmerge-ts@7.1.5 | DeepmergeTS has stack exhaustion when merging recursive object graphs |
+| GHSA-q5qw-h33p-qvwr | HIGH | hono@4.11.4 | Hono vulnerable to arbitrary file access via serveStatic vulnerability  |
+| GHSA-r5fr-rjxr-66jc | HIGH | lodash@4.17.21 | lodash vulnerable to Code Injection via `_.template` imports key names |
+| GHSA-wc8c-qw6v-h7f6 | HIGH | @hono/node-server@1.19.9 | @hono/node-server has authorization bypass for protected static paths via encoded slashes  |
+| GHSA-26pp-8wgv-hjvm | MODERATE | hono@4.11.4 | Hono missing validation of cookie name on write path in setCookie() |
+| GHSA-2gcr-mfcq-wcc3 | MODERATE | hono@4.11.4 | Hono: app.mount() strips mount prefix using undecoded path, causing incorrect routing for  |
+| GHSA-3hrh-pfw6-9m5x | MODERATE | hono@4.11.4 | Hono: Cookie helper does not sanitize sameSite and priority, allowing Set-Cookie injection |
+| GHSA-458j-xx4x-4375 | MODERATE | hono@4.11.4 | hono Improperly Handles JSX Attribute Names Allows HTML Injection in hono/jsx SSR |
+| GHSA-46wx-v44x-9hh2 | MODERATE | hono@4.11.4 | Hono: `csrf()` does not check requests sent by hyperlink auditing (`text/ping`) |
+| GHSA-4h7h-rv7c-7m2v | MODERATE | hono@4.11.4 | Hono: `validator('form')` skips validation for `multipart/form-data` requests with extra p |
+| GHSA-4m76-xfj5-7975 | MODERATE | hono@4.11.4 | Hono: `mount()` and `app.mount()` can forward a path that bypasses middleware scoped insid |
+| GHSA-5pq2-9x2x-5p6w | MODERATE | hono@4.11.4 | Hono Vulnerable to Cookie Attribute Injection via Unsanitized domain and path in setCookie |
+| GHSA-5qjj-4xww-7phc | MODERATE | valibot@1.2.0 | Valibot: record() issue paths can make flatten() throw for inherited Object property names |
+| GHSA-69xw-7hcm-h432 | MODERATE | hono@4.11.4 | hono/jsx has Unvalidated JSX Tag Names that May Allow HTML Injection |
+| GHSA-6wqw-2p9w-4vw4 | MODERATE | hono@4.11.4 | Hono cache middleware ignores ""Cache-Control: private"" leading to Web Cache Deception |
+| GHSA-8j4g-w8fx-2239 | MODERATE | hono@4.11.4 | Hono: ReDoS in CORS middleware via Access-Control-Request-Headers |
+
+**Most severe, with paths and fixes:**
+
+**GHSA-38f7-945m-qr2g** 🟧 HIGH · CVSS 7.4 · published 2026-03-20
+
+> Effect `AsyncLocalStorage` context lost/contaminated inside Effect fibers under concurrent load with RPC
+
+**Exposed (1):** `prisma@7.5.0` (6MO)
+
+- **prisma@7.5.0** installs `effect@3.18.4` (indirect)
+  - Path: `prisma@7.5.0 → @prisma/config@7.5.0 → effect@3.18.4`
+  - Fixed in **3.20.0** (released 2026-03-16)
+  - **Wait for upstream**: @prisma/config@7.5.0 requires effect@""3.18.4"", which does not allow 3.20.0. The fix arrives only when @prisma/config (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls effect`
+  - Upgrade target: prisma@7.10.0 (snapshot CUR) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+
+- **Fix:** `effect` fixed in **3.20.0** (released 2026-03-16); affected versions in our data: 3.16.12, 3.18.4
+
+**GHSA-3f6p-5ww8-9rcr** 🟧 HIGH · published 2026-09-01
+
+> MySQL2: Auth Plugin Downgrade to mysql_clear_password Leaks Plaintext Credentials
+
+**Exposed (1):** `prisma@7.5.0` (6MO)
+
+- **prisma@7.5.0** installs `mysql2@3.15.3` (direct)
+  - Path: `prisma@7.5.0 → mysql2@3.15.3`
+  - Fixed in **3.22.0** (released 2026-04-10)
+  - **Wait for upstream**: prisma@7.5.0 pins mysql2@""3.15.3"", which does not allow 3.22.0. Upgrading mysql2 on its own will not work; wait for a prisma release that depends on mysql2 >= 3.22.0, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls mysql2`
+  - Upgrade target: prisma@7.10.1 (snapshot W2026_47) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+
+- **Fix:** `mysql2` fixed in **3.22.0** (released 2026-04-10); affected versions in our data: 3.15.3
+
+**GHSA-737v-mqg7-c878** 🟧 HIGH · CVSS 7.5 · published 2026-04-04
+
+> defu: Prototype pollution via `__proto__` key in defaults argument
+
+**Exposed (1):** `prisma@7.5.0` (6MO)
+
+- **prisma@7.5.0** installs `defu@6.1.4` (indirect)
+  - Path: `prisma@7.5.0 → @prisma/config@7.5.0 → c12@3.1.0 → defu@6.1.4`
+  - Fixed in **6.1.5** (released 2026-04-01)
+  - **Upgrade ourselves**: c12@3.1.0 asks for defu@""^6.1.4"", which allows the fixed version 6.1.5. Refreshing the lockfile (or `npm update defu`) pulls it in.
+  - Confirm on your side: `npm ls defu`
+  - Upgrade target: prisma@7.10.0 (snapshot CUR) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 6MO: nuxt@4.4.2
+
+- **Fix:** `defu` fixed in **6.1.5** (released 2026-04-01); affected versions in our data: 6.1.2, 6.1.4
+
+**GHSA-88fw-hqm2-52qc** 🟧 HIGH · CVSS 7.1 · published 2026-06-16
+
+> hono: CORS Middleware reflects any Origin with credentials when `origin` defaults to the wildcard
+
+**Exposed (1):** `prisma@7.5.0` (6MO)
+
+- **prisma@7.5.0** installs `hono@4.11.4` (indirect)
+  - Path: `prisma@7.5.0 → @prisma/dev@0.20.0 → hono@4.11.4`
+  - Fixed in **4.12.25** (released 2026-06-09)
+  - **Wait for upstream**: @prisma/dev@0.20.0 requires hono@""4.11.4"", which does not allow 4.12.25. The fix arrives only when @prisma/dev (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls hono`
+  - Upgrade target: prisma@7.10.0 (snapshot CUR) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 6MO: @angular/cli@21.2.3
+
+- **Fix:** `hono` fixed in **4.12.25** (released 2026-06-09); affected versions in our data: 4.11.4, 4.12.8
+
+**✅ Action**
+
+1. Confirm what your project really installs: `npm ls effect`, `npm ls mysql2`, `npm ls defu`, `npm ls hono`.
+2. GHSA-38f7-945m-qr2g (`effect@3.18.4`): wait for `@prisma/config` to allow `effect >= 3.20.0` (`@prisma/config@7.5.0` accepts only `""3.18.4""`); an npm `overrides` entry is the stop-gap (⚠️ untested combination).
+3. GHSA-3f6p-5ww8-9rcr (`mysql2@3.15.3`): wait for `prisma` to allow `mysql2 >= 3.22.0` (`prisma@7.5.0` accepts only `""3.15.3""`); an npm `overrides` entry is the stop-gap (⚠️ untested combination).
+4. GHSA-737v-mqg7-c878 (`defu@6.1.4`): run `npm update defu` to get defu@6.1.5 (already allowed).
+5. GHSA-88fw-hqm2-52qc (`hono@4.11.4`): wait for `@prisma/dev` to allow `hono >= 4.12.25` (`@prisma/dev@0.20.0` accepts only `""4.11.4""`); an npm `overrides` entry is the stop-gap (⚠️ untested combination).
+6. Lowest versions in our data without each advisory: **prisma@7.10.0** (GHSA-38f7-945m-qr2g, GHSA-737v-mqg7-c878, GHSA-88fw-hqm2-52qc); **prisma@7.10.1** (GHSA-3f6p-5ww8-9rcr).
+
+Covered versions: 5.20.0 (BASE), 7.10.0 (CUR), 7.5.0 (6MO), 6.16.2 (12MO), 6.5.0 (18MO), 5.19.1 (24MO), 5.3.1 (36MO), 7.10.1 (W2026_47)",
+app-02-p2,app_exposure,terse,prisma@7.5.0 vulnerabilities,True,1.0,yes,yes,True,[],True,[],app,structured,False,,7,[],"[[""GHSA-26pp-8wgv-hjvm"", ""GHSA-2gcr-mfcq-wcc3"", ""GHSA-38f7-945m-qr2g"", ""GHSA-3f6p-5ww8-9rcr"", ""GHSA-3gg2-335m-rxc6"", ""GHSA-3hrh-pfw6-9m5x"", ""GHSA-458j-xx4x-4375"", ""GHSA-46wx-v44x-9hh2"", ""GHSA-4h7h-rv7c-7m2v"", ""GHSA-4m76-xfj5-7975"", ""GHSA-5pq2-9x2x-5p6w"", ""GHSA-5qjj-4xww-7phc"", ""GHSA-69xw-7hcm-h432"", ""GHSA-6wqw-2p9w-4vw4"", ""GHSA-737v-mqg7-c878"", ""GHSA-79qm-7rj5-m7r9"", ""GHSA-88fw-hqm2-52qc"", ""GHSA-8j4g-w8fx-2239"", ""GHSA-92pp-h63x-v22m"", ""GHSA-9r54-q6cx-xmh5"", ""GHSA-9vqf-7f2p-gf9v"", ""GHSA-crvj-82cr-hjcx"", ""GHSA-f23p-vx2j-j53r"", ""GHSA-f577-qrjj-4474"", ""GHSA-frvp-7c67-39w9"", ""GHSA-g6gw-c38x-mqfc"", ""GHSA-ggr8-5vv4-36mx"", ""GHSA-gq3j-xvxp-8hrf"", ""GHSA-gqvv-2mrq-wpjv"", ""GHSA-h7mg-cq63-vhpq"", ""GHSA-hm8q-7f3q-5f36"", ""GHSA-hxh3-vqpv-xpqv"", ""GHSA-j6c9-x7qj-28xf"", ""GHSA-jpvv-r467-5p4w"", ""GHSA-p6xx-57qc-3wxr"", ""GHSA-p77w-8qqv-26rm"", ""GHSA-q5qw-h33p-qvwr"", ""GHSA-qp7p-654g-cw7p"", ""GHSA-r354-f388-2fhh"", ""GHSA-r5fr-rjxr-66jc"", ""GHSA-r5rp-j6wh-rvv4"", ""GHSA-rgwj-5xj2-c3m3"", ""GHSA-rv63-4mwf-qqc2"", ""GHSA-v8w9-8mx6-g223"", ""GHSA-w332-q679-j88p"", ""GHSA-w62v-xxxg-mg59"", ""GHSA-wc8c-qw6v-h7f6"", ""GHSA-wgpf-jwqj-8h8p"", ""GHSA-wmmm-f939-6g9c"", ""GHSA-wwfh-h76j-fc44"", ""GHSA-xf4j-xp2r-rqqx"", ""GHSA-xgm2-5f3f-mvvc"", ""GHSA-xpcf-pg52-r92g"", ""GHSA-xrhx-7g5j-rcj5"", ""GHSA-xxjr-mmjv-4gpg""]]","[[""GHSA-3f6p-5ww8-9rcr"", ""HIGH"", ""npm:mysql2@3.15.3"", ""3.22.0"", ""DIRECT""], [""GHSA-rgwj-5xj2-c3m3"", ""MODERATE"", ""npm:mysql2@3.15.3"", ""3.23.1"", ""DIRECT""], [""GHSA-ggr8-5vv4-36mx"", ""HIGH"", ""npm:deepmerge-ts@7.1.5"", ""8.0.0"", ""INDIRECT""], [""GHSA-737v-mqg7-c878"", ""HIGH"", ""npm:defu@6.1.4"", ""6.1.5"", ""INDIRECT""], [""GHSA-38f7-945m-qr2g"", ""HIGH"", ""npm:effect@3.18.4"", ""3.20.0"", ""INDIRECT""], [""GHSA-92pp-h63x-v22m"", ""MODERATE"", ""npm:@hono/node-server@1.19.9"", ""1.19.13"", ""INDIRECT""]]","### prisma@7.5.0 (snapshot 6MO)
+**Yes, prisma@7.5.0 is affected by 55 active advisories** in its dependency tree (HIGH 8, MODERATE 43, LOW 4).
+
+| Advisory | Severity | Affected version(s) | Summary |
+|---|---|---|---|
+| GHSA-38f7-945m-qr2g | HIGH | effect@3.18.4 | Effect `AsyncLocalStorage` context lost/contaminated inside Effect fibers under concurrent |
+| GHSA-3f6p-5ww8-9rcr | HIGH | mysql2@3.15.3 | MySQL2: Auth Plugin Downgrade to mysql_clear_password Leaks Plaintext Credentials |
+| GHSA-737v-mqg7-c878 | HIGH | defu@6.1.4 | defu: Prototype pollution via `__proto__` key in defaults argument |
+| GHSA-88fw-hqm2-52qc | HIGH | hono@4.11.4 | hono: CORS Middleware reflects any Origin with credentials when `origin` defaults to the w |
+| GHSA-ggr8-5vv4-36mx | HIGH | deepmerge-ts@7.1.5 | DeepmergeTS has stack exhaustion when merging recursive object graphs |
+| GHSA-q5qw-h33p-qvwr | HIGH | hono@4.11.4 | Hono vulnerable to arbitrary file access via serveStatic vulnerability  |
+| GHSA-r5fr-rjxr-66jc | HIGH | lodash@4.17.21 | lodash vulnerable to Code Injection via `_.template` imports key names |
+| GHSA-wc8c-qw6v-h7f6 | HIGH | @hono/node-server@1.19.9 | @hono/node-server has authorization bypass for protected static paths via encoded slashes  |
+| GHSA-26pp-8wgv-hjvm | MODERATE | hono@4.11.4 | Hono missing validation of cookie name on write path in setCookie() |
+| GHSA-2gcr-mfcq-wcc3 | MODERATE | hono@4.11.4 | Hono: app.mount() strips mount prefix using undecoded path, causing incorrect routing for  |
+| GHSA-3hrh-pfw6-9m5x | MODERATE | hono@4.11.4 | Hono: Cookie helper does not sanitize sameSite and priority, allowing Set-Cookie injection |
+| GHSA-458j-xx4x-4375 | MODERATE | hono@4.11.4 | hono Improperly Handles JSX Attribute Names Allows HTML Injection in hono/jsx SSR |
+| GHSA-46wx-v44x-9hh2 | MODERATE | hono@4.11.4 | Hono: `csrf()` does not check requests sent by hyperlink auditing (`text/ping`) |
+| GHSA-4h7h-rv7c-7m2v | MODERATE | hono@4.11.4 | Hono: `validator('form')` skips validation for `multipart/form-data` requests with extra p |
+| GHSA-4m76-xfj5-7975 | MODERATE | hono@4.11.4 | Hono: `mount()` and `app.mount()` can forward a path that bypasses middleware scoped insid |
+| GHSA-5pq2-9x2x-5p6w | MODERATE | hono@4.11.4 | Hono Vulnerable to Cookie Attribute Injection via Unsanitized domain and path in setCookie |
+| GHSA-5qjj-4xww-7phc | MODERATE | valibot@1.2.0 | Valibot: record() issue paths can make flatten() throw for inherited Object property names |
+| GHSA-69xw-7hcm-h432 | MODERATE | hono@4.11.4 | hono/jsx has Unvalidated JSX Tag Names that May Allow HTML Injection |
+| GHSA-6wqw-2p9w-4vw4 | MODERATE | hono@4.11.4 | Hono cache middleware ignores ""Cache-Control: private"" leading to Web Cache Deception |
+| GHSA-8j4g-w8fx-2239 | MODERATE | hono@4.11.4 | Hono: ReDoS in CORS middleware via Access-Control-Request-Headers |
+
+**Most severe, with paths and fixes:**
+
+**GHSA-38f7-945m-qr2g** 🟧 HIGH · CVSS 7.4 · published 2026-03-20
+
+> Effect `AsyncLocalStorage` context lost/contaminated inside Effect fibers under concurrent load with RPC
+
+**Exposed (1):** `prisma@7.5.0` (6MO)
+
+- **prisma@7.5.0** installs `effect@3.18.4` (indirect)
+  - Path: `prisma@7.5.0 → @prisma/config@7.5.0 → effect@3.18.4`
+  - Fixed in **3.20.0** (released 2026-03-16)
+  - **Wait for upstream**: @prisma/config@7.5.0 requires effect@""3.18.4"", which does not allow 3.20.0. The fix arrives only when @prisma/config (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls effect`
+  - Upgrade target: prisma@7.10.0 (snapshot CUR) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+
+- **Fix:** `effect` fixed in **3.20.0** (released 2026-03-16); affected versions in our data: 3.16.12, 3.18.4
+
+**GHSA-3f6p-5ww8-9rcr** 🟧 HIGH · published 2026-09-01
+
+> MySQL2: Auth Plugin Downgrade to mysql_clear_password Leaks Plaintext Credentials
+
+**Exposed (1):** `prisma@7.5.0` (6MO)
+
+- **prisma@7.5.0** installs `mysql2@3.15.3` (direct)
+  - Path: `prisma@7.5.0 → mysql2@3.15.3`
+  - Fixed in **3.22.0** (released 2026-04-10)
+  - **Wait for upstream**: prisma@7.5.0 pins mysql2@""3.15.3"", which does not allow 3.22.0. Upgrading mysql2 on its own will not work; wait for a prisma release that depends on mysql2 >= 3.22.0, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls mysql2`
+  - Upgrade target: prisma@7.10.1 (snapshot W2026_47) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+
+- **Fix:** `mysql2` fixed in **3.22.0** (released 2026-04-10); affected versions in our data: 3.15.3
+
+**GHSA-737v-mqg7-c878** 🟧 HIGH · CVSS 7.5 · published 2026-04-04
+
+> defu: Prototype pollution via `__proto__` key in defaults argument
+
+**Exposed (1):** `prisma@7.5.0` (6MO)
+
+- **prisma@7.5.0** installs `defu@6.1.4` (indirect)
+  - Path: `prisma@7.5.0 → @prisma/config@7.5.0 → c12@3.1.0 → defu@6.1.4`
+  - Fixed in **6.1.5** (released 2026-04-01)
+  - **Upgrade ourselves**: c12@3.1.0 asks for defu@""^6.1.4"", which allows the fixed version 6.1.5. Refreshing the lockfile (or `npm update defu`) pulls it in.
+  - Confirm on your side: `npm ls defu`
+  - Upgrade target: prisma@7.10.0 (snapshot CUR) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 6MO: nuxt@4.4.2
+
+- **Fix:** `defu` fixed in **6.1.5** (released 2026-04-01); affected versions in our data: 6.1.2, 6.1.4
+
+**GHSA-88fw-hqm2-52qc** 🟧 HIGH · CVSS 7.1 · published 2026-06-16
+
+> hono: CORS Middleware reflects any Origin with credentials when `origin` defaults to the wildcard
+
+**Exposed (1):** `prisma@7.5.0` (6MO)
+
+- **prisma@7.5.0** installs `hono@4.11.4` (indirect)
+  - Path: `prisma@7.5.0 → @prisma/dev@0.20.0 → hono@4.11.4`
+  - Fixed in **4.12.25** (released 2026-06-09)
+  - **Wait for upstream**: @prisma/dev@0.20.0 requires hono@""4.11.4"", which does not allow 4.12.25. The fix arrives only when @prisma/dev (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls hono`
+  - Upgrade target: prisma@7.10.0 (snapshot CUR) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 6MO: @angular/cli@21.2.3
+
+- **Fix:** `hono` fixed in **4.12.25** (released 2026-06-09); affected versions in our data: 4.11.4, 4.12.8
+
+**✅ Action**
+
+1. Confirm what your project really installs: `npm ls effect`, `npm ls mysql2`, `npm ls defu`, `npm ls hono`.
+2. GHSA-38f7-945m-qr2g (`effect@3.18.4`): wait for `@prisma/config` to allow `effect >= 3.20.0` (`@prisma/config@7.5.0` accepts only `""3.18.4""`); an npm `overrides` entry is the stop-gap (⚠️ untested combination).
+3. GHSA-3f6p-5ww8-9rcr (`mysql2@3.15.3`): wait for `prisma` to allow `mysql2 >= 3.22.0` (`prisma@7.5.0` accepts only `""3.15.3""`); an npm `overrides` entry is the stop-gap (⚠️ untested combination).
+4. GHSA-737v-mqg7-c878 (`defu@6.1.4`): run `npm update defu` to get defu@6.1.5 (already allowed).
+5. GHSA-88fw-hqm2-52qc (`hono@4.11.4`): wait for `@prisma/dev` to allow `hono >= 4.12.25` (`@prisma/dev@0.20.0` accepts only `""4.11.4""`); an npm `overrides` entry is the stop-gap (⚠️ untested combination).
+6. Lowest versions in our data without each advisory: **prisma@7.10.0** (GHSA-38f7-945m-qr2g, GHSA-737v-mqg7-c878, GHSA-88fw-hqm2-52qc); **prisma@7.10.1** (GHSA-3f6p-5ww8-9rcr).
+
+Covered versions: 5.20.0 (BASE), 7.10.0 (CUR), 7.5.0 (6MO), 6.16.2 (12MO), 6.5.0 (18MO), 5.19.1 (24MO), 5.3.1 (36MO), 7.10.1 (W2026_47)",
+app-02-p3,app_exposure,casual,is prisma v7.5.0 safe to use?,True,1.0,yes,yes,True,[],True,[],app,structured,False,,7,[],"[[""GHSA-26pp-8wgv-hjvm"", ""GHSA-2gcr-mfcq-wcc3"", ""GHSA-38f7-945m-qr2g"", ""GHSA-3f6p-5ww8-9rcr"", ""GHSA-3gg2-335m-rxc6"", ""GHSA-3hrh-pfw6-9m5x"", ""GHSA-458j-xx4x-4375"", ""GHSA-46wx-v44x-9hh2"", ""GHSA-4h7h-rv7c-7m2v"", ""GHSA-4m76-xfj5-7975"", ""GHSA-5pq2-9x2x-5p6w"", ""GHSA-5qjj-4xww-7phc"", ""GHSA-69xw-7hcm-h432"", ""GHSA-6wqw-2p9w-4vw4"", ""GHSA-737v-mqg7-c878"", ""GHSA-79qm-7rj5-m7r9"", ""GHSA-88fw-hqm2-52qc"", ""GHSA-8j4g-w8fx-2239"", ""GHSA-92pp-h63x-v22m"", ""GHSA-9r54-q6cx-xmh5"", ""GHSA-9vqf-7f2p-gf9v"", ""GHSA-crvj-82cr-hjcx"", ""GHSA-f23p-vx2j-j53r"", ""GHSA-f577-qrjj-4474"", ""GHSA-frvp-7c67-39w9"", ""GHSA-g6gw-c38x-mqfc"", ""GHSA-ggr8-5vv4-36mx"", ""GHSA-gq3j-xvxp-8hrf"", ""GHSA-gqvv-2mrq-wpjv"", ""GHSA-h7mg-cq63-vhpq"", ""GHSA-hm8q-7f3q-5f36"", ""GHSA-hxh3-vqpv-xpqv"", ""GHSA-j6c9-x7qj-28xf"", ""GHSA-jpvv-r467-5p4w"", ""GHSA-p6xx-57qc-3wxr"", ""GHSA-p77w-8qqv-26rm"", ""GHSA-q5qw-h33p-qvwr"", ""GHSA-qp7p-654g-cw7p"", ""GHSA-r354-f388-2fhh"", ""GHSA-r5fr-rjxr-66jc"", ""GHSA-r5rp-j6wh-rvv4"", ""GHSA-rgwj-5xj2-c3m3"", ""GHSA-rv63-4mwf-qqc2"", ""GHSA-v8w9-8mx6-g223"", ""GHSA-w332-q679-j88p"", ""GHSA-w62v-xxxg-mg59"", ""GHSA-wc8c-qw6v-h7f6"", ""GHSA-wgpf-jwqj-8h8p"", ""GHSA-wmmm-f939-6g9c"", ""GHSA-wwfh-h76j-fc44"", ""GHSA-xf4j-xp2r-rqqx"", ""GHSA-xgm2-5f3f-mvvc"", ""GHSA-xpcf-pg52-r92g"", ""GHSA-xrhx-7g5j-rcj5"", ""GHSA-xxjr-mmjv-4gpg""]]","[[""GHSA-3f6p-5ww8-9rcr"", ""HIGH"", ""npm:mysql2@3.15.3"", ""3.22.0"", ""DIRECT""], [""GHSA-rgwj-5xj2-c3m3"", ""MODERATE"", ""npm:mysql2@3.15.3"", ""3.23.1"", ""DIRECT""], [""GHSA-ggr8-5vv4-36mx"", ""HIGH"", ""npm:deepmerge-ts@7.1.5"", ""8.0.0"", ""INDIRECT""], [""GHSA-737v-mqg7-c878"", ""HIGH"", ""npm:defu@6.1.4"", ""6.1.5"", ""INDIRECT""], [""GHSA-38f7-945m-qr2g"", ""HIGH"", ""npm:effect@3.18.4"", ""3.20.0"", ""INDIRECT""], [""GHSA-92pp-h63x-v22m"", ""MODERATE"", ""npm:@hono/node-server@1.19.9"", ""1.19.13"", ""INDIRECT""]]","### prisma@7.5.0 (snapshot 6MO)
+**Yes, prisma@7.5.0 is affected by 55 active advisories** in its dependency tree (HIGH 8, MODERATE 43, LOW 4).
+
+| Advisory | Severity | Affected version(s) | Summary |
+|---|---|---|---|
+| GHSA-38f7-945m-qr2g | HIGH | effect@3.18.4 | Effect `AsyncLocalStorage` context lost/contaminated inside Effect fibers under concurrent |
+| GHSA-3f6p-5ww8-9rcr | HIGH | mysql2@3.15.3 | MySQL2: Auth Plugin Downgrade to mysql_clear_password Leaks Plaintext Credentials |
+| GHSA-737v-mqg7-c878 | HIGH | defu@6.1.4 | defu: Prototype pollution via `__proto__` key in defaults argument |
+| GHSA-88fw-hqm2-52qc | HIGH | hono@4.11.4 | hono: CORS Middleware reflects any Origin with credentials when `origin` defaults to the w |
+| GHSA-ggr8-5vv4-36mx | HIGH | deepmerge-ts@7.1.5 | DeepmergeTS has stack exhaustion when merging recursive object graphs |
+| GHSA-q5qw-h33p-qvwr | HIGH | hono@4.11.4 | Hono vulnerable to arbitrary file access via serveStatic vulnerability  |
+| GHSA-r5fr-rjxr-66jc | HIGH | lodash@4.17.21 | lodash vulnerable to Code Injection via `_.template` imports key names |
+| GHSA-wc8c-qw6v-h7f6 | HIGH | @hono/node-server@1.19.9 | @hono/node-server has authorization bypass for protected static paths via encoded slashes  |
+| GHSA-26pp-8wgv-hjvm | MODERATE | hono@4.11.4 | Hono missing validation of cookie name on write path in setCookie() |
+| GHSA-2gcr-mfcq-wcc3 | MODERATE | hono@4.11.4 | Hono: app.mount() strips mount prefix using undecoded path, causing incorrect routing for  |
+| GHSA-3hrh-pfw6-9m5x | MODERATE | hono@4.11.4 | Hono: Cookie helper does not sanitize sameSite and priority, allowing Set-Cookie injection |
+| GHSA-458j-xx4x-4375 | MODERATE | hono@4.11.4 | hono Improperly Handles JSX Attribute Names Allows HTML Injection in hono/jsx SSR |
+| GHSA-46wx-v44x-9hh2 | MODERATE | hono@4.11.4 | Hono: `csrf()` does not check requests sent by hyperlink auditing (`text/ping`) |
+| GHSA-4h7h-rv7c-7m2v | MODERATE | hono@4.11.4 | Hono: `validator('form')` skips validation for `multipart/form-data` requests with extra p |
+| GHSA-4m76-xfj5-7975 | MODERATE | hono@4.11.4 | Hono: `mount()` and `app.mount()` can forward a path that bypasses middleware scoped insid |
+| GHSA-5pq2-9x2x-5p6w | MODERATE | hono@4.11.4 | Hono Vulnerable to Cookie Attribute Injection via Unsanitized domain and path in setCookie |
+| GHSA-5qjj-4xww-7phc | MODERATE | valibot@1.2.0 | Valibot: record() issue paths can make flatten() throw for inherited Object property names |
+| GHSA-69xw-7hcm-h432 | MODERATE | hono@4.11.4 | hono/jsx has Unvalidated JSX Tag Names that May Allow HTML Injection |
+| GHSA-6wqw-2p9w-4vw4 | MODERATE | hono@4.11.4 | Hono cache middleware ignores ""Cache-Control: private"" leading to Web Cache Deception |
+| GHSA-8j4g-w8fx-2239 | MODERATE | hono@4.11.4 | Hono: ReDoS in CORS middleware via Access-Control-Request-Headers |
+
+**Most severe, with paths and fixes:**
+
+**GHSA-38f7-945m-qr2g** 🟧 HIGH · CVSS 7.4 · published 2026-03-20
+
+> Effect `AsyncLocalStorage` context lost/contaminated inside Effect fibers under concurrent load with RPC
+
+**Exposed (1):** `prisma@7.5.0` (6MO)
+
+- **prisma@7.5.0** installs `effect@3.18.4` (indirect)
+  - Path: `prisma@7.5.0 → @prisma/config@7.5.0 → effect@3.18.4`
+  - Fixed in **3.20.0** (released 2026-03-16)
+  - **Wait for upstream**: @prisma/config@7.5.0 requires effect@""3.18.4"", which does not allow 3.20.0. The fix arrives only when @prisma/config (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls effect`
+  - Upgrade target: prisma@7.10.0 (snapshot CUR) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+
+- **Fix:** `effect` fixed in **3.20.0** (released 2026-03-16); affected versions in our data: 3.16.12, 3.18.4
+
+**GHSA-3f6p-5ww8-9rcr** 🟧 HIGH · published 2026-09-01
+
+> MySQL2: Auth Plugin Downgrade to mysql_clear_password Leaks Plaintext Credentials
+
+**Exposed (1):** `prisma@7.5.0` (6MO)
+
+- **prisma@7.5.0** installs `mysql2@3.15.3` (direct)
+  - Path: `prisma@7.5.0 → mysql2@3.15.3`
+  - Fixed in **3.22.0** (released 2026-04-10)
+  - **Wait for upstream**: prisma@7.5.0 pins mysql2@""3.15.3"", which does not allow 3.22.0. Upgrading mysql2 on its own will not work; wait for a prisma release that depends on mysql2 >= 3.22.0, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls mysql2`
+  - Upgrade target: prisma@7.10.1 (snapshot W2026_47) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+
+- **Fix:** `mysql2` fixed in **3.22.0** (released 2026-04-10); affected versions in our data: 3.15.3
+
+**GHSA-737v-mqg7-c878** 🟧 HIGH · CVSS 7.5 · published 2026-04-04
+
+> defu: Prototype pollution via `__proto__` key in defaults argument
+
+**Exposed (1):** `prisma@7.5.0` (6MO)
+
+- **prisma@7.5.0** installs `defu@6.1.4` (indirect)
+  - Path: `prisma@7.5.0 → @prisma/config@7.5.0 → c12@3.1.0 → defu@6.1.4`
+  - Fixed in **6.1.5** (released 2026-04-01)
+  - **Upgrade ourselves**: c12@3.1.0 asks for defu@""^6.1.4"", which allows the fixed version 6.1.5. Refreshing the lockfile (or `npm update defu`) pulls it in.
+  - Confirm on your side: `npm ls defu`
+  - Upgrade target: prisma@7.10.0 (snapshot CUR) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 6MO: nuxt@4.4.2
+
+- **Fix:** `defu` fixed in **6.1.5** (released 2026-04-01); affected versions in our data: 6.1.2, 6.1.4
+
+**GHSA-88fw-hqm2-52qc** 🟧 HIGH · CVSS 7.1 · published 2026-06-16
+
+> hono: CORS Middleware reflects any Origin with credentials when `origin` defaults to the wildcard
+
+**Exposed (1):** `prisma@7.5.0` (6MO)
+
+- **prisma@7.5.0** installs `hono@4.11.4` (indirect)
+  - Path: `prisma@7.5.0 → @prisma/dev@0.20.0 → hono@4.11.4`
+  - Fixed in **4.12.25** (released 2026-06-09)
+  - **Wait for upstream**: @prisma/dev@0.20.0 requires hono@""4.11.4"", which does not allow 4.12.25. The fix arrives only when @prisma/dev (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls hono`
+  - Upgrade target: prisma@7.10.0 (snapshot CUR) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 6MO: @angular/cli@21.2.3
+
+- **Fix:** `hono` fixed in **4.12.25** (released 2026-06-09); affected versions in our data: 4.11.4, 4.12.8
+
+**✅ Action**
+
+1. Confirm what your project really installs: `npm ls effect`, `npm ls mysql2`, `npm ls defu`, `npm ls hono`.
+2. GHSA-38f7-945m-qr2g (`effect@3.18.4`): wait for `@prisma/config` to allow `effect >= 3.20.0` (`@prisma/config@7.5.0` accepts only `""3.18.4""`); an npm `overrides` entry is the stop-gap (⚠️ untested combination).
+3. GHSA-3f6p-5ww8-9rcr (`mysql2@3.15.3`): wait for `prisma` to allow `mysql2 >= 3.22.0` (`prisma@7.5.0` accepts only `""3.15.3""`); an npm `overrides` entry is the stop-gap (⚠️ untested combination).
+4. GHSA-737v-mqg7-c878 (`defu@6.1.4`): run `npm update defu` to get defu@6.1.5 (already allowed).
+5. GHSA-88fw-hqm2-52qc (`hono@4.11.4`): wait for `@prisma/dev` to allow `hono >= 4.12.25` (`@prisma/dev@0.20.0` accepts only `""4.11.4""`); an npm `overrides` entry is the stop-gap (⚠️ untested combination).
+6. Lowest versions in our data without each advisory: **prisma@7.10.0** (GHSA-38f7-945m-qr2g, GHSA-737v-mqg7-c878, GHSA-88fw-hqm2-52qc); **prisma@7.10.1** (GHSA-3f6p-5ww8-9rcr).
+
+Covered versions: 5.20.0 (BASE), 7.10.0 (CUR), 7.5.0 (6MO), 6.16.2 (12MO), 6.5.0 (18MO), 5.19.1 (24MO), 5.3.1 (36MO), 7.10.1 (W2026_47)",
+app-02-p4,app_exposure,indirect,Our team is still on prisma 7.5.0. Should we be worried about any advisories?,True,1.0,yes,yes,True,[],True,[],app,structured,False,,8,[],"[[""GHSA-26pp-8wgv-hjvm"", ""GHSA-2gcr-mfcq-wcc3"", ""GHSA-38f7-945m-qr2g"", ""GHSA-3f6p-5ww8-9rcr"", ""GHSA-3gg2-335m-rxc6"", ""GHSA-3hrh-pfw6-9m5x"", ""GHSA-458j-xx4x-4375"", ""GHSA-46wx-v44x-9hh2"", ""GHSA-4h7h-rv7c-7m2v"", ""GHSA-4m76-xfj5-7975"", ""GHSA-5pq2-9x2x-5p6w"", ""GHSA-5qjj-4xww-7phc"", ""GHSA-69xw-7hcm-h432"", ""GHSA-6wqw-2p9w-4vw4"", ""GHSA-737v-mqg7-c878"", ""GHSA-79qm-7rj5-m7r9"", ""GHSA-88fw-hqm2-52qc"", ""GHSA-8j4g-w8fx-2239"", ""GHSA-92pp-h63x-v22m"", ""GHSA-9r54-q6cx-xmh5"", ""GHSA-9vqf-7f2p-gf9v"", ""GHSA-crvj-82cr-hjcx"", ""GHSA-f23p-vx2j-j53r"", ""GHSA-f577-qrjj-4474"", ""GHSA-frvp-7c67-39w9"", ""GHSA-g6gw-c38x-mqfc"", ""GHSA-ggr8-5vv4-36mx"", ""GHSA-gq3j-xvxp-8hrf"", ""GHSA-gqvv-2mrq-wpjv"", ""GHSA-h7mg-cq63-vhpq"", ""GHSA-hm8q-7f3q-5f36"", ""GHSA-hxh3-vqpv-xpqv"", ""GHSA-j6c9-x7qj-28xf"", ""GHSA-jpvv-r467-5p4w"", ""GHSA-p6xx-57qc-3wxr"", ""GHSA-p77w-8qqv-26rm"", ""GHSA-q5qw-h33p-qvwr"", ""GHSA-qp7p-654g-cw7p"", ""GHSA-r354-f388-2fhh"", ""GHSA-r5fr-rjxr-66jc"", ""GHSA-r5rp-j6wh-rvv4"", ""GHSA-rgwj-5xj2-c3m3"", ""GHSA-rv63-4mwf-qqc2"", ""GHSA-v8w9-8mx6-g223"", ""GHSA-w332-q679-j88p"", ""GHSA-w62v-xxxg-mg59"", ""GHSA-wc8c-qw6v-h7f6"", ""GHSA-wgpf-jwqj-8h8p"", ""GHSA-wmmm-f939-6g9c"", ""GHSA-wwfh-h76j-fc44"", ""GHSA-xf4j-xp2r-rqqx"", ""GHSA-xgm2-5f3f-mvvc"", ""GHSA-xpcf-pg52-r92g"", ""GHSA-xrhx-7g5j-rcj5"", ""GHSA-xxjr-mmjv-4gpg""]]","[[""GHSA-3f6p-5ww8-9rcr"", ""HIGH"", ""npm:mysql2@3.15.3"", ""3.22.0"", ""DIRECT""], [""GHSA-rgwj-5xj2-c3m3"", ""MODERATE"", ""npm:mysql2@3.15.3"", ""3.23.1"", ""DIRECT""], [""GHSA-ggr8-5vv4-36mx"", ""HIGH"", ""npm:deepmerge-ts@7.1.5"", ""8.0.0"", ""INDIRECT""], [""GHSA-737v-mqg7-c878"", ""HIGH"", ""npm:defu@6.1.4"", ""6.1.5"", ""INDIRECT""], [""GHSA-38f7-945m-qr2g"", ""HIGH"", ""npm:effect@3.18.4"", ""3.20.0"", ""INDIRECT""], [""GHSA-92pp-h63x-v22m"", ""MODERATE"", ""npm:@hono/node-server@1.19.9"", ""1.19.13"", ""INDIRECT""]]","### prisma@7.5.0 (snapshot 6MO)
+**Yes, prisma@7.5.0 is affected by 55 active advisories** in its dependency tree (HIGH 8, MODERATE 43, LOW 4).
+
+| Advisory | Severity | Affected version(s) | Summary |
+|---|---|---|---|
+| GHSA-38f7-945m-qr2g | HIGH | effect@3.18.4 | Effect `AsyncLocalStorage` context lost/contaminated inside Effect fibers under concurrent |
+| GHSA-3f6p-5ww8-9rcr | HIGH | mysql2@3.15.3 | MySQL2: Auth Plugin Downgrade to mysql_clear_password Leaks Plaintext Credentials |
+| GHSA-737v-mqg7-c878 | HIGH | defu@6.1.4 | defu: Prototype pollution via `__proto__` key in defaults argument |
+| GHSA-88fw-hqm2-52qc | HIGH | hono@4.11.4 | hono: CORS Middleware reflects any Origin with credentials when `origin` defaults to the w |
+| GHSA-ggr8-5vv4-36mx | HIGH | deepmerge-ts@7.1.5 | DeepmergeTS has stack exhaustion when merging recursive object graphs |
+| GHSA-q5qw-h33p-qvwr | HIGH | hono@4.11.4 | Hono vulnerable to arbitrary file access via serveStatic vulnerability  |
+| GHSA-r5fr-rjxr-66jc | HIGH | lodash@4.17.21 | lodash vulnerable to Code Injection via `_.template` imports key names |
+| GHSA-wc8c-qw6v-h7f6 | HIGH | @hono/node-server@1.19.9 | @hono/node-server has authorization bypass for protected static paths via encoded slashes  |
+| GHSA-26pp-8wgv-hjvm | MODERATE | hono@4.11.4 | Hono missing validation of cookie name on write path in setCookie() |
+| GHSA-2gcr-mfcq-wcc3 | MODERATE | hono@4.11.4 | Hono: app.mount() strips mount prefix using undecoded path, causing incorrect routing for  |
+| GHSA-3hrh-pfw6-9m5x | MODERATE | hono@4.11.4 | Hono: Cookie helper does not sanitize sameSite and priority, allowing Set-Cookie injection |
+| GHSA-458j-xx4x-4375 | MODERATE | hono@4.11.4 | hono Improperly Handles JSX Attribute Names Allows HTML Injection in hono/jsx SSR |
+| GHSA-46wx-v44x-9hh2 | MODERATE | hono@4.11.4 | Hono: `csrf()` does not check requests sent by hyperlink auditing (`text/ping`) |
+| GHSA-4h7h-rv7c-7m2v | MODERATE | hono@4.11.4 | Hono: `validator('form')` skips validation for `multipart/form-data` requests with extra p |
+| GHSA-4m76-xfj5-7975 | MODERATE | hono@4.11.4 | Hono: `mount()` and `app.mount()` can forward a path that bypasses middleware scoped insid |
+| GHSA-5pq2-9x2x-5p6w | MODERATE | hono@4.11.4 | Hono Vulnerable to Cookie Attribute Injection via Unsanitized domain and path in setCookie |
+| GHSA-5qjj-4xww-7phc | MODERATE | valibot@1.2.0 | Valibot: record() issue paths can make flatten() throw for inherited Object property names |
+| GHSA-69xw-7hcm-h432 | MODERATE | hono@4.11.4 | hono/jsx has Unvalidated JSX Tag Names that May Allow HTML Injection |
+| GHSA-6wqw-2p9w-4vw4 | MODERATE | hono@4.11.4 | Hono cache middleware ignores ""Cache-Control: private"" leading to Web Cache Deception |
+| GHSA-8j4g-w8fx-2239 | MODERATE | hono@4.11.4 | Hono: ReDoS in CORS middleware via Access-Control-Request-Headers |
+
+**Most severe, with paths and fixes:**
+
+**GHSA-38f7-945m-qr2g** 🟧 HIGH · CVSS 7.4 · published 2026-03-20
+
+> Effect `AsyncLocalStorage` context lost/contaminated inside Effect fibers under concurrent load with RPC
+
+**Exposed (1):** `prisma@7.5.0` (6MO)
+
+- **prisma@7.5.0** installs `effect@3.18.4` (indirect)
+  - Path: `prisma@7.5.0 → @prisma/config@7.5.0 → effect@3.18.4`
+  - Fixed in **3.20.0** (released 2026-03-16)
+  - **Wait for upstream**: @prisma/config@7.5.0 requires effect@""3.18.4"", which does not allow 3.20.0. The fix arrives only when @prisma/config (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls effect`
+  - Upgrade target: prisma@7.10.0 (snapshot CUR) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+
+- **Fix:** `effect` fixed in **3.20.0** (released 2026-03-16); affected versions in our data: 3.16.12, 3.18.4
+
+**GHSA-3f6p-5ww8-9rcr** 🟧 HIGH · published 2026-09-01
+
+> MySQL2: Auth Plugin Downgrade to mysql_clear_password Leaks Plaintext Credentials
+
+**Exposed (1):** `prisma@7.5.0` (6MO)
+
+- **prisma@7.5.0** installs `mysql2@3.15.3` (direct)
+  - Path: `prisma@7.5.0 → mysql2@3.15.3`
+  - Fixed in **3.22.0** (released 2026-04-10)
+  - **Wait for upstream**: prisma@7.5.0 pins mysql2@""3.15.3"", which does not allow 3.22.0. Upgrading mysql2 on its own will not work; wait for a prisma release that depends on mysql2 >= 3.22.0, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls mysql2`
+  - Upgrade target: prisma@7.10.1 (snapshot W2026_47) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+
+- **Fix:** `mysql2` fixed in **3.22.0** (released 2026-04-10); affected versions in our data: 3.15.3
+
+**GHSA-737v-mqg7-c878** 🟧 HIGH · CVSS 7.5 · published 2026-04-04
+
+> defu: Prototype pollution via `__proto__` key in defaults argument
+
+**Exposed (1):** `prisma@7.5.0` (6MO)
+
+- **prisma@7.5.0** installs `defu@6.1.4` (indirect)
+  - Path: `prisma@7.5.0 → @prisma/config@7.5.0 → c12@3.1.0 → defu@6.1.4`
+  - Fixed in **6.1.5** (released 2026-04-01)
+  - **Upgrade ourselves**: c12@3.1.0 asks for defu@""^6.1.4"", which allows the fixed version 6.1.5. Refreshing the lockfile (or `npm update defu`) pulls it in.
+  - Confirm on your side: `npm ls defu`
+  - Upgrade target: prisma@7.10.0 (snapshot CUR) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 6MO: nuxt@4.4.2
+
+- **Fix:** `defu` fixed in **6.1.5** (released 2026-04-01); affected versions in our data: 6.1.2, 6.1.4
+
+**GHSA-88fw-hqm2-52qc** 🟧 HIGH · CVSS 7.1 · published 2026-06-16
+
+> hono: CORS Middleware reflects any Origin with credentials when `origin` defaults to the wildcard
+
+**Exposed (1):** `prisma@7.5.0` (6MO)
+
+- **prisma@7.5.0** installs `hono@4.11.4` (indirect)
+  - Path: `prisma@7.5.0 → @prisma/dev@0.20.0 → hono@4.11.4`
+  - Fixed in **4.12.25** (released 2026-06-09)
+  - **Wait for upstream**: @prisma/dev@0.20.0 requires hono@""4.11.4"", which does not allow 4.12.25. The fix arrives only when @prisma/dev (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls hono`
+  - Upgrade target: prisma@7.10.0 (snapshot CUR) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 6MO: @angular/cli@21.2.3
+
+- **Fix:** `hono` fixed in **4.12.25** (released 2026-06-09); affected versions in our data: 4.11.4, 4.12.8
+
+**✅ Action**
+
+1. Confirm what your project really installs: `npm ls effect`, `npm ls mysql2`, `npm ls defu`, `npm ls hono`.
+2. GHSA-38f7-945m-qr2g (`effect@3.18.4`): wait for `@prisma/config` to allow `effect >= 3.20.0` (`@prisma/config@7.5.0` accepts only `""3.18.4""`); an npm `overrides` entry is the stop-gap (⚠️ untested combination).
+3. GHSA-3f6p-5ww8-9rcr (`mysql2@3.15.3`): wait for `prisma` to allow `mysql2 >= 3.22.0` (`prisma@7.5.0` accepts only `""3.15.3""`); an npm `overrides` entry is the stop-gap (⚠️ untested combination).
+4. GHSA-737v-mqg7-c878 (`defu@6.1.4`): run `npm update defu` to get defu@6.1.5 (already allowed).
+5. GHSA-88fw-hqm2-52qc (`hono@4.11.4`): wait for `@prisma/dev` to allow `hono >= 4.12.25` (`@prisma/dev@0.20.0` accepts only `""4.11.4""`); an npm `overrides` entry is the stop-gap (⚠️ untested combination).
+6. Lowest versions in our data without each advisory: **prisma@7.10.0** (GHSA-38f7-945m-qr2g, GHSA-737v-mqg7-c878, GHSA-88fw-hqm2-52qc); **prisma@7.10.1** (GHSA-3f6p-5ww8-9rcr).
+
+Covered versions: 5.20.0 (BASE), 7.10.0 (CUR), 7.5.0 (6MO), 6.16.2 (12MO), 6.5.0 (18MO), 5.19.1 (24MO), 5.3.1 (36MO), 7.10.1 (W2026_47)",
+aff-01-p1,affects_me,casual,We're on cypress 13.2.0. Are we hit by GHSA-3xgq-45jj-v275?,True,1.0,yes,yes,True,[],True,[],advisory,structured,False,,2,[],"[[""cross-spawn@7.0.3""], [""7.0.5""]]","[[""GHSA-3xgq-45jj-v275"", ""HIGH"", ""npm:cross-spawn@7.0.3"", ""7.0.5"", ""INDIRECT""]]","**Yes, GHSA-3xgq-45jj-v275 affects cypress@13.2.0**: its dependency tree installs `cross-spawn@7.0.3` (indirect), which is in the affected range.
+
+Snapshot: **36MO**
+
+**GHSA-3xgq-45jj-v275** 🟧 HIGH · CVSS 7.5 · published 2024-11-08
+
+> Regular Expression Denial of Service (ReDoS) in cross-spawn
+
+**Exposed (1):** `cypress@13.2.0` (36MO)
+
+- **cypress@13.2.0** installs `cross-spawn@7.0.3` (indirect)
+  - Path: `cypress@13.2.0 → execa@4.1.0 → cross-spawn@7.0.3`
+  - Fixed in **7.0.5** (released 2024-11-07)
+  - **Upgrade ourselves**: execa@4.1.0 asks for cross-spawn@""^7.0.0"", which allows the fixed version 7.0.5. Refreshing the lockfile (or `npm update cross-spawn`) pulls it in.
+  - Confirm on your side: `npm ls cross-spawn`
+  - Upgrade target: cypress@13.15.0 (snapshot BASE) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 36MO: @angular/cli@16.2.3, @nestjs/cli@10.1.18, create-react-app@5.0.1, eslint@8.50.0, jest@29.7.0, nuxt@3.7.3, storybook@7.4.4, webpack-cli@5.1.4
+
+- **Fix:** `cross-spawn` fixed in **7.0.5** (released 2024-11-07); affected versions in our data: 7.0.3
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| 24MO | @angular/cli@18.2.5, @nestjs/cli@10.4.5, create-react-app@5.0.1, cypress@13.14.2, eslint@9.11.0, jest@29.7.0, nuxt@3.13.2, typeorm@0.3.20, webpack-cli@5.1.4 |
+| 36MO | @angular/cli@16.2.3, @nestjs/cli@10.1.18, create-react-app@5.0.1, cypress@13.2.0, eslint@8.50.0, jest@29.7.0, nuxt@3.7.3, storybook@7.4.4, webpack-cli@5.1.4 |
+
+</details>
+
+**✅ Action**
+
+1. Confirm the version your project really installs: `npm ls cross-spawn` (our data is the typical tree of each tool version, not your lockfile).
+2. Run `npm update cross-spawn` (or refresh the lockfile) to get `cross-spawn@7.0.5`; `cypress` already allows it. Risk: low.",
+aff-01-p2,affects_me,terse,GHSA-3xgq-45jj-v275 impact on cypress@13.2.0?,True,1.0,yes,yes,True,[],True,[],advisory,structured,False,,1,[],"[[""cross-spawn@7.0.3""], [""7.0.5""]]","[[""GHSA-3xgq-45jj-v275"", ""HIGH"", ""npm:cross-spawn@7.0.3"", ""7.0.5"", ""INDIRECT""]]","**Yes, GHSA-3xgq-45jj-v275 affects cypress@13.2.0**: its dependency tree installs `cross-spawn@7.0.3` (indirect), which is in the affected range.
+
+Snapshot: **36MO**
+
+**GHSA-3xgq-45jj-v275** 🟧 HIGH · CVSS 7.5 · published 2024-11-08
+
+> Regular Expression Denial of Service (ReDoS) in cross-spawn
+
+**Exposed (1):** `cypress@13.2.0` (36MO)
+
+- **cypress@13.2.0** installs `cross-spawn@7.0.3` (indirect)
+  - Path: `cypress@13.2.0 → execa@4.1.0 → cross-spawn@7.0.3`
+  - Fixed in **7.0.5** (released 2024-11-07)
+  - **Upgrade ourselves**: execa@4.1.0 asks for cross-spawn@""^7.0.0"", which allows the fixed version 7.0.5. Refreshing the lockfile (or `npm update cross-spawn`) pulls it in.
+  - Confirm on your side: `npm ls cross-spawn`
+  - Upgrade target: cypress@13.15.0 (snapshot BASE) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 36MO: @angular/cli@16.2.3, @nestjs/cli@10.1.18, create-react-app@5.0.1, eslint@8.50.0, jest@29.7.0, nuxt@3.7.3, storybook@7.4.4, webpack-cli@5.1.4
+
+- **Fix:** `cross-spawn` fixed in **7.0.5** (released 2024-11-07); affected versions in our data: 7.0.3
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| 24MO | @angular/cli@18.2.5, @nestjs/cli@10.4.5, create-react-app@5.0.1, cypress@13.14.2, eslint@9.11.0, jest@29.7.0, nuxt@3.13.2, typeorm@0.3.20, webpack-cli@5.1.4 |
+| 36MO | @angular/cli@16.2.3, @nestjs/cli@10.1.18, create-react-app@5.0.1, cypress@13.2.0, eslint@8.50.0, jest@29.7.0, nuxt@3.7.3, storybook@7.4.4, webpack-cli@5.1.4 |
+
+</details>
+
+**✅ Action**
+
+1. Confirm the version your project really installs: `npm ls cross-spawn` (our data is the typical tree of each tool version, not your lockfile).
+2. Run `npm update cross-spawn` (or refresh the lockfile) to get `cross-spawn@7.0.5`; `cypress` already allows it. Risk: low.",
+aff-01-p3,affects_me,indirect,Security asked whether GHSA-3xgq-45jj-v275 matters for a project built on cypress 13.2.0. Does it?,True,1.0,yes,yes,True,[],True,[],advisory,structured,False,,2,[],"[[""cross-spawn@7.0.3""], [""7.0.5""]]","[[""GHSA-3xgq-45jj-v275"", ""HIGH"", ""npm:cross-spawn@7.0.3"", ""7.0.5"", ""INDIRECT""]]","**Yes, GHSA-3xgq-45jj-v275 affects cypress@13.2.0**: its dependency tree installs `cross-spawn@7.0.3` (indirect), which is in the affected range.
+
+Snapshot: **36MO**
+
+**GHSA-3xgq-45jj-v275** 🟧 HIGH · CVSS 7.5 · published 2024-11-08
+
+> Regular Expression Denial of Service (ReDoS) in cross-spawn
+
+**Exposed (1):** `cypress@13.2.0` (36MO)
+
+- **cypress@13.2.0** installs `cross-spawn@7.0.3` (indirect)
+  - Path: `cypress@13.2.0 → execa@4.1.0 → cross-spawn@7.0.3`
+  - Fixed in **7.0.5** (released 2024-11-07)
+  - **Upgrade ourselves**: execa@4.1.0 asks for cross-spawn@""^7.0.0"", which allows the fixed version 7.0.5. Refreshing the lockfile (or `npm update cross-spawn`) pulls it in.
+  - Confirm on your side: `npm ls cross-spawn`
+  - Upgrade target: cypress@13.15.0 (snapshot BASE) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 36MO: @angular/cli@16.2.3, @nestjs/cli@10.1.18, create-react-app@5.0.1, eslint@8.50.0, jest@29.7.0, nuxt@3.7.3, storybook@7.4.4, webpack-cli@5.1.4
+
+- **Fix:** `cross-spawn` fixed in **7.0.5** (released 2024-11-07); affected versions in our data: 7.0.3
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| 24MO | @angular/cli@18.2.5, @nestjs/cli@10.4.5, create-react-app@5.0.1, cypress@13.14.2, eslint@9.11.0, jest@29.7.0, nuxt@3.13.2, typeorm@0.3.20, webpack-cli@5.1.4 |
+| 36MO | @angular/cli@16.2.3, @nestjs/cli@10.1.18, create-react-app@5.0.1, cypress@13.2.0, eslint@8.50.0, jest@29.7.0, nuxt@3.7.3, storybook@7.4.4, webpack-cli@5.1.4 |
+
+</details>
+
+**✅ Action**
+
+1. Confirm the version your project really installs: `npm ls cross-spawn` (our data is the typical tree of each tool version, not your lockfile).
+2. Run `npm update cross-spawn` (or refresh the lockfile) to get `cross-spawn@7.0.5`; `cypress` already allows it. Risk: low.",
+aff-02-p1,affects_me,casual,We're on prisma 7.5.0. Are we hit by GHSA-4m76-xfj5-7975?,True,1.0,yes,yes,True,[],True,[],advisory,structured,False,,0,[],"[[""hono@4.11.4""], [""4.13.16""]]","[[""GHSA-4m76-xfj5-7975"", ""MODERATE"", ""npm:hono@4.11.4"", ""4.13.16"", ""INDIRECT""]]","**Yes, GHSA-4m76-xfj5-7975 affects prisma@7.5.0**: its dependency tree installs `hono@4.11.4` (indirect), which is in the affected range.
+
+Snapshot: **6MO**
+
+**GHSA-4m76-xfj5-7975** 🟨 MODERATE · CVSS 5.3 · published 2026-11-12
+
+> Hono: `mount()` and `app.mount()` can forward a path that bypasses middleware scoped inside the mount prefix
+
+**Exposed (1):** `prisma@7.5.0` (6MO)
+
+- **prisma@7.5.0** installs `hono@4.11.4` (indirect)
+  - Path: `prisma@7.5.0 → @prisma/dev@0.20.0 → hono@4.11.4`
+  - Fixed in **4.13.16** (released 2026-11-01)
+  - **Wait for upstream**: @prisma/dev@0.20.0 requires hono@""4.11.4"", which does not allow 4.13.16. The fix arrives only when @prisma/dev (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls hono`
+  - Upgrade target: prisma@7.10.0 (snapshot CUR) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 6MO: @angular/cli@21.2.3
+
+- **Fix:** `hono` fixed in **4.13.16** (released 2026-11-01); affected versions in our data: 4.11.4, 4.12.8, 4.13.8
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| 6MO | @angular/cli@21.2.3, prisma@7.5.0 |
+| CUR | @angular/cli@22.1.8 |
+
+</details>
+
+**✅ Action**
+
+1. Confirm the version your project really installs: `npm ls hono` (our data is the typical tree of each tool version, not your lockfile).
+2. **Option 1:** Upgrade to **prisma@7.10.0**, the lowest version in our data whose tree no longer contains an affected version. Risk: low, same major version; still run your tests.
+3. **Option 2:** Force `hono@4.13.16` with an npm `overrides` entry. ⚠️ Risk: `@prisma/dev@0.20.0` only accepts `hono@""4.11.4""`, so this combination was never released or tested by `@prisma/dev`; run your build and tests.
+4. Otherwise wait for a `@prisma/dev` release that allows `hono >= 4.13.16`. Upgrading `hono` on its own does not work because `@prisma/dev@0.20.0` only accepts `hono@""4.11.4""`.",
+aff-02-p2,affects_me,terse,GHSA-4m76-xfj5-7975 impact on prisma@7.5.0?,True,1.0,yes,yes,True,[],True,[],advisory,structured,False,,0,[],"[[""hono@4.11.4""], [""4.13.16""]]","[[""GHSA-4m76-xfj5-7975"", ""MODERATE"", ""npm:hono@4.11.4"", ""4.13.16"", ""INDIRECT""]]","**Yes, GHSA-4m76-xfj5-7975 affects prisma@7.5.0**: its dependency tree installs `hono@4.11.4` (indirect), which is in the affected range.
+
+Snapshot: **6MO**
+
+**GHSA-4m76-xfj5-7975** 🟨 MODERATE · CVSS 5.3 · published 2026-11-12
+
+> Hono: `mount()` and `app.mount()` can forward a path that bypasses middleware scoped inside the mount prefix
+
+**Exposed (1):** `prisma@7.5.0` (6MO)
+
+- **prisma@7.5.0** installs `hono@4.11.4` (indirect)
+  - Path: `prisma@7.5.0 → @prisma/dev@0.20.0 → hono@4.11.4`
+  - Fixed in **4.13.16** (released 2026-11-01)
+  - **Wait for upstream**: @prisma/dev@0.20.0 requires hono@""4.11.4"", which does not allow 4.13.16. The fix arrives only when @prisma/dev (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls hono`
+  - Upgrade target: prisma@7.10.0 (snapshot CUR) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 6MO: @angular/cli@21.2.3
+
+- **Fix:** `hono` fixed in **4.13.16** (released 2026-11-01); affected versions in our data: 4.11.4, 4.12.8, 4.13.8
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| 6MO | @angular/cli@21.2.3, prisma@7.5.0 |
+| CUR | @angular/cli@22.1.8 |
+
+</details>
+
+**✅ Action**
+
+1. Confirm the version your project really installs: `npm ls hono` (our data is the typical tree of each tool version, not your lockfile).
+2. **Option 1:** Upgrade to **prisma@7.10.0**, the lowest version in our data whose tree no longer contains an affected version. Risk: low, same major version; still run your tests.
+3. **Option 2:** Force `hono@4.13.16` with an npm `overrides` entry. ⚠️ Risk: `@prisma/dev@0.20.0` only accepts `hono@""4.11.4""`, so this combination was never released or tested by `@prisma/dev`; run your build and tests.
+4. Otherwise wait for a `@prisma/dev` release that allows `hono >= 4.13.16`. Upgrading `hono` on its own does not work because `@prisma/dev@0.20.0` only accepts `hono@""4.11.4""`.",
+aff-02-p3,affects_me,indirect,Security asked whether GHSA-4m76-xfj5-7975 matters for a project built on prisma 7.5.0. Does it?,True,1.0,yes,yes,True,[],True,[],advisory,structured,False,,0,[],"[[""hono@4.11.4""], [""4.13.16""]]","[[""GHSA-4m76-xfj5-7975"", ""MODERATE"", ""npm:hono@4.11.4"", ""4.13.16"", ""INDIRECT""]]","**Yes, GHSA-4m76-xfj5-7975 affects prisma@7.5.0**: its dependency tree installs `hono@4.11.4` (indirect), which is in the affected range.
+
+Snapshot: **6MO**
+
+**GHSA-4m76-xfj5-7975** 🟨 MODERATE · CVSS 5.3 · published 2026-11-12
+
+> Hono: `mount()` and `app.mount()` can forward a path that bypasses middleware scoped inside the mount prefix
+
+**Exposed (1):** `prisma@7.5.0` (6MO)
+
+- **prisma@7.5.0** installs `hono@4.11.4` (indirect)
+  - Path: `prisma@7.5.0 → @prisma/dev@0.20.0 → hono@4.11.4`
+  - Fixed in **4.13.16** (released 2026-11-01)
+  - **Wait for upstream**: @prisma/dev@0.20.0 requires hono@""4.11.4"", which does not allow 4.13.16. The fix arrives only when @prisma/dev (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls hono`
+  - Upgrade target: prisma@7.10.0 (snapshot CUR) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 6MO: @angular/cli@21.2.3
+
+- **Fix:** `hono` fixed in **4.13.16** (released 2026-11-01); affected versions in our data: 4.11.4, 4.12.8, 4.13.8
+
+<details><summary>Exposure in every snapshot</summary>
+
+| Snapshot | Exposed tools |
+|---|---|
+| 6MO | @angular/cli@21.2.3, prisma@7.5.0 |
+| CUR | @angular/cli@22.1.8 |
+
+</details>
+
+**✅ Action**
+
+1. Confirm the version your project really installs: `npm ls hono` (our data is the typical tree of each tool version, not your lockfile).
+2. **Option 1:** Upgrade to **prisma@7.10.0**, the lowest version in our data whose tree no longer contains an affected version. Risk: low, same major version; still run your tests.
+3. **Option 2:** Force `hono@4.13.16` with an npm `overrides` entry. ⚠️ Risk: `@prisma/dev@0.20.0` only accepts `hono@""4.11.4""`, so this combination was never released or tested by `@prisma/dev`; run your build and tests.
+4. Otherwise wait for a `@prisma/dev` release that allows `hono >= 4.13.16`. Upgrading `hono` on its own does not work because `@prisma/dev@0.20.0` only accepts `hono@""4.11.4""`.",
+pkg-01-p1,package,casual,any known CVEs for pacote@18.0.6?,True,1.0,,,,[],True,[],package,structured,False,,0,[],"[[""GHSA-w4pp-8pjf-rmxw""]]","[[""GHSA-w4pp-8pjf-rmxw"", ""HIGH"", ""21.5.1""]]","### pacote@18.0.6
+JavaScript package downloader
+- Maintainers: 4 (martinrrm, npm-cli-ops, reggi, saquibkhan)
+- Last release: 2026-11-07
+- Used by (W2026_47): none of the 20 tools
+- Advisories on stored versions: GHSA-w4pp-8pjf-rmxw (HIGH)",
+pkg-01-p2,package,terse,is pacote 18.0.6 vulnerable?,True,1.0,,,,[],True,[],package,structured,False,,0,[],"[[""GHSA-w4pp-8pjf-rmxw""]]","[[""GHSA-w4pp-8pjf-rmxw"", ""HIGH"", ""21.5.1""]]","### pacote
+JavaScript package downloader
+- Maintainers: 4 (martinrrm, npm-cli-ops, reggi, saquibkhan)
+- Last release: 2026-11-07
+- Used by (W2026_47): none of the 20 tools
+- Advisories on stored versions: GHSA-w4pp-8pjf-rmxw (HIGH)",
+pkg-01-p3,package,indirect,We found pacote@18.0.6 in our lockfile. Which advisories apply to it?,True,1.0,,,,[],True,[],package,structured,False,,0,[],"[[""GHSA-w4pp-8pjf-rmxw""]]","[[""GHSA-w4pp-8pjf-rmxw"", ""HIGH"", ""21.5.1""]]","### pacote@18.0.6
+JavaScript package downloader
+- Maintainers: 4 (martinrrm, npm-cli-ops, reggi, saquibkhan)
+- Last release: 2026-11-07
+- Used by (W2026_47): none of the 20 tools
+- Advisories on stored versions: GHSA-w4pp-8pjf-rmxw (HIGH)",
+pkg-02-p1,package,casual,any known CVEs for zod@3.21.4?,True,1.0,,,,[],True,[],package,structured,False,,0,[],"[[""GHSA-m95q-7qp3-xv42"", ""GHSA-mrhx-c7xc-m3w5""]]","[[""GHSA-m95q-7qp3-xv42"", ""MODERATE"", ""3.22.3""], [""GHSA-mrhx-c7xc-m3w5"", ""HIGH"", ""4.6.6""]]","### zod@3.21.4
+TypeScript-first schema declaration and validation library with static type inference
+- Maintainers: 1 (colinhacks) ⚠️ single maintainer
+- Last release: 2026-10-12
+- Used by (W2026_47): none of the 20 tools
+- Advisories on stored versions: GHSA-m95q-7qp3-xv42 (MODERATE), GHSA-mrhx-c7xc-m3w5 (HIGH)",
+pkg-02-p2,package,terse,is zod 3.21.4 vulnerable?,True,1.0,,,,[],True,[],package,structured,False,,0,[],"[[""GHSA-m95q-7qp3-xv42"", ""GHSA-mrhx-c7xc-m3w5""]]","[[""GHSA-m95q-7qp3-xv42"", ""MODERATE"", ""3.22.3""], [""GHSA-mrhx-c7xc-m3w5"", ""HIGH"", ""4.6.6""]]","### zod
+TypeScript-first schema declaration and validation library with static type inference
+- Maintainers: 1 (colinhacks) ⚠️ single maintainer
+- Last release: 2026-10-12
+- Used by (W2026_47): @angular/cli@22.2.7
+  - `@angular/cli@22.2.7 → zod@4.6.6`
+- Advisories on stored versions: GHSA-m95q-7qp3-xv42 (MODERATE), GHSA-mrhx-c7xc-m3w5 (HIGH)",
+pkg-02-p3,package,indirect,We found zod@3.21.4 in our lockfile. Which advisories apply to it?,True,1.0,,,,[],True,[],package,structured,False,,0,[],"[[""GHSA-m95q-7qp3-xv42"", ""GHSA-mrhx-c7xc-m3w5""]]","[[""GHSA-m95q-7qp3-xv42"", ""MODERATE"", ""3.22.3""], [""GHSA-mrhx-c7xc-m3w5"", ""HIGH"", ""4.6.6""]]","### zod@3.21.4
+TypeScript-first schema declaration and validation library with static type inference
+- Maintainers: 1 (colinhacks) ⚠️ single maintainer
+- Last release: 2026-10-12
+- Used by (W2026_47): none of the 20 tools
+- Advisories on stored versions: GHSA-m95q-7qp3-xv42 (MODERATE), GHSA-mrhx-c7xc-m3w5 (HIGH)",
+path-01-p1,dependency_path,casual,how does cypress 13.2.0 end up pulling in form-data?,True,1.0,,,,[],True,[],package,structured,False,,2,[],"[""form-data@2.3.3""]","[[""npm:form-data@2.3.3"", ""INDIRECT""]]","### form-data
+A library to create readable ""multipart/form-data"" streams. Can be used to submit forms and file uploads to other web applications.
+- Maintainers: 6 (alexindigo, dylanpiercey, ljharb, mikeal, niftylettuce, titanism)
+- Last release: 2026-06-12
+- Used by (W2026_47): cypress@16.3.0
+  - `cypress@16.3.0 → @cypress/request@4.0.1 → form-data@4.0.6`
+- Advisories on stored versions: GHSA-fjxv-7rqg-78g4 (CRITICAL), GHSA-hmw2-7cc7-3qxx (HIGH)
+
+**GHSA-fjxv-7rqg-78g4** 🟥 CRITICAL · published 2025-07-21
+
+> form-data uses unsafe random function in form-data for choosing boundary
+
+**Exposed (1):** `cypress@13.2.0` (36MO)
+
+- **cypress@13.2.0** installs `form-data@2.3.3` (indirect)
+  - Path: `cypress@13.2.0 → @cypress/request@3.0.1 → form-data@2.3.3`
+  - Fixed in **2.5.4** (released 2025-07-17)
+  - **Wait for upstream**: @cypress/request@3.0.1 requires form-data@""~2.3.2"", which does not allow 2.5.4. The fix arrives only when @cypress/request (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls form-data`
+  - Upgrade target: cypress@13.15.0 (snapshot BASE) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 36MO: storybook@7.4.4
+
+- **Fix:** `form-data` fixed in **2.5.4** (released 2025-07-17); affected versions in our data: 2.3.3
+- **Fix:** `form-data` fixed in **4.0.4** (released 2025-07-17); affected versions in our data: 4.0.0, 4.0.2
+
+**GHSA-hmw2-7cc7-3qxx** 🟧 HIGH · CVSS 7.5 · published 2026-06-15
+
+> form-data: CRLF injection in form-data via unescaped multipart field names and filenames
+
+**Exposed (1):** `cypress@13.2.0` (36MO)
+
+- **cypress@13.2.0** installs `form-data@2.3.3` (indirect)
+  - Path: `cypress@13.2.0 → @cypress/request@3.0.1 → form-data@2.3.3`
+  - Fixed in **2.5.6** (released 2026-06-12)
+  - **Wait for upstream**: @cypress/request@3.0.1 requires form-data@""~2.3.2"", which does not allow 2.5.6. The fix arrives only when @cypress/request (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls form-data`
+  - Upgrade target: cypress@13.15.0 (snapshot BASE) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 36MO: storybook@7.4.4
+
+- **Fix:** `form-data` fixed in **2.5.6** (released 2026-06-12); affected versions in our data: 2.3.3
+- **Fix:** `form-data` fixed in **4.0.6** (released 2026-06-12); affected versions in our data: 4.0.0, 4.0.2, 4.0.4, 4.0.5",
+path-01-p2,dependency_path,terse,form-data version in cypress 13.2.0,True,1.0,,,,[],True,[],package,structured,False,,2,[],"[""form-data@2.3.3""]","[[""npm:form-data@2.3.3"", ""INDIRECT""]]","### form-data
+A library to create readable ""multipart/form-data"" streams. Can be used to submit forms and file uploads to other web applications.
+- Maintainers: 6 (alexindigo, dylanpiercey, ljharb, mikeal, niftylettuce, titanism)
+- Last release: 2026-06-12
+- Used by (W2026_47): cypress@16.3.0
+  - `cypress@16.3.0 → @cypress/request@4.0.1 → form-data@4.0.6`
+- Advisories on stored versions: GHSA-fjxv-7rqg-78g4 (CRITICAL), GHSA-hmw2-7cc7-3qxx (HIGH)
+
+**GHSA-fjxv-7rqg-78g4** 🟥 CRITICAL · published 2025-07-21
+
+> form-data uses unsafe random function in form-data for choosing boundary
+
+**Exposed (1):** `cypress@13.2.0` (36MO)
+
+- **cypress@13.2.0** installs `form-data@2.3.3` (indirect)
+  - Path: `cypress@13.2.0 → @cypress/request@3.0.1 → form-data@2.3.3`
+  - Fixed in **2.5.4** (released 2025-07-17)
+  - **Wait for upstream**: @cypress/request@3.0.1 requires form-data@""~2.3.2"", which does not allow 2.5.4. The fix arrives only when @cypress/request (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls form-data`
+  - Upgrade target: cypress@13.15.0 (snapshot BASE) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 36MO: storybook@7.4.4
+
+- **Fix:** `form-data` fixed in **2.5.4** (released 2025-07-17); affected versions in our data: 2.3.3
+- **Fix:** `form-data` fixed in **4.0.4** (released 2025-07-17); affected versions in our data: 4.0.0, 4.0.2
+
+**GHSA-hmw2-7cc7-3qxx** 🟧 HIGH · CVSS 7.5 · published 2026-06-15
+
+> form-data: CRLF injection in form-data via unescaped multipart field names and filenames
+
+**Exposed (1):** `cypress@13.2.0` (36MO)
+
+- **cypress@13.2.0** installs `form-data@2.3.3` (indirect)
+  - Path: `cypress@13.2.0 → @cypress/request@3.0.1 → form-data@2.3.3`
+  - Fixed in **2.5.6** (released 2026-06-12)
+  - **Wait for upstream**: @cypress/request@3.0.1 requires form-data@""~2.3.2"", which does not allow 2.5.6. The fix arrives only when @cypress/request (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls form-data`
+  - Upgrade target: cypress@13.15.0 (snapshot BASE) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 36MO: storybook@7.4.4
+
+- **Fix:** `form-data` fixed in **2.5.6** (released 2026-06-12); affected versions in our data: 2.3.3
+- **Fix:** `form-data` fixed in **4.0.6** (released 2026-06-12); affected versions in our data: 4.0.0, 4.0.2, 4.0.4, 4.0.5",
+path-01-p3,dependency_path,indirect,Our lockfile for cypress 13.2.0 lists form-data. Which version is it and what pulls it in?,True,1.0,,,,[],True,[],package,structured,False,,2,[],"[""form-data@2.3.3""]","[[""npm:form-data@2.3.3"", ""INDIRECT""]]","### form-data
+A library to create readable ""multipart/form-data"" streams. Can be used to submit forms and file uploads to other web applications.
+- Maintainers: 6 (alexindigo, dylanpiercey, ljharb, mikeal, niftylettuce, titanism)
+- Last release: 2026-06-12
+- Used by (W2026_47): cypress@16.3.0
+  - `cypress@16.3.0 → @cypress/request@4.0.1 → form-data@4.0.6`
+- Advisories on stored versions: GHSA-fjxv-7rqg-78g4 (CRITICAL), GHSA-hmw2-7cc7-3qxx (HIGH)
+
+**GHSA-fjxv-7rqg-78g4** 🟥 CRITICAL · published 2025-07-21
+
+> form-data uses unsafe random function in form-data for choosing boundary
+
+**Exposed (1):** `cypress@13.2.0` (36MO)
+
+- **cypress@13.2.0** installs `form-data@2.3.3` (indirect)
+  - Path: `cypress@13.2.0 → @cypress/request@3.0.1 → form-data@2.3.3`
+  - Fixed in **2.5.4** (released 2025-07-17)
+  - **Wait for upstream**: @cypress/request@3.0.1 requires form-data@""~2.3.2"", which does not allow 2.5.4. The fix arrives only when @cypress/request (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls form-data`
+  - Upgrade target: cypress@13.15.0 (snapshot BASE) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 36MO: storybook@7.4.4
+
+- **Fix:** `form-data` fixed in **2.5.4** (released 2025-07-17); affected versions in our data: 2.3.3
+- **Fix:** `form-data` fixed in **4.0.4** (released 2025-07-17); affected versions in our data: 4.0.0, 4.0.2
+
+**GHSA-hmw2-7cc7-3qxx** 🟧 HIGH · CVSS 7.5 · published 2026-06-15
+
+> form-data: CRLF injection in form-data via unescaped multipart field names and filenames
+
+**Exposed (1):** `cypress@13.2.0` (36MO)
+
+- **cypress@13.2.0** installs `form-data@2.3.3` (indirect)
+  - Path: `cypress@13.2.0 → @cypress/request@3.0.1 → form-data@2.3.3`
+  - Fixed in **2.5.6** (released 2026-06-12)
+  - **Wait for upstream**: @cypress/request@3.0.1 requires form-data@""~2.3.2"", which does not allow 2.5.6. The fix arrives only when @cypress/request (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls form-data`
+  - Upgrade target: cypress@13.15.0 (snapshot BASE) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+- Also exposed in 36MO: storybook@7.4.4
+
+- **Fix:** `form-data` fixed in **2.5.6** (released 2026-06-12); affected versions in our data: 2.3.3
+- **Fix:** `form-data` fixed in **4.0.6** (released 2026-06-12); affected versions in our data: 4.0.0, 4.0.2, 4.0.4, 4.0.5",
+path-02-p1,dependency_path,casual,how does prisma 7.5.0 end up pulling in mysql2?,True,1.0,,,,[],True,[],package,structured,False,,1,[],"[""mysql2@3.15.3""]","[[""npm:mysql2@3.15.3"", ""DIRECT""]]","### mysql2
+fast mysql driver. Implements core protocol, prepared statements, ssl and compression in native JS
+- Maintainers: 1 (sidorares) ⚠️ single maintainer
+- Last release: 2026-11-16
+- Used by (W2026_47): prisma@7.10.1
+  - `prisma@7.10.1 → mysql2@3.24.4`
+- Advisories on stored versions: GHSA-3f6p-5ww8-9rcr (HIGH), GHSA-rgwj-5xj2-c3m3 (MODERATE)
+
+**GHSA-3f6p-5ww8-9rcr** 🟧 HIGH · published 2026-09-01
+
+> MySQL2: Auth Plugin Downgrade to mysql_clear_password Leaks Plaintext Credentials
+
+**Exposed (1):** `prisma@7.5.0` (6MO)
+
+- **prisma@7.5.0** installs `mysql2@3.15.3` (direct)
+  - Path: `prisma@7.5.0 → mysql2@3.15.3`
+  - Fixed in **3.22.0** (released 2026-04-10)
+  - **Wait for upstream**: prisma@7.5.0 pins mysql2@""3.15.3"", which does not allow 3.22.0. Upgrading mysql2 on its own will not work; wait for a prisma release that depends on mysql2 >= 3.22.0, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls mysql2`
+  - Upgrade target: prisma@7.10.1 (snapshot W2026_47) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+
+- **Fix:** `mysql2` fixed in **3.22.0** (released 2026-04-10); affected versions in our data: 3.15.3
+
+**GHSA-rgwj-5xj2-c3m3** 🟨 MODERATE · CVSS 5.9 · published 2026-08-31
+
+> MySQL2: Unbounded zlib inflate in compressed MySQL protocol handler allows decompression-bomb DoS
+
+**Exposed (1):** `prisma@7.5.0` (6MO)
+
+- **prisma@7.5.0** installs `mysql2@3.15.3` (direct)
+  - Path: `prisma@7.5.0 → mysql2@3.15.3`
+  - Fixed in **3.23.1** (released 2026-07-19)
+  - **Wait for upstream**: prisma@7.5.0 pins mysql2@""3.15.3"", which does not allow 3.23.1. Upgrading mysql2 on its own will not work; wait for a prisma release that depends on mysql2 >= 3.23.1, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls mysql2`
+  - Upgrade target: prisma@7.10.1 (snapshot W2026_47) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+
+- **Fix:** `mysql2` fixed in **3.23.1** (released 2026-07-19); affected versions in our data: 3.15.3",
+path-02-p2,dependency_path,terse,mysql2 version in prisma 7.5.0,True,1.0,,,,[],True,[],package,structured,False,,1,[],"[""mysql2@3.15.3""]","[[""npm:mysql2@3.15.3"", ""DIRECT""]]","### mysql2
+fast mysql driver. Implements core protocol, prepared statements, ssl and compression in native JS
+- Maintainers: 1 (sidorares) ⚠️ single maintainer
+- Last release: 2026-11-16
+- Used by (W2026_47): prisma@7.10.1
+  - `prisma@7.10.1 → mysql2@3.24.4`
+- Advisories on stored versions: GHSA-3f6p-5ww8-9rcr (HIGH), GHSA-rgwj-5xj2-c3m3 (MODERATE)
+
+**GHSA-3f6p-5ww8-9rcr** 🟧 HIGH · published 2026-09-01
+
+> MySQL2: Auth Plugin Downgrade to mysql_clear_password Leaks Plaintext Credentials
+
+**Exposed (1):** `prisma@7.5.0` (6MO)
+
+- **prisma@7.5.0** installs `mysql2@3.15.3` (direct)
+  - Path: `prisma@7.5.0 → mysql2@3.15.3`
+  - Fixed in **3.22.0** (released 2026-04-10)
+  - **Wait for upstream**: prisma@7.5.0 pins mysql2@""3.15.3"", which does not allow 3.22.0. Upgrading mysql2 on its own will not work; wait for a prisma release that depends on mysql2 >= 3.22.0, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls mysql2`
+  - Upgrade target: prisma@7.10.1 (snapshot W2026_47) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+
+- **Fix:** `mysql2` fixed in **3.22.0** (released 2026-04-10); affected versions in our data: 3.15.3
+
+**GHSA-rgwj-5xj2-c3m3** 🟨 MODERATE · CVSS 5.9 · published 2026-08-31
+
+> MySQL2: Unbounded zlib inflate in compressed MySQL protocol handler allows decompression-bomb DoS
+
+**Exposed (1):** `prisma@7.5.0` (6MO)
+
+- **prisma@7.5.0** installs `mysql2@3.15.3` (direct)
+  - Path: `prisma@7.5.0 → mysql2@3.15.3`
+  - Fixed in **3.23.1** (released 2026-07-19)
+  - **Wait for upstream**: prisma@7.5.0 pins mysql2@""3.15.3"", which does not allow 3.23.1. Upgrading mysql2 on its own will not work; wait for a prisma release that depends on mysql2 >= 3.23.1, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls mysql2`
+  - Upgrade target: prisma@7.10.1 (snapshot W2026_47) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+
+- **Fix:** `mysql2` fixed in **3.23.1** (released 2026-07-19); affected versions in our data: 3.15.3",
+path-02-p3,dependency_path,indirect,Our lockfile for prisma 7.5.0 lists mysql2. Which version is it and what pulls it in?,True,1.0,,,,[],True,[],package,structured,False,,1,[],"[""mysql2@3.15.3""]","[[""npm:mysql2@3.15.3"", ""DIRECT""]]","### mysql2
+fast mysql driver. Implements core protocol, prepared statements, ssl and compression in native JS
+- Maintainers: 1 (sidorares) ⚠️ single maintainer
+- Last release: 2026-11-16
+- Used by (W2026_47): prisma@7.10.1
+  - `prisma@7.10.1 → mysql2@3.24.4`
+- Advisories on stored versions: GHSA-3f6p-5ww8-9rcr (HIGH), GHSA-rgwj-5xj2-c3m3 (MODERATE)
+
+**GHSA-3f6p-5ww8-9rcr** 🟧 HIGH · published 2026-09-01
+
+> MySQL2: Auth Plugin Downgrade to mysql_clear_password Leaks Plaintext Credentials
+
+**Exposed (1):** `prisma@7.5.0` (6MO)
+
+- **prisma@7.5.0** installs `mysql2@3.15.3` (direct)
+  - Path: `prisma@7.5.0 → mysql2@3.15.3`
+  - Fixed in **3.22.0** (released 2026-04-10)
+  - **Wait for upstream**: prisma@7.5.0 pins mysql2@""3.15.3"", which does not allow 3.22.0. Upgrading mysql2 on its own will not work; wait for a prisma release that depends on mysql2 >= 3.22.0, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls mysql2`
+  - Upgrade target: prisma@7.10.1 (snapshot W2026_47) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+
+- **Fix:** `mysql2` fixed in **3.22.0** (released 2026-04-10); affected versions in our data: 3.15.3
+
+**GHSA-rgwj-5xj2-c3m3** 🟨 MODERATE · CVSS 5.9 · published 2026-08-31
+
+> MySQL2: Unbounded zlib inflate in compressed MySQL protocol handler allows decompression-bomb DoS
+
+**Exposed (1):** `prisma@7.5.0` (6MO)
+
+- **prisma@7.5.0** installs `mysql2@3.15.3` (direct)
+  - Path: `prisma@7.5.0 → mysql2@3.15.3`
+  - Fixed in **3.23.1** (released 2026-07-19)
+  - **Wait for upstream**: prisma@7.5.0 pins mysql2@""3.15.3"", which does not allow 3.23.1. Upgrading mysql2 on its own will not work; wait for a prisma release that depends on mysql2 >= 3.23.1, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls mysql2`
+  - Upgrade target: prisma@7.10.1 (snapshot W2026_47) is the lowest covered version whose tree no longer contains an affected version. Versions in between were not resolved.
+
+- **Fix:** `mysql2` fixed in **3.23.1** (released 2026-07-19); affected versions in our data: 3.15.3",
+mnt-01-p1,maintainer,casual,who are the maintainers of seroval?,True,1.0,,,,[],True,[],package,structured,False,,2,[],"[""lxsmnsyc"", ""schiller-manuel""]","[[""lxsmnsyc""], [""schiller-manuel""]]","### seroval
+Stringify JS values
+- Maintainers: 2 (lxsmnsyc, schiller-manuel)
+- Last release: 2026-11-11
+- Used by (W2026_47): nuxt@4.6.4
+  - `nuxt@4.6.4 → @nuxt/vite-builder@4.6.4 → seroval@1.8.1`
+- Advisories on stored versions: GHSA-7rv5-mrxv-xcr9 (HIGH), GHSA-97r2-qh9m-474h (HIGH), GHSA-9wx9-5pv9-3349 (MODERATE), GHSA-f86p-h4j2-7qgj (MODERATE), GHSA-jp82-f5mq-hwhp (HIGH), GHSA-mv8w-475r-vwqw (CRITICAL), GHSA-p6vx-979v-rg4c (CRITICAL), GHSA-wp97-x4hv-qvhp (HIGH)",
+mnt-01-p2,maintainer,terse,seroval maintainers,True,1.0,,,,[],True,[],package,structured,False,,2,[],"[""lxsmnsyc"", ""schiller-manuel""]","[[""lxsmnsyc""], [""schiller-manuel""]]","### seroval
+Stringify JS values
+- Maintainers: 2 (lxsmnsyc, schiller-manuel)
+- Last release: 2026-11-11
+- Used by (W2026_47): nuxt@4.6.4
+  - `nuxt@4.6.4 → @nuxt/vite-builder@4.6.4 → seroval@1.8.1`
+- Advisories on stored versions: GHSA-7rv5-mrxv-xcr9 (HIGH), GHSA-97r2-qh9m-474h (HIGH), GHSA-9wx9-5pv9-3349 (MODERATE), GHSA-f86p-h4j2-7qgj (MODERATE), GHSA-jp82-f5mq-hwhp (HIGH), GHSA-mv8w-475r-vwqw (CRITICAL), GHSA-p6vx-979v-rg4c (CRITICAL), GHSA-wp97-x4hv-qvhp (HIGH)",
+mnt-01-p3,maintainer,indirect,"Before we rely on seroval, who actually maintains it?",True,1.0,,,,[],True,[],package,structured,False,,2,[],"[""lxsmnsyc"", ""schiller-manuel""]","[[""lxsmnsyc""], [""schiller-manuel""]]","### seroval
+Stringify JS values
+- Maintainers: 2 (lxsmnsyc, schiller-manuel)
+- Last release: 2026-11-11
+- Used by (W2026_47): nuxt@4.6.4
+  - `nuxt@4.6.4 → @nuxt/vite-builder@4.6.4 → seroval@1.8.1`
+- Advisories on stored versions: GHSA-7rv5-mrxv-xcr9 (HIGH), GHSA-97r2-qh9m-474h (HIGH), GHSA-9wx9-5pv9-3349 (MODERATE), GHSA-f86p-h4j2-7qgj (MODERATE), GHSA-jp82-f5mq-hwhp (HIGH), GHSA-mv8w-475r-vwqw (CRITICAL), GHSA-p6vx-979v-rg4c (CRITICAL), GHSA-wp97-x4hv-qvhp (HIGH)",
+mnt-02-p1,maintainer,casual,who are the maintainers of @eslint/plugin-kit?,True,1.0,,,,[],True,[],package,structured,False,,0,[],"[""eslintbot"", ""openjsfoundation""]","[[""openjsfoundation""], [""eslintbot""]]","### @eslint/plugin-kit
+Utilities for building ESLint plugins.
+- Maintainers: 2 (eslintbot, openjsfoundation)
+- Last release: 2026-09-03
+- Used by (W2026_47): eslint@10.15.0
+  - `eslint@10.15.0 → @eslint/plugin-kit@0.7.3`
+- Advisories on stored versions: GHSA-7q7g-4xm8-89cq (LOW), GHSA-xffm-g5w8-qvg7 (LOW)",
+mnt-02-p2,maintainer,terse,@eslint/plugin-kit maintainers,True,1.0,,,,[],True,[],package,structured,False,,0,[],"[""eslintbot"", ""openjsfoundation""]","[[""openjsfoundation""], [""eslintbot""]]","### @eslint/plugin-kit
+Utilities for building ESLint plugins.
+- Maintainers: 2 (eslintbot, openjsfoundation)
+- Last release: 2026-09-03
+- Used by (W2026_47): eslint@10.15.0
+  - `eslint@10.15.0 → @eslint/plugin-kit@0.7.3`
+- Advisories on stored versions: GHSA-7q7g-4xm8-89cq (LOW), GHSA-xffm-g5w8-qvg7 (LOW)",
+mnt-02-p3,maintainer,indirect,"Before we rely on @eslint/plugin-kit, who actually maintains it?",True,1.0,,,,[],True,[],package,structured,False,,0,[],"[""eslintbot"", ""openjsfoundation""]","[[""openjsfoundation""], [""eslintbot""]]","### @eslint/plugin-kit
+Utilities for building ESLint plugins.
+- Maintainers: 2 (eslintbot, openjsfoundation)
+- Last release: 2026-09-03
+- Used by (W2026_47): eslint@10.15.0
+  - `eslint@10.15.0 → @eslint/plugin-kit@0.7.3`
+- Advisories on stored versions: GHSA-7q7g-4xm8-89cq (LOW), GHSA-xffm-g5w8-qvg7 (LOW)",
+conc-01-p1,concentration,casual,Which dependencies are shared by the most tools?,True,1.0,,,,[],True,[],concentration,structured,False,,12,[],"[""debug@4.4.3"", ""ms@2.1.3"", ""semver@7.8.6""]","[[""npm:debug@4.4.3"", 9], [""npm:ms@2.1.3"", 9], [""npm:semver@7.8.6"", 8], [""npm:picocolors@1.1.1"", 7], [""npm:picomatch@4.0.7"", 7], [""npm:tslib@2.9.1"", 7]]","### Packages the most tools rest on (snapshot W2026_47)
+| Package version | Tools above it | Maintainers | Last release |
+|---|---|---|---|
+| debug@4.4.3 | 9 | 2 | 2025-09-13 |
+| ms@2.1.3 | 9 | 6 | 2025-08-27 |
+| semver@7.8.6 | 8 | 4 | 2026-11-02 |
+| picocolors@1.1.1 | 7 | 1 | 2024-10-16 |
+| picomatch@4.0.7 | 7 | 4 | 2026-08-24 |
+| tslib@2.9.1 | 7 | 7 | 2026-10-30 |
+| ansi-regex@6.6.0 | 6 | 1 | 2026-11-08 |
+| cross-spawn@7.0.6 | 6 | 1 | 2024-11-18 |
+| escalade@3.2.0 | 6 | 1 | 2024-08-29 |
+| fast-deep-equal@3.1.3 | 6 | 1 | 2020-06-08 |
+| graceful-fs@4.2.12 | 6 | 1 | 2026-11-12 |
+| has-flag@4.0.0 | 6 | 1 | 2021-07-19 |
+| is-extglob@2.1.1 | 6 | 2 | 2016-12-11 |
+| is-glob@4.0.3 | 6 | 3 | 2021-09-29 |
+| isexe@2.0.0 | 6 | 1 | 2026-02-09 |",
+conc-01-p2,concentration,casual,What are the most common transitive dependencies across the tracked tools?,True,1.0,,,,[],True,[],concentration,structured,False,,1,[],"[""debug@4.4.3"", ""ms@2.1.3"", ""semver@7.8.6""]","[[""npm:debug@4.4.3"", 9], [""npm:ms@2.1.3"", 9], [""npm:semver@7.8.6"", 8], [""npm:picocolors@1.1.1"", 7], [""npm:picomatch@4.0.7"", 7], [""npm:tslib@2.9.1"", 7]]","### Packages the most tools rest on (snapshot W2026_47)
+| Package version | Tools above it | Maintainers | Last release |
+|---|---|---|---|
+| debug@4.4.3 | 9 | 2 | 2025-09-13 |
+| ms@2.1.3 | 9 | 6 | 2025-08-27 |
+| semver@7.8.6 | 8 | 4 | 2026-11-02 |
+| picocolors@1.1.1 | 7 | 1 | 2024-10-16 |
+| picomatch@4.0.7 | 7 | 4 | 2026-08-24 |
+| tslib@2.9.1 | 7 | 7 | 2026-10-30 |
+| ansi-regex@6.6.0 | 6 | 1 | 2026-11-08 |
+| cross-spawn@7.0.6 | 6 | 1 | 2024-11-18 |
+| escalade@3.2.0 | 6 | 1 | 2024-08-29 |
+| fast-deep-equal@3.1.3 | 6 | 1 | 2020-06-08 |
+| graceful-fs@4.2.12 | 6 | 1 | 2026-11-12 |
+| has-flag@4.0.0 | 6 | 1 | 2021-07-19 |
+| is-extglob@2.1.1 | 6 | 2 | 2016-12-11 |
+| is-glob@4.0.3 | 6 | 3 | 2021-09-29 |
+| isexe@2.0.0 | 6 | 1 | 2026-02-09 |",
+conc-01-p3,concentration,terse,top shared dependencies,True,1.0,,,,[],True,[],concentration,structured,False,,1,[],"[""debug@4.4.3"", ""ms@2.1.3"", ""semver@7.8.6""]","[[""npm:debug@4.4.3"", 9], [""npm:ms@2.1.3"", 9], [""npm:semver@7.8.6"", 8], [""npm:picocolors@1.1.1"", 7], [""npm:picomatch@4.0.7"", 7], [""npm:tslib@2.9.1"", 7]]","### Packages the most tools rest on (snapshot W2026_47)
+| Package version | Tools above it | Maintainers | Last release |
+|---|---|---|---|
+| debug@4.4.3 | 9 | 2 | 2025-09-13 |
+| ms@2.1.3 | 9 | 6 | 2025-08-27 |
+| semver@7.8.6 | 8 | 4 | 2026-11-02 |
+| picocolors@1.1.1 | 7 | 1 | 2024-10-16 |
+| picomatch@4.0.7 | 7 | 4 | 2026-08-24 |
+| tslib@2.9.1 | 7 | 7 | 2026-10-30 |
+| ansi-regex@6.6.0 | 6 | 1 | 2026-11-08 |
+| cross-spawn@7.0.6 | 6 | 1 | 2024-11-18 |
+| escalade@3.2.0 | 6 | 1 | 2024-08-29 |
+| fast-deep-equal@3.1.3 | 6 | 1 | 2020-06-08 |
+| graceful-fs@4.2.12 | 6 | 1 | 2026-11-12 |
+| has-flag@4.0.0 | 6 | 1 | 2021-07-19 |
+| is-extglob@2.1.1 | 6 | 2 | 2016-12-11 |
+| is-glob@4.0.3 | 6 | 3 | 2021-09-29 |
+| isexe@2.0.0 | 6 | 1 | 2026-02-09 |",
+conc-01-p4,concentration,indirect,"If one package broke, which ones would hit the most tracked tools?",True,1.0,,,,[],True,[],concentration,structured,False,,1,[],"[""debug@4.4.3"", ""ms@2.1.3"", ""semver@7.8.6""]","[[""npm:debug@4.4.3"", 9], [""npm:ms@2.1.3"", 9], [""npm:semver@7.8.6"", 8], [""npm:picocolors@1.1.1"", 7], [""npm:picomatch@4.0.7"", 7], [""npm:tslib@2.9.1"", 7]]","### Packages the most tools rest on (snapshot W2026_47)
+| Package version | Tools above it | Maintainers | Last release |
+|---|---|---|---|
+| debug@4.4.3 | 9 | 2 | 2025-09-13 |
+| ms@2.1.3 | 9 | 6 | 2025-08-27 |
+| semver@7.8.6 | 8 | 4 | 2026-11-02 |
+| picocolors@1.1.1 | 7 | 1 | 2024-10-16 |
+| picomatch@4.0.7 | 7 | 4 | 2026-08-24 |
+| tslib@2.9.1 | 7 | 7 | 2026-10-30 |
+| ansi-regex@6.6.0 | 6 | 1 | 2026-11-08 |
+| cross-spawn@7.0.6 | 6 | 1 | 2024-11-18 |
+| escalade@3.2.0 | 6 | 1 | 2024-08-29 |
+| fast-deep-equal@3.1.3 | 6 | 1 | 2020-06-08 |
+| graceful-fs@4.2.12 | 6 | 1 | 2026-11-12 |
+| has-flag@4.0.0 | 6 | 1 | 2021-07-19 |
+| is-extglob@2.1.1 | 6 | 2 | 2016-12-11 |
+| is-glob@4.0.3 | 6 | 3 | 2021-09-29 |
+| isexe@2.0.0 | 6 | 1 | 2026-02-09 |",

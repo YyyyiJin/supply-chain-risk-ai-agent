@@ -1,0 +1,485 @@
+﻿id,category,style,question,pass,fact_score,verdict_expected,verdict_got,verdict_ok,halluc_ids,tool_ok,tools_called,intent,mode,fallback,fallback_reason,elapsed_ms,missing_facts,expected_facts,sql_result,answer,error
+pkg-01,package,,Which known vulnerabilities affect ajv@8.12.0?,True,1.0,,yes,,[],True,[],package,structured,False,,6252,[],"[[""GHSA-2g4f-4pwh-qvx6""]]","[[""GHSA-2g4f-4pwh-qvx6"", ""MODERATE"", ""8.18.0""]]","### ajv@8.12.0
+Another JSON Schema Validator
+- Maintainers: 2 (blakeembrey, esp)
+- Last release: 2026-04-24
+- Used by (BASE): @nestjs/cli@10.4.5
+  - `@nestjs/cli@10.4.5 → @angular-devkit/core@17.3.8 → ajv@8.12.0`
+- Advisories on stored versions: GHSA-2g4f-4pwh-qvx6 (MODERATE)
+
+**GHSA-2g4f-4pwh-qvx6** 🟨 MODERATE · published 2026-02-11
+
+> ajv has ReDoS when using `$data` option
+
+**Exposed (2):** `@angular/cli@18.2.9` (BASE), `@nestjs/cli@10.4.5` (BASE)
+
+- **@angular/cli@18.2.9** installs `ajv@8.17.1` (indirect)
+  - Path: `@angular/cli@18.2.9 → @angular-devkit/core@18.2.9 → ajv@8.17.1`
+  - Fixed in **8.18.0** (released 2026-02-14)
+  - **Wait for upstream**: @angular-devkit/core@18.2.9 requires ajv@""8.17.1"", which does not allow 8.18.0. The fix arrives only when @angular-devkit/core (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls ajv`
+- **@nestjs/cli@10.4.5** installs `ajv@8.12.0` (indirect)
+  - Path: `@nestjs/cli@10.4.5 → @angular-devkit/core@17.3.8 → ajv@8.12.0`
+  - Fixed in **8.18.0** (released 2026-02-14)
+  - **Wait for upstream**: @angular-devkit/core@17.3.8 requires ajv@""8.12.0"", which does not allow 8.18.0. The fix arrives only when @angular-devkit/core (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls ajv`
+
+- **Fix:** `ajv` fixed in **8.18.0** (released 2026-02-14); affected versions in our data: 8.12.0, 8.17.1",
+pkg-02,package,,Which known vulnerabilities affect uuid@8.3.2?,True,1.0,,yes,,[],True,[],package,structured,False,,4573,[],"[[""GHSA-w5hq-g745-h8pq""]]","[[""GHSA-w5hq-g745-h8pq"", ""MODERATE"", ""11.1.1""]]","### uuid@8.3.2
+RFC9562 UUIDs
+- Maintainers: 2 (broofa, ctavan)
+- Last release: 2026-10-10
+- Used by (BASE): cypress@13.15.0
+  - `cypress@13.15.0 → @cypress/request@3.0.10 → uuid@8.3.2`
+- Advisories on stored versions: GHSA-w5hq-g745-h8pq (MODERATE)
+
+**GHSA-w5hq-g745-h8pq** 🟨 MODERATE · published 2026-04-22
+
+> uuid: Missing buffer bounds check in v3/v5/v6 when buf is provided
+
+**Exposed (2):** `cypress@13.15.0` (BASE), `typeorm@0.3.20` (BASE)
+
+- **cypress@13.15.0** installs `uuid@8.3.2` (indirect)
+  - Path: `cypress@13.15.0 → @cypress/request@3.0.10 → uuid@8.3.2`
+  - Fixed in **11.1.1** (released 2026-04-29)
+  - **Wait for upstream**: @cypress/request@3.0.10 requires uuid@""^8.3.2"", which does not allow 11.1.1. The fix arrives only when @cypress/request (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls uuid`
+- **typeorm@0.3.20** installs `uuid@9.0.1` (direct)
+  - Path: `typeorm@0.3.20 → uuid@9.0.1`
+  - Fixed in **11.1.1** (released 2026-04-29)
+  - **Wait for upstream**: typeorm@0.3.20 pins uuid@""^9.0.0"", which does not allow 11.1.1. Upgrading uuid on its own will not work; wait for a typeorm release that depends on uuid >= 11.1.1, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls uuid`
+
+- **Fix:** `uuid` fixed in **11.1.1** (released 2026-04-29); affected versions in our data: 8.3.2, 9.0.1",
+pkg-03,package,,Which known vulnerabilities affect js-yaml@4.1.1?,True,1.0,,yes,,[],True,[],package,structured,False,,6903,[],"[[""GHSA-2883-xcg3-v3hh"", ""GHSA-52cp-r559-cp3m"", ""GHSA-5p4m-2wfm-xmqj"", ""GHSA-h67p-54hq-rp68""]]","[[""GHSA-2883-xcg3-v3hh"", ""HIGH"", ""4.3.2""], [""GHSA-52cp-r559-cp3m"", ""HIGH"", ""4.3.0""], [""GHSA-5p4m-2wfm-xmqj"", ""HIGH"", ""4.3.1""], [""GHSA-h67p-54hq-rp68"", ""MODERATE"", ""4.2.0""]]","### js-yaml@4.1.1
+YAML 1.2 parser and serializer
+- Maintainers: 1 (vitaly) ⚠️ single maintainer
+- Last release: 2026-10-15
+- Used by (BASE): pm2@5.4.2
+  - `pm2@5.4.2 → js-yaml@4.1.1`
+- Advisories on stored versions: GHSA-2883-xcg3-v3hh (HIGH), GHSA-52cp-r559-cp3m (HIGH), GHSA-5p4m-2wfm-xmqj (HIGH), GHSA-h67p-54hq-rp68 (MODERATE)
+
+**GHSA-2883-xcg3-v3hh** 🟧 HIGH · published 2026-09-08
+
+> js-yaml: maxTotalMergeKeys does not limit CPU use for empty merge sources
+
+**Exposed (1):** `pm2@5.4.2` (BASE)
+
+- **pm2@5.4.2** installs `js-yaml@4.1.1` (direct)
+  - Path: `pm2@5.4.2 → js-yaml@4.1.1`
+  - Fixed in **4.3.2** (released 2026-08-26)
+  - **Wait for upstream**: pm2@5.4.2 pins js-yaml@""~4.1.0"", which does not allow 4.3.2. Upgrading js-yaml on its own will not work; wait for a pm2 release that depends on js-yaml >= 4.3.2, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls js-yaml`
+
+- **Fix:** `js-yaml` fixed in **4.3.2** (released 2026-08-26); affected versions in our data: 4.1.1
+
+**GHSA-52cp-r559-cp3m** 🟧 HIGH · published 2026-07-20
+
+> js-yaml: YAML merge-key chains can force quadratic CPU consumption
+
+**Exposed (1):** `pm2@5.4.2` (BASE)
+
+- **pm2@5.4.2** installs `js-yaml@4.1.1` (direct)
+  - Path: `pm2@5.4.2 → js-yaml@4.1.1`
+  - Fixed in **4.3.0** (released 2026-06-26)
+  - **Wait for upstream**: pm2@5.4.2 pins js-yaml@""~4.1.0"", which does not allow 4.3.0. Upgrading js-yaml on its own will not work; wait for a pm2 release that depends on js-yaml >= 4.3.0, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls js-yaml`
+
+- **Fix:** `js-yaml` fixed in **4.3.0** (released 2026-06-26); affected versions in our data: 4.1.1
+
+**GHSA-5p4m-2wfm-xmqj** 🟧 HIGH · published 2026-08-06
+
+> JS-YAML: Quadratic CPU consumption in !!omap resolution (3.x and 4.x) — CVE-2026-59870 fix not backported
+
+**Exposed (1):** `pm2@5.4.2` (BASE)
+
+- **pm2@5.4.2** installs `js-yaml@4.1.1` (direct)
+  - Path: `pm2@5.4.2 → js-yaml@4.1.1`
+  - Fixed in **4.3.1** (released 2026-07-31)
+  - **Wait for upstream**: pm2@5.4.2 pins js-yaml@""~4.1.0"", which does not allow 4.3.1. Upgrading js-yaml on its own will not work; wait for a pm2 release that depends on js-yaml >= 4.3.1, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls js-yaml`
+
+- **Fix:** `js-yaml` fixed in **4.3.1** (released 2026-07-31); affected versions in our data: 4.1.1",
+pkg-04,package,,Which known vulnerabilities affect unhead@1.11.20?,True,1.0,,,,[],True,[],package,structured,False,,6088,[],"[[""GHSA-5339-hvwr-7582"", ""GHSA-95h2-gj7x-gx9w"", ""GHSA-g5xx-pwrp-g3fv""]]","[[""GHSA-5339-hvwr-7582"", ""LOW"", ""2.1.11""], [""GHSA-95h2-gj7x-gx9w"", ""MODERATE"", ""2.1.13""], [""GHSA-g5xx-pwrp-g3fv"", ""MODERATE"", ""2.1.11""]]","### unhead@1.11.20
+Full-stack <head> manager built for any framework.
+- Maintainers: 1 (harlan_zw) ⚠️ single maintainer
+- Last release: 2026-10-13
+- Used by (BASE): nuxt@3.13.2
+  - `nuxt@3.13.2 → unhead@1.11.20`
+- Advisories on stored versions: GHSA-5339-hvwr-7582 (LOW), GHSA-95h2-gj7x-gx9w (MODERATE), GHSA-g5xx-pwrp-g3fv (MODERATE)
+
+**GHSA-5339-hvwr-7582** 🟩 LOW · published 2026-03-12
+
+> Unhead Vulnerable to Bypass of URI Scheme Sanitization in makeTagSafe via Case-Sensitivity
+
+**Exposed (1):** `nuxt@3.13.2` (BASE)
+
+- **nuxt@3.13.2** installs `unhead@1.11.20` (direct)
+  - Path: `nuxt@3.13.2 → unhead@1.11.20`
+  - Fixed in **2.1.11** (released 2026-03-10)
+  - **Wait for upstream**: nuxt@3.13.2 pins unhead@""^1.11.5"", which does not allow 2.1.11. Upgrading unhead on its own will not work; wait for a nuxt release that depends on unhead >= 2.1.11, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls unhead`
+
+- **Fix:** `unhead` fixed in **2.1.11** (released 2026-03-10); affected versions in our data: 1.11.20
+
+**GHSA-95h2-gj7x-gx9w** 🟨 MODERATE · published 2026-04-09
+
+> Unhead has a hasDangerousProtocol() bypass via leading-zero padded HTML entities in useHeadSafe()
+
+**Exposed (1):** `nuxt@3.13.2` (BASE)
+
+- **nuxt@3.13.2** installs `unhead@1.11.20` (direct)
+  - Path: `nuxt@3.13.2 → unhead@1.11.20`
+  - Fixed in **2.1.13** (released 2026-04-05)
+  - **Wait for upstream**: nuxt@3.13.2 pins unhead@""^1.11.5"", which does not allow 2.1.13. Upgrading unhead on its own will not work; wait for a nuxt release that depends on unhead >= 2.1.13, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls unhead`
+
+- **Fix:** `unhead` fixed in **2.1.13** (released 2026-04-05); affected versions in our data: 1.11.20
+
+**GHSA-g5xx-pwrp-g3fv** 🟨 MODERATE · published 2026-03-12
+
+> Unhead has XSS bypass in `useHeadSafe` via attribute name injection and case-sensitive protocol check
+
+**Exposed (1):** `nuxt@3.13.2` (BASE)
+
+- **nuxt@3.13.2** installs `unhead@1.11.20` (direct)
+  - Path: `nuxt@3.13.2 → unhead@1.11.20`
+  - Fixed in **2.1.11** (released 2026-03-10)
+  - **Wait for upstream**: nuxt@3.13.2 pins unhead@""^1.11.5"", which does not allow 2.1.11. Upgrading unhead on its own will not work; wait for a nuxt release that depends on unhead >= 2.1.11, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls unhead`
+
+- **Fix:** `unhead` fixed in **2.1.11** (released 2026-03-10); affected versions in our data: 1.11.20",
+pkg-05,package,,Which known vulnerabilities affect deepmerge@4.3.1?,True,1.0,,,,[],True,[],package,structured,False,,9510,[],"[[""GHSA-gcqx-w48m-w2h4""]]","[[""GHSA-gcqx-w48m-w2h4"", ""LOW"", null]]","### deepmerge@4.3.1
+A library for deep (recursive) merging of Javascript objects
+- Maintainers: 1 (tehshrike) ⚠️ single maintainer
+- Last release: 2023-03-16 ⚠️ no release in 24 months
+- ⚠️ Flagged as unmaintained in the package record
+- Used by (BASE): @nestjs/cli@10.4.5, jest@29.7.0, nuxt@3.13.2
+  - `@nestjs/cli@10.4.5 → fork-ts-checker-webpack-plugin@9.0.2 → deepmerge@4.3.1`
+  - `jest@29.7.0 → @jest/core@29.7.0 → jest-config@29.7.0 → deepmerge@4.3.1`
+  - `nuxt@3.13.2 → nitropack@2.13.6 → @rollup/plugin-node-resolve@16.0.3 → deepmerge@4.3.1`
+- Advisories on stored versions: GHSA-gcqx-w48m-w2h4 (LOW)
+
+**GHSA-gcqx-w48m-w2h4** 🟩 LOW · published 2026-09-18
+
+> deepmerge mergeObject() allows prototype poisoning of returned objects
+
+**Exposed (3):** `@nestjs/cli@10.4.5` (BASE), `jest@29.7.0` (BASE), `nuxt@3.13.2` (BASE)
+
+- **@nestjs/cli@10.4.5** installs `deepmerge@4.3.1` (indirect)
+  - Path: `@nestjs/cli@10.4.5 → fork-ts-checker-webpack-plugin@9.0.2 → deepmerge@4.3.1`
+  - **Replace the package or accept and monitor**: No fixed version of deepmerge has been published for this advisory.
+  - Confirm on your side: `npm ls deepmerge`
+- **jest@29.7.0** installs `deepmerge@4.3.1` (indirect)
+  - Path: `jest@29.7.0 → @jest/core@29.7.0 → jest-config@29.7.0 → deepmerge@4.3.1`
+  - **Replace the package or accept and monitor**: No fixed version of deepmerge has been published for this advisory.
+  - Confirm on your side: `npm ls deepmerge`
+- **nuxt@3.13.2** installs `deepmerge@4.3.1` (indirect)
+  - Path: `nuxt@3.13.2 → nitropack@2.13.6 → @rollup/plugin-node-resolve@16.0.3 → deepmerge@4.3.1`
+  - **Replace the package or accept and monitor**: No fixed version of deepmerge has been published for this advisory.
+  - Confirm on your side: `npm ls deepmerge`
+
+- **Fix:** no fixed version of `deepmerge` is published yet; affected versions in our data: 4.3.1",
+pkg-06,package,,Which known vulnerabilities affect @storybook/core@8.3.5?,True,1.0,,,,[],True,[],package,structured,False,,5258,[],"[[""GHSA-f2ph-cmg5-wxc8"", ""GHSA-px85-f4q5-jh77""]]","[[""GHSA-f2ph-cmg5-wxc8"", ""CRITICAL"", ""8.6.19""], [""GHSA-px85-f4q5-jh77"", ""HIGH"", ""8.6.19""]]","### @storybook/core@8.3.5
+Storybook framework-agnostic API
+- Maintainers: 12 (domyen, huang-julien, jreinhold, kasperpeulen, kylegach, ndelangen)
+- Last release: 2026-10-12
+- Used by (BASE): storybook@8.3.5
+  - `storybook@8.3.5 → @storybook/core@8.3.5`
+- Advisories on stored versions: GHSA-f2ph-cmg5-wxc8 (CRITICAL), GHSA-px85-f4q5-jh77 (HIGH)
+
+**GHSA-f2ph-cmg5-wxc8** 🟥 CRITICAL · published 2026-10-21
+
+> Storybook: Missing origin validation in Storybook preview allows code injection from malicious websites
+
+**Exposed (1):** `storybook@8.3.5` (BASE)
+
+- **storybook@8.3.5** installs `@storybook/core@8.3.5` (direct)
+  - Path: `storybook@8.3.5 → @storybook/core@8.3.5`
+  - Fixed in **8.6.19** (released 2026-10-12)
+  - **Wait for upstream**: storybook@8.3.5 pins @storybook/core@""8.3.5"", which does not allow 8.6.19. Upgrading @storybook/core on its own will not work; wait for a storybook release that depends on @storybook/core >= 8.6.19, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls @storybook/core`
+- **storybook@8.3.5** installs `storybook@8.3.5` (self)
+  - Path: `storybook@8.3.5`
+  - Fixed in **8.6.19** (released 2026-10-12)
+  - **Upgrade ourselves**: The application itself is affected; upgrade storybook to 8.6.19 or later.
+  - Confirm on your side: `npm ls storybook`
+
+- **Fix:** `@storybook/core` fixed in **8.6.19** (released 2026-10-12); affected versions in our data: 8.3.5
+- **Fix:** `storybook` fixed in **8.6.19** (released 2026-10-12); affected versions in our data: 8.3.5
+
+**GHSA-px85-f4q5-jh77** 🟧 HIGH · published 2026-10-22
+
+> Storybook dev server vulnerable to code injection from the local network
+
+**Exposed (1):** `storybook@8.3.5` (BASE)
+
+- **storybook@8.3.5** installs `@storybook/core@8.3.5` (direct)
+  - Path: `storybook@8.3.5 → @storybook/core@8.3.5`
+  - Fixed in **8.6.19** (released 2026-10-12)
+  - **Wait for upstream**: storybook@8.3.5 pins @storybook/core@""8.3.5"", which does not allow 8.6.19. Upgrading @storybook/core on its own will not work; wait for a storybook release that depends on @storybook/core >= 8.6.19, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls @storybook/core`
+- **storybook@8.3.5** installs `storybook@8.3.5` (self)
+  - Path: `storybook@8.3.5`
+  - Fixed in **8.6.19** (released 2026-10-12)
+  - **Upgrade ourselves**: The application itself is affected; upgrade storybook to 8.6.19 or later.
+  - Confirm on your side: `npm ls storybook`
+
+- **Fix:** `@storybook/core` fixed in **8.6.19** (released 2026-10-12); affected versions in our data: 8.3.5
+- **Fix:** `storybook` fixed in **8.6.19** (released 2026-10-12); affected versions in our data: 8.3.5",
+pkg-07,package,,Which known vulnerabilities affect diff@7.0.0?,True,1.0,,yes,,[],True,[],package,structured,False,,4409,[],"[[""GHSA-73rr-hh4g-fpgx""]]","[[""GHSA-73rr-hh4g-fpgx"", ""LOW"", ""8.0.3""]]","### diff@7.0.0
+A JavaScript text diff implementation.
+- Maintainers: 2 (explodingcabbage, kpdecker)
+- Last release: 2026-04-13
+- Used by (BASE): nuxt@3.13.2
+  - `nuxt@3.13.2 → @nuxt/devtools@1.7.0 → @nuxt/devtools-wizard@1.7.0 → diff@7.0.0`
+- Advisories on stored versions: GHSA-73rr-hh4g-fpgx (LOW)
+
+**GHSA-73rr-hh4g-fpgx** 🟩 LOW · published 2026-01-14
+
+> jsdiff has a Denial of Service vulnerability in parsePatch and applyPatch
+
+**Exposed (1):** `nuxt@3.13.2` (BASE)
+
+- **nuxt@3.13.2** installs `diff@7.0.0` (indirect)
+  - Path: `nuxt@3.13.2 → @nuxt/devtools@1.7.0 → @nuxt/devtools-wizard@1.7.0 → diff@7.0.0`
+  - Fixed in **8.0.3** (released 2026-01-12)
+  - **Wait for upstream**: @nuxt/devtools-wizard@1.7.0 requires diff@""^7.0.0"", which does not allow 8.0.3. The fix arrives only when @nuxt/devtools-wizard (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls diff`
+
+- **Fix:** `diff` fixed in **8.0.3** (released 2026-01-12); affected versions in our data: 7.0.0",
+pkg-08,package,,Which known vulnerabilities affect pacote@18.0.6?,True,1.0,,yes,,[],True,[],package,structured,False,,3214,[],"[[""GHSA-w4pp-8pjf-rmxw""]]","[[""GHSA-w4pp-8pjf-rmxw"", ""HIGH"", ""21.5.1""]]","### pacote@18.0.6
+JavaScript package downloader
+- Maintainers: 4 (martinrrm, npm-cli-ops, reggi, saquibkhan)
+- Last release: 2026-11-07
+- Used by (BASE): @angular/cli@18.2.9
+  - `@angular/cli@18.2.9 → pacote@18.0.6`
+- Advisories on stored versions: GHSA-w4pp-8pjf-rmxw (HIGH)
+
+**GHSA-w4pp-8pjf-rmxw** 🟧 HIGH · published 2026-05-26
+
+> pacote is vulnerable to Denial of Service (DoS) via the addGitSha function
+
+**Exposed (1):** `@angular/cli@18.2.9` (BASE)
+
+- **@angular/cli@18.2.9** installs `pacote@18.0.6` (direct)
+  - Path: `@angular/cli@18.2.9 → pacote@18.0.6`
+  - Fixed in **21.5.1** (released 2026-06-09)
+  - **Wait for upstream**: @angular/cli@18.2.9 pins pacote@""18.0.6"", which does not allow 21.5.1. Upgrading pacote on its own will not work; wait for a @angular/cli release that depends on pacote >= 21.5.1, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls pacote`
+
+- **Fix:** `pacote` fixed in **21.5.1** (released 2026-06-09); affected versions in our data: 18.0.6",
+path-01,dependency_path,,"Which version of minimatch does typeorm 0.3.20 use, and through which dependency path?",True,1.0,,yes,,[],True,[],package,structured,False,,4876,[],"[""minimatch@9.0.9""]","[[""npm:minimatch@9.0.9"", ""INDIRECT""]]","### minimatch
+a glob matcher in javascript
+- Maintainers: 1 (isaacs) ⚠️ single maintainer
+- Last release: 2026-11-05
+- Used by (BASE): typeorm@0.3.20
+  - `typeorm@0.3.20 → glob@10.5.0 → minimatch@9.0.9`
+- Advisories on stored versions: GHSA-g3hv-75wg-m249 (MODERATE)
+
+**GHSA-g3hv-75wg-m249** 🟨 MODERATE · published 2026-10-30
+
+> minimatch has potential denial of service via globparts amplification
+
+**Exposed (1):** `typeorm@0.3.20` (BASE)
+
+- **typeorm@0.3.20** installs `minimatch@9.0.9` (indirect)
+  - Path: `typeorm@0.3.20 → glob@10.5.0 → minimatch@9.0.9`
+  - Fixed in **11.0.1** (released 2026-10-27)
+  - **Wait for upstream**: glob@10.5.0 requires minimatch@""^9.0.4"", which does not allow 11.0.1. The fix arrives only when glob (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls minimatch`
+- Also exposed in BASE: @angular/cli@18.2.9, @nestjs/cli@10.4.5, nuxt@3.13.2
+
+- **Fix:** `minimatch` fixed in **11.0.1** (released 2026-10-27); affected versions in our data: 9.0.9, 10.2.6
+
+
+### through
+simplified stream construction
+- Maintainers: 1 (nopersonsmodules) ⚠️ single maintainer
+- Last release: 2015-07-03 ⚠️ no release in 24 months
+- ⚠️ Flagged as unmaintained in the package record
+- Used by (BASE): none of the 20 tools
+- No active advisory affects the stored versions.",
+path-02,dependency_path,,"Which version of @parcel/reporter-dev-server does parcel 2.12.0 use, and through which dependency path?",True,1.0,,yes,,[],True,[],package,structured,False,,4205,[],"[""@parcel/reporter-dev-server@2.12.0""]","[[""npm:@parcel/reporter-dev-server@2.12.0"", ""DIRECT""]]","### @parcel/reporter-dev-server
+Blazing fast, zero configuration web application bundler
+- Maintainers: 1 (devongovett) ⚠️ single maintainer
+- Last release: 2026-02-03
+- Used by (BASE): parcel@2.12.0
+  - `parcel@2.12.0 → @parcel/reporter-dev-server@2.12.0`
+- Advisories on stored versions: GHSA-qm9p-f9j5-w83w (MODERATE)
+
+**GHSA-qm9p-f9j5-w83w** 🟨 MODERATE · published 2025-09-17
+
+> Parcel has an Origin Validation Error vulnerability
+
+**Exposed (1):** `parcel@2.12.0` (BASE)
+
+- **parcel@2.12.0** installs `@parcel/reporter-dev-server@2.12.0` (direct)
+  - Path: `parcel@2.12.0 → @parcel/reporter-dev-server@2.12.0`
+  - Fixed in **2.16.4** (released 2026-02-02)
+  - **Wait for upstream**: parcel@2.12.0 pins @parcel/reporter-dev-server@""2.12.0"", which does not allow 2.16.4. Upgrading @parcel/reporter-dev-server on its own will not work; wait for a parcel release that depends on @parcel/reporter-dev-server >= 2.16.4, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls @parcel/reporter-dev-server`
+
+- **Fix:** `@parcel/reporter-dev-server` fixed in **2.16.4** (released 2026-02-02); affected versions in our data: 2.12.0
+
+
+### through
+simplified stream construction
+- Maintainers: 1 (nopersonsmodules) ⚠️ single maintainer
+- Last release: 2015-07-03 ⚠️ no release in 24 months
+- ⚠️ Flagged as unmaintained in the package record
+- Used by (BASE): none of the 20 tools
+- No active advisory affects the stored versions.",
+path-03,dependency_path,,"Which version of esbuild does vite 5.4.9 use, and through which dependency path?",True,1.0,,yes,,[],True,[],package,structured,False,,4097,[],"[""esbuild@0.21.5""]","[[""npm:esbuild@0.21.5"", ""DIRECT""]]","### esbuild
+An extremely fast JavaScript and CSS bundler and minifier.
+- Maintainers: 1 (esbuild) ⚠️ single maintainer
+- Last release: 2026-08-08
+- Used by (BASE): vite@5.4.9
+  - `vite@5.4.9 → esbuild@0.21.5`
+- Advisories on stored versions: GHSA-67mh-4wv8-2f99 (MODERATE)
+
+**GHSA-67mh-4wv8-2f99** 🟨 MODERATE · published 2025-02-10
+
+> esbuild enables any website to send any requests to the development server and read the response
+
+**Exposed (1):** `vite@5.4.9` (BASE)
+
+- **vite@5.4.9** installs `esbuild@0.21.5` (direct)
+  - Path: `vite@5.4.9 → esbuild@0.21.5`
+  - Fixed in **0.25.0** (released 2025-02-08)
+  - **Wait for upstream**: vite@5.4.9 pins esbuild@""^0.21.3"", which does not allow 0.25.0. Upgrading esbuild on its own will not work; wait for a vite release that depends on esbuild >= 0.25.0, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls esbuild`
+- Also exposed in BASE: nuxt@3.13.2, storybook@8.3.5
+
+- **Fix:** `esbuild` fixed in **0.25.0** (released 2025-02-08); affected versions in our data: 0.21.5, 0.23.1
+
+
+### through
+simplified stream construction
+- Maintainers: 1 (nopersonsmodules) ⚠️ single maintainer
+- Last release: 2015-07-03 ⚠️ no release in 24 months
+- ⚠️ Flagged as unmaintained in the package record
+- Used by (BASE): none of the 20 tools
+- No active advisory affects the stored versions.",
+path-04,dependency_path,,"Which version of deepmerge does jest 29.7.0 use, and through which dependency path?",True,1.0,,,,[],True,[],package,structured,False,,6143,[],"[""deepmerge@4.3.1""]","[[""npm:deepmerge@4.3.1"", ""INDIRECT""]]","### deepmerge
+A library for deep (recursive) merging of Javascript objects
+- Maintainers: 1 (tehshrike) ⚠️ single maintainer
+- Last release: 2023-03-16 ⚠️ no release in 24 months
+- ⚠️ Flagged as unmaintained in the package record
+- Used by (BASE): jest@29.7.0
+  - `jest@29.7.0 → @jest/core@29.7.0 → jest-config@29.7.0 → deepmerge@4.3.1`
+- Advisories on stored versions: GHSA-gcqx-w48m-w2h4 (LOW)
+
+**GHSA-gcqx-w48m-w2h4** 🟩 LOW · published 2026-09-18
+
+> deepmerge mergeObject() allows prototype poisoning of returned objects
+
+**Exposed (1):** `jest@29.7.0` (BASE)
+
+- **jest@29.7.0** installs `deepmerge@4.3.1` (indirect)
+  - Path: `jest@29.7.0 → @jest/core@29.7.0 → jest-config@29.7.0 → deepmerge@4.3.1`
+  - **Replace the package or accept and monitor**: No fixed version of deepmerge has been published for this advisory.
+  - Confirm on your side: `npm ls deepmerge`
+- Also exposed in BASE: @nestjs/cli@10.4.5, nuxt@3.13.2
+
+- **Fix:** no fixed version of `deepmerge` is published yet; affected versions in our data: 4.3.1
+
+
+### through
+simplified stream construction
+- Maintainers: 1 (nopersonsmodules) ⚠️ single maintainer
+- Last release: 2015-07-03 ⚠️ no release in 24 months
+- ⚠️ Flagged as unmaintained in the package record
+- Used by (BASE): none of the 20 tools
+- No active advisory affects the stored versions.",
+mnt-01,maintainer,,Who maintains the npm package simple-git?,True,1.0,,yes,,[],True,[],package,structured,False,,6751,[],"[""simple-git"", ""steveukx""]","[[""simple-git""], [""steveukx""]]","### simple-git
+Simple GIT interface for node.js
+- Maintainers: 2 (simple-git, steveukx)
+- Last release: 2026-09-26
+- Used by (BASE): nuxt@3.13.2
+  - `nuxt@3.13.2 → @nuxt/devtools@1.7.0 → simple-git@3.36.0`
+- Advisories on stored versions: GHSA-858h-whjf-mvg5 (HIGH), GHSA-g4wm-2vf7-vfgr (HIGH), GHSA-x6jw-m9v5-85vh (CRITICAL)
+
+**GHSA-858h-whjf-mvg5** 🟧 HIGH · published 2026-10-05
+
+> simple-git: unsafe-operations plugin bypass via git long-option abbreviation (--receive-p/--exe) -> command execution (residual of CVE-2026-28291)
+
+**Exposed (1):** `nuxt@3.13.2` (BASE)
+
+- **nuxt@3.13.2** installs `simple-git@3.36.0` (indirect)
+  - Path: `nuxt@3.13.2 → @nuxt/devtools@1.7.0 → simple-git@3.36.0`
+  - Fixed in **4.0.0** (released 2026-09-25)
+  - **Wait for upstream**: @nuxt/devtools@1.7.0 requires simple-git@""^3.27.0"", which does not allow 4.0.0. The fix arrives only when @nuxt/devtools (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls simple-git`
+
+- **Fix:** `simple-git` fixed in **4.0.0** (released 2026-09-25); affected versions in our data: 3.36.0
+
+**GHSA-g4wm-2vf7-vfgr** 🟧 HIGH · published 2026-10-05
+
+> simple-git allows command execution through unblocked Git configuration includes
+
+**Exposed (1):** `nuxt@3.13.2` (BASE)
+
+- **nuxt@3.13.2** installs `simple-git@3.36.0` (indirect)
+  - Path: `nuxt@3.13.2 → @nuxt/devtools@1.7.0 → simple-git@3.36.0`
+  - Fixed in **4.0.0** (released 2026-09-25)
+  - **Wait for upstream**: @nuxt/devtools@1.7.0 requires simple-git@""^3.27.0"", which does not allow 4.0.0. The fix arrives only when @nuxt/devtools (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls simple-git`
+
+- **Fix:** `simple-git` fixed in **4.0.0** (released 2026-09-25); affected versions in our data: 3.36.0
+
+**GHSA-x6jw-m9v5-85vh** 🟥 CRITICAL · published 2026-10-05
+
+> simple-git unsafe-operation guard does not block trailer command configuration
+
+**Exposed (1):** `nuxt@3.13.2` (BASE)
+
+- **nuxt@3.13.2** installs `simple-git@3.36.0` (indirect)
+  - Path: `nuxt@3.13.2 → @nuxt/devtools@1.7.0 → simple-git@3.36.0`
+  - Fixed in **4.0.1** (released 2026-09-25)
+  - **Wait for upstream**: @nuxt/devtools@1.7.0 requires simple-git@""^3.27.0"", which does not allow 4.0.1. The fix arrives only when @nuxt/devtools (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls simple-git`
+
+- **Fix:** `simple-git` fixed in **4.0.1** (released 2026-09-25); affected versions in our data: 3.36.0",
+mnt-02,maintainer,,Who maintains the npm package @eslint/plugin-kit?,True,1.0,,yes,,[],True,[],package,structured,False,,3218,[],"[""eslintbot"", ""openjsfoundation""]","[[""eslintbot""], [""openjsfoundation""]]","### @eslint/plugin-kit
+Utilities for building ESLint plugins.
+- Maintainers: 2 (eslintbot, openjsfoundation)
+- Last release: 2026-09-03
+- Used by (BASE): eslint@9.12.0
+  - `eslint@9.12.0 → @eslint/plugin-kit@0.2.8`
+- Advisories on stored versions: GHSA-xffm-g5w8-qvg7 (LOW)
+
+**GHSA-xffm-g5w8-qvg7** 🟩 LOW · published 2025-07-18
+
+> @eslint/plugin-kit is vulnerable to Regular Expression Denial of Service attacks through ConfigCommentParser
+
+**Exposed (1):** `eslint@9.12.0` (BASE)
+
+- **eslint@9.12.0** installs `@eslint/plugin-kit@0.2.8` (direct)
+  - Path: `eslint@9.12.0 → @eslint/plugin-kit@0.2.8`
+  - Fixed in **0.3.4** (released 2025-07-21)
+  - **Wait for upstream**: eslint@9.12.0 pins @eslint/plugin-kit@""^0.2.0"", which does not allow 0.3.4. Upgrading @eslint/plugin-kit on its own will not work; wait for a eslint release that depends on @eslint/plugin-kit >= 0.3.4, or force it with npm ""overrides"" at your own risk.
+  - Confirm on your side: `npm ls @eslint/plugin-kit`
+
+- **Fix:** `@eslint/plugin-kit` fixed in **0.3.4** (released 2025-07-21); affected versions in our data: 0.2.8",
+mnt-03,maintainer,,Who maintains the npm package basic-ftp?,True,1.0,,,,[],True,[],package,structured,False,,5353,[],"[""patrickjuchli""]","[[""patrickjuchli""]]","### basic-ftp
+FTP client for Node.js, supports FTPS over TLS, IPv6, Async/Await, and Typescript.
+- Maintainers: 1 (patrickjuchli) ⚠️ single maintainer
+- Last release: 2026-11-04
+- Used by (BASE): pm2@5.4.2
+  - `pm2@5.4.2 → @pm2/agent@2.0.4 → proxy-agent@6.3.1 → pac-proxy-agent@7.2.0 → get-uri@6.0.5 → basic-ftp@5.3.1`
+- Advisories on stored versions: GHSA-c475-qrg2-pj4r (HIGH)
+
+**GHSA-c475-qrg2-pj4r** 🟧 HIGH · published 2026-10-01
+
+> basic-ftp: Quadratic-time CPU denial of service in Client.list() Unix directory-listing parser (RE_LINE backtracking)
+
+**Exposed (1):** `pm2@5.4.2` (BASE)
+
+- **pm2@5.4.2** installs `basic-ftp@5.3.1` (indirect)
+  - Path: `pm2@5.4.2 → @pm2/agent@2.0.4 → proxy-agent@6.3.1 → pac-proxy-agent@7.2.0 → get-uri@6.0.5 → basic-ftp@5.3.1`
+  - Fixed in **6.2.1** (released 2026-08-27)
+  - **Wait for upstream**: get-uri@6.0.5 requires basic-ftp@""^5.0.2"", which does not allow 6.2.1. The fix arrives only when get-uri (and the packages above it) upgrade.
+  - Confirm on your side: `npm ls basic-ftp`
+
+- **Fix:** `basic-ftp` fixed in **6.2.1** (released 2026-08-27); affected versions in our data: 5.3.1",

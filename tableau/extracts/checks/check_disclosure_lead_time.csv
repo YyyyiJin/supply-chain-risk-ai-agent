@@ -1,0 +1,780 @@
+AdvisoryID,OsvId,Severity,SeveritySort,CvssScore,PackageID,PackageName,FixedVersion,AdvisoryPublishedOn,FixPublishedOn,LeadTimeDays,AffectedStoredVersions,InReferenceSnapshot,LeadTimeCategory,LeadTimeBucket
+1,GHSA-223j-4rm8-mrmf,LOW,1,,980,next,15.2.4,2025-04-02,2025-03-24,9,1,0,Fix before advisory,8-30 days
+2,GHSA-22cc-p3c6-wpvm,HIGH,3,,765,h3,1.15.6,2026-03-18,2026-03-08,10,4,0,Fix before advisory,8-30 days
+4,GHSA-2328-f5f3-gj25,HIGH,3,,987,node-forge,1.4.0,2026-03-26,2026-03-24,2,2,0,Fix before advisory,1-7 days
+5,GHSA-23c5-xmqv-rm74,HIGH,3,,953,minimatch,10.2.3,2026-02-26,2026-02-25,1,2,0,Fix before advisory,1-7 days
+5,GHSA-23c5-xmqv-rm74,HIGH,3,,953,minimatch,3.1.4,2026-02-26,2026-02-25,1,2,0,Fix before advisory,1-7 days
+5,GHSA-23c5-xmqv-rm74,HIGH,3,,953,minimatch,5.1.8,2026-02-26,2026-02-25,1,1,0,Fix before advisory,1-7 days
+5,GHSA-23c5-xmqv-rm74,HIGH,3,,953,minimatch,8.0.6,2026-02-26,2026-02-25,1,1,0,Fix before advisory,1-7 days
+5,GHSA-23c5-xmqv-rm74,HIGH,3,,953,minimatch,9.0.7,2026-02-26,2026-02-25,1,2,0,Fix before advisory,1-7 days
+6,GHSA-23hp-3jrh-7fpw,CRITICAL,4,,1250,tar,7.5.19,2026-07-20,2026-06-27,23,6,1,Fix before advisory,8-30 days
+7,GHSA-2452-6xj8-jh47,MODERATE,2,,192,@nuxt/vite-builder,3.15.3,2025-01-27,2025-01-24,3,1,0,Fix before advisory,1-7 days
+8,GHSA-2464-fhr4-w9xw,CRITICAL,4,,980,next,15.5.28,2026-10-22,2026-10-14,8,5,0,Fix before advisory,8-30 days
+8,GHSA-2464-fhr4-w9xw,CRITICAL,4,,980,next,16.4.1,2026-10-22,2026-10-14,8,2,0,Fix before advisory,8-30 days
+9,GHSA-247c-9743-5963,HIGH,3,,706,fastify,5.8.5,2026-04-15,2026-04-14,1,2,0,Fix before advisory,1-7 days
+10,GHSA-25h7-pfq9-p65f,HIGH,3,,721,flatted,3.4.0,2026-03-13,2026-03-08,5,3,0,Fix before advisory,1-7 days
+13,GHSA-267c-6grr-h53f,HIGH,3,,980,next,15.5.16,2026-05-11,2026-05-06,5,2,0,Fix before advisory,1-7 days
+13,GHSA-267c-6grr-h53f,HIGH,3,,980,next,16.2.5,2026-05-11,2026-05-06,5,1,0,Fix before advisory,1-7 days
+15,GHSA-26hh-7cqf-hhc6,HIGH,3,,980,next,15.5.18,2026-05-11,2026-05-07,4,2,0,Fix before advisory,1-7 days
+15,GHSA-26hh-7cqf-hhc6,HIGH,3,,980,next,16.2.6,2026-05-11,2026-05-07,4,1,0,Fix before advisory,1-7 days
+17,GHSA-279x-mwfv-vcqv,CRITICAL,4,,186,@nuxt/devtools,3.3.1,2026-08-05,2026-07-24,12,5,0,Fix before advisory,8-30 days
+18,GHSA-27r3-jxmh-p828,HIGH,3,,501,body-parser,1.20.9,2026-10-23,2026-10-22,1,2,0,Fix before advisory,1-7 days
+18,GHSA-27r3-jxmh-p828,HIGH,3,,501,body-parser,2.4.0,2026-10-23,2026-10-22,1,5,0,Fix before advisory,1-7 days
+19,GHSA-27v5-c462-wpq7,MODERATE,2,,1047,path-to-regexp,8.4.0,2026-03-27,2026-03-26,1,3,0,Fix before advisory,1-7 days
+20,GHSA-2883-xcg3-v3hh,HIGH,3,,876,js-yaml,3.15.2,2026-09-08,2026-08-26,13,2,0,Fix before advisory,8-30 days
+20,GHSA-2883-xcg3-v3hh,HIGH,3,,876,js-yaml,4.3.2,2026-09-08,2026-08-26,13,3,0,Fix before advisory,8-30 days
+21,GHSA-28wg-ghj8-5hjv,HIGH,3,,972,nanoid,3.3.16,2026-07-29,2026-07-12,17,3,0,Fix before advisory,8-30 days
+21,GHSA-28wg-ghj8-5hjv,HIGH,3,,972,nanoid,5.1.16,2026-07-29,2026-06-24,35,4,0,Fix before advisory,31-180 days
+27,GHSA-2g4f-4pwh-qvx6,MODERATE,2,,437,ajv,6.14.0,2026-02-11,2026-02-20,-9,1,0,Fix after advisory,Fix after advisory
+27,GHSA-2g4f-4pwh-qvx6,MODERATE,2,,437,ajv,8.18.0,2026-02-11,2026-02-14,-3,2,0,Fix after advisory,Fix after advisory
+28,GHSA-2gc4-cqfq-p2gv,HIGH,3,,642,engine.io,6.6.10,2026-09-29,2026-09-03,26,3,0,Fix before advisory,8-30 days
+33,GHSA-2m8v-j782-fhvr,HIGH,3,,1207,socket.io-parser,4.2.7,2026-08-03,2026-07-15,19,2,0,Fix before advisory,8-30 days
+36,GHSA-2p49-hgcm-8545,HIGH,3,,1245,svgo,2.8.3,2026-07-21,2026-07-11,10,1,0,Fix before advisory,8-30 days
+36,GHSA-2p49-hgcm-8545,HIGH,3,,1245,svgo,3.3.4,2026-07-21,2026-07-11,10,2,0,Fix before advisory,8-30 days
+36,GHSA-2p49-hgcm-8545,HIGH,3,,1245,svgo,4.0.2,2026-07-21,2026-07-11,10,2,0,Fix before advisory,8-30 days
+39,GHSA-2rp8-mm9q-fp49,MODERATE,2,,1296,typeorm,0.3.31,2026-07-21,2026-07-13,8,5,0,Fix before advisory,8-30 days
+40,GHSA-2v37-7h3g-55p8,HIGH,3,,972,nanoid,3.3.18,2026-07-29,2026-08-07,-9,3,0,Fix after advisory,Fix after advisory
+40,GHSA-2v37-7h3g-55p8,HIGH,3,,972,nanoid,5.1.6,2026-07-29,2025-09-22,310,3,0,Fix before advisory,181-365 days
+43,GHSA-2xp9-vwfh-vxw4,CRITICAL,4,,980,next,15.5.24,2026-09-08,2026-08-25,14,5,0,Fix before advisory,8-30 days
+43,GHSA-2xp9-vwfh-vxw4,CRITICAL,4,,980,next,16.3.3,2026-09-08,2026-08-25,14,1,0,Fix before advisory,8-30 days
+47,GHSA-333x-w4r6-6crp,LOW,1,,704,fast-uri,2.4.8,2026-10-23,2026-10-19,4,2,0,Fix before advisory,1-7 days
+47,GHSA-333x-w4r6-6crp,LOW,1,,704,fast-uri,3.1.9,2026-10-23,2026-10-19,4,4,0,Fix before advisory,1-7 days
+47,GHSA-333x-w4r6-6crp,LOW,1,,704,fast-uri,4.2.3,2026-10-23,2026-10-19,4,1,0,Fix before advisory,1-7 days
+48,GHSA-33hq-fvwr-56pm,LOW,1,,620,devalue,5.6.3,2026-02-19,2026-02-18,1,4,0,Fix before advisory,1-7 days
+49,GHSA-34x7-hfp2-rc4v,HIGH,3,,1250,tar,7.5.7,2026-01-28,2026-01-27,1,5,1,Fix before advisory,1-7 days
+51,GHSA-356w-63v5-8wf4,MODERATE,2,,1334,vite,4.5.13,2025-04-11,2025-04-10,1,1,0,Fix before advisory,1-7 days
+51,GHSA-356w-63v5-8wf4,MODERATE,2,,1334,vite,5.4.18,2025-04-11,2025-04-10,1,2,0,Fix before advisory,1-7 days
+51,GHSA-356w-63v5-8wf4,MODERATE,2,,1334,vite,6.2.6,2025-04-11,2025-04-10,1,1,0,Fix before advisory,1-7 days
+53,GHSA-36qx-fr4f-26g5,HIGH,3,,980,next,15.5.16,2026-05-11,2026-05-06,5,5,0,Fix before advisory,1-7 days
+53,GHSA-36qx-fr4f-26g5,HIGH,3,,980,next,16.2.5,2026-05-11,2026-05-06,5,1,0,Fix before advisory,1-7 days
+54,GHSA-37ch-88jc-xwx2,HIGH,3,,1047,path-to-regexp,0.1.13,2026-03-27,2026-03-26,1,2,0,Fix before advisory,1-7 days
+55,GHSA-389g-gv7q-r4x8,LOW,1,,706,fastify,5.12.6,2026-10-22,2026-10-13,9,1,0,Fix before advisory,8-30 days
+56,GHSA-38r7-794h-5758,LOW,1,,1357,webpack,5.104.0,2026-02-05,2025-12-16,51,5,0,Fix before advisory,31-180 days
+57,GHSA-395f-4hp3-45gv,HIGH,3,,1189,shell-quote,1.9.0,2026-07-20,2026-06-25,25,3,0,Fix before advisory,8-30 days
+58,GHSA-39w2-rjm5-chcv,LOW,1,,980,next,16.3.8,2026-10-07,2026-09-30,7,2,0,Fix before advisory,1-7 days
+60,GHSA-3f7j-7jwc-fxfj,HIGH,3,,1247,systeminformation,5.33.16,2026-10-28,2026-10-19,9,7,0,Fix before advisory,8-30 days
+64,GHSA-3g3m-2fjr-6pw4,MODERATE,2,,755,glob,13.0.7,2026-10-30,2026-11-06,-7,9,1,Fix after advisory,Fix after advisory
+65,GHSA-3g8h-86w9-wvmq,LOW,1,,980,next,15.5.16,2026-05-11,2026-05-06,5,5,0,Fix before advisory,1-7 days
+65,GHSA-3g8h-86w9-wvmq,LOW,1,,980,next,16.2.5,2026-05-11,2026-05-06,5,1,0,Fix before advisory,1-7 days
+66,GHSA-3h52-269p-cp9r,LOW,1,,980,next,14.2.30,2025-05-28,2025-06-12,-15,3,0,Fix after advisory,Fix after advisory
+67,GHSA-3h5v-q93c-6h6q,HIGH,3,,1371,ws,6.2.3,2024-06-17,2024-06-16,1,1,0,Fix before advisory,1-7 days
+67,GHSA-3h5v-q93c-6h6q,HIGH,3,,1371,ws,7.5.10,2024-06-17,2024-06-16,1,1,0,Fix before advisory,1-7 days
+67,GHSA-3h5v-q93c-6h6q,HIGH,3,,1371,ws,8.17.1,2024-06-17,2024-06-16,1,2,0,Fix before advisory,1-7 days
+68,GHSA-3jfq-g458-7qm9,HIGH,3,,1250,tar,3.2.2,2021-08-03,2021-07-23,11,1,1,Fix before advisory,8-30 days
+69,GHSA-3jxr-9vmj-r5cp,HIGH,3,,503,brace-expansion,1.1.16,2026-07-20,2026-07-08,12,2,0,Fix before advisory,8-30 days
+69,GHSA-3jxr-9vmj-r5cp,HIGH,3,,503,brace-expansion,2.1.2,2026-07-20,2026-07-08,12,2,0,Fix before advisory,8-30 days
+69,GHSA-3jxr-9vmj-r5cp,HIGH,3,,503,brace-expansion,5.0.7,2026-07-20,2026-06-29,21,1,0,Fix before advisory,8-30 days
+71,GHSA-3ppc-4f35-3m26,HIGH,3,,953,minimatch,10.2.1,2026-02-18,2026-02-17,1,2,0,Fix before advisory,1-7 days
+71,GHSA-3ppc-4f35-3m26,HIGH,3,,953,minimatch,3.1.3,2026-02-18,2026-02-22,-4,2,0,Fix after advisory,Fix after advisory
+71,GHSA-3ppc-4f35-3m26,HIGH,3,,953,minimatch,5.1.7,2026-02-18,2026-02-22,-4,1,0,Fix after advisory,Fix after advisory
+71,GHSA-3ppc-4f35-3m26,HIGH,3,,953,minimatch,8.0.5,2026-02-18,2026-02-22,-4,1,0,Fix after advisory,Fix after advisory
+71,GHSA-3ppc-4f35-3m26,HIGH,3,,953,minimatch,9.0.6,2026-02-18,2026-02-22,-4,2,0,Fix after advisory,Fix after advisory
+72,GHSA-3v7f-55p6-f55p,MODERATE,2,,1054,picomatch,2.3.2,2026-03-25,2026-03-23,2,1,0,Fix before advisory,1-7 days
+72,GHSA-3v7f-55p6-f55p,MODERATE,2,,1054,picomatch,4.0.4,2026-03-25,2026-03-23,2,3,0,Fix before advisory,1-7 days
+74,GHSA-3w37-wq28-93x7,MODERATE,2,,980,next,16.3.8,2026-10-07,2026-09-30,7,1,0,Fix before advisory,1-7 days
+75,GHSA-3x4c-7xq6-9pq8,MODERATE,2,,980,next,15.5.14,2026-03-17,2026-03-19,-2,5,0,Fix after advisory,Fix after advisory
+77,GHSA-3xgq-45jj-v275,HIGH,3,,583,cross-spawn,7.0.5,2024-11-08,2024-11-07,1,1,0,Fix before advisory,1-7 days
+78,GHSA-4342-x723-ch2f,MODERATE,2,,980,next,14.2.32,2025-08-29,2025-08-18,11,3,0,Fix before advisory,8-30 days
+78,GHSA-4342-x723-ch2f,MODERATE,2,,980,next,15.4.7,2025-08-29,2025-08-18,11,1,0,Fix before advisory,8-30 days
+80,GHSA-444r-cwp2-x5xf,MODERATE,2,,706,fastify,5.8.3,2026-03-25,2026-03-23,2,5,0,Fix before advisory,1-7 days
+81,GHSA-4487-j8r4-4g2f,LOW,1,,987,node-forge,1.4.1,2026-10-30,2026-10-27,3,3,0,Fix before advisory,1-7 days
+83,GHSA-4633-3j49-mh5q,MODERATE,2,,980,next,15.5.21,2026-07-22,2026-07-21,1,5,0,Fix before advisory,1-7 days
+83,GHSA-4633-3j49-mh5q,MODERATE,2,,980,next,16.2.11,2026-07-22,2026-07-21,1,1,0,Fix before advisory,1-7 days
+84,GHSA-4642-5mcj-2rqw,LOW,1,,987,node-forge,1.4.1,2026-10-30,2026-10-27,3,3,0,Fix before advisory,1-7 days
+85,GHSA-48c2-rrv3-qjmp,MODERATE,2,,1376,yaml,1.10.3,2026-03-25,2026-03-21,4,1,0,Fix before advisory,1-7 days
+85,GHSA-48c2-rrv3-qjmp,MODERATE,2,,1376,yaml,2.8.3,2026-03-25,2026-03-21,4,4,0,Fix before advisory,1-7 days
+86,GHSA-48hr-524c-v5w3,MODERATE,2,,1010,nuxt,3.21.10,2026-08-05,2026-07-27,9,3,0,Fix before advisory,8-30 days
+86,GHSA-48hr-524c-v5w3,MODERATE,2,,1010,nuxt,4.5.1,2026-08-05,2026-07-27,9,2,0,Fix before advisory,8-30 days
+87,GHSA-492v-c6pp-mqqv,HIGH,3,,980,next,15.5.16,2026-05-11,2026-05-06,5,1,0,Fix before advisory,1-7 days
+87,GHSA-492v-c6pp-mqqv,HIGH,3,,980,next,16.2.5,2026-05-11,2026-05-06,5,1,0,Fix before advisory,1-7 days
+88,GHSA-4c39-4ccg-62r3,MODERATE,2,,980,next,15.5.21,2026-07-22,2026-07-21,1,5,0,Fix before advisory,1-7 days
+88,GHSA-4c39-4ccg-62r3,MODERATE,2,,980,next,16.2.11,2026-07-22,2026-07-21,1,1,0,Fix before advisory,1-7 days
+90,GHSA-4c8g-83qw-93j6,HIGH,3,,704,fast-uri,2.4.2,2026-07-21,2026-07-17,4,1,0,Fix before advisory,1-7 days
+90,GHSA-4c8g-83qw-93j6,HIGH,3,,704,fast-uri,3.1.3,2026-07-21,2026-06-29,22,3,0,Fix before advisory,8-30 days
+91,GHSA-4hxc-9384-m385,MODERATE,2,,765,h3,1.15.9,2026-03-20,2026-03-19,1,4,0,Fix before advisory,1-7 days
+93,GHSA-4jqv-mc3x-m676,MODERATE,2,,980,next,15.5.27,2026-10-07,2026-09-30,7,2,0,Fix before advisory,1-7 days
+93,GHSA-4jqv-mc3x-m676,MODERATE,2,,980,next,16.3.8,2026-10-07,2026-09-30,7,2,0,Fix before advisory,1-7 days
+94,GHSA-4mh8-r7rc-xpvc,MODERATE,2,,706,fastify,5.12.5,2026-09-30,2026-09-16,14,5,0,Fix before advisory,8-30 days
+95,GHSA-4mjr-xmp4-gh2g,MODERATE,2,,1124,qs,6.16.0,2026-09-02,2026-08-29,4,8,0,Fix before advisory,1-7 days
+96,GHSA-4q55-j62x-fr9h,MODERATE,2,,620,devalue,5.9.3,2026-10-01,2026-09-18,13,5,0,Fix before advisory,8-30 days
+97,GHSA-4r4m-qw57-chr8,MODERATE,2,,1334,vite,4.5.11,2025-03-31,2025-03-31,0,1,0,Same day,0 days
+97,GHSA-4r4m-qw57-chr8,MODERATE,2,,1334,vite,5.4.16,2025-03-31,2025-03-31,0,2,0,Same day,0 days
+97,GHSA-4r4m-qw57-chr8,MODERATE,2,,1334,vite,6.2.4,2025-03-31,2025-03-31,0,1,0,Same day,0 days
+100,GHSA-4vjg-vx72-qq4g,LOW,1,,1247,systeminformation,5.33.14,2026-10-28,2026-09-28,30,7,0,Fix before advisory,8-30 days
+101,GHSA-4vpr-x523-8j87,MODERATE,2,,1245,svgo,2.8.4,2026-09-08,2026-08-24,15,1,0,Fix before advisory,8-30 days
+101,GHSA-4vpr-x523-8j87,MODERATE,2,,1245,svgo,3.3.5,2026-09-08,2026-08-24,15,2,0,Fix before advisory,8-30 days
+101,GHSA-4vpr-x523-8j87,MODERATE,2,,1245,svgo,4.1.0,2026-09-08,2026-08-24,15,2,0,Fix before advisory,8-30 days
+102,GHSA-4vvj-4cpr-p986,MODERATE,2,,1357,webpack,5.94.0,2024-08-27,2024-08-22,5,1,0,Fix before advisory,1-7 days
+103,GHSA-4w7w-66w2-5vf9,MODERATE,2,,1334,vite,6.4.2,2026-04-06,2026-04-06,0,5,0,Same day,0 days
+103,GHSA-4w7w-66w2-5vf9,MODERATE,2,,1334,vite,7.3.2,2026-04-06,2026-04-06,0,2,0,Same day,0 days
+103,GHSA-4w7w-66w2-5vf9,MODERATE,2,,1334,vite,8.0.5,2026-04-06,2026-04-06,0,1,0,Same day,0 days
+106,GHSA-4x5r-pxfx-6jf8,LOW,1,,9,@babel/core,7.29.6,2026-06-15,2026-05-25,21,5,0,Fix before advisory,8-30 days
+109,GHSA-525v-9gp9-w22h,MODERATE,2,,987,node-forge,1.4.1,2026-10-30,2026-10-27,3,3,0,Fix before advisory,1-7 days
+110,GHSA-52cp-r559-cp3m,HIGH,3,,876,js-yaml,3.15.0,2026-07-20,2026-06-26,24,2,0,Fix before advisory,8-30 days
+110,GHSA-52cp-r559-cp3m,HIGH,3,,876,js-yaml,4.3.0,2026-07-20,2026-06-26,24,2,0,Fix before advisory,8-30 days
+111,GHSA-52f5-9888-hmc6,LOW,1,,1272,tmp,0.2.4,2025-08-06,2025-08-06,0,3,0,Same day,0 days
+112,GHSA-52v5-jr5w-gjxr,HIGH,3,,1196,sigstore,4.1.1,2026-07-01,2026-05-22,40,4,0,Fix before advisory,31-180 days
+113,GHSA-5339-hvwr-7582,LOW,1,,1306,unhead,2.1.11,2026-03-12,2026-03-10,2,5,0,Fix before advisory,1-7 days
+114,GHSA-534h-c3cw-v3h9,MODERATE,2,,1010,nuxt,4.4.7,2026-06-16,2026-06-02,14,2,0,Fix before advisory,8-30 days
+115,GHSA-554w-wpv2-vw27,HIGH,3,,987,node-forge,1.3.2,2025-11-26,2025-11-25,1,1,0,Fix before advisory,1-7 days
+118,GHSA-587h-7wmj-h5pm,HIGH,3,,898,launch-editor,2.14.2,2026-10-20,2026-10-06,14,5,0,Fix before advisory,8-30 days
+118,GHSA-587h-7wmj-h5pm,HIGH,3,,1334,vite,6.4.4,2026-10-20,2026-10-06,14,5,0,Fix before advisory,8-30 days
+118,GHSA-587h-7wmj-h5pm,HIGH,3,,1334,vite,7.3.7,2026-10-20,2026-10-06,14,2,0,Fix before advisory,8-30 days
+118,GHSA-587h-7wmj-h5pm,HIGH,3,,1334,vite,8.1.6,2026-10-20,2026-10-06,14,1,0,Fix before advisory,8-30 days
+118,GHSA-587h-7wmj-h5pm,HIGH,3,,1334,vite,8.3.3,2026-10-20,2026-10-06,14,1,0,Fix before advisory,8-30 days
+121,GHSA-58qx-3vcg-4xpx,MODERATE,2,,1371,ws,8.20.1,2026-05-18,2026-05-12,6,7,0,Fix before advisory,1-7 days
+122,GHSA-5955-9wpr-37jh,HIGH,3,,1250,tar,4.4.18,2021-08-31,2021-08-19,12,1,1,Fix before advisory,8-30 days
+123,GHSA-5c6j-r48x-rmvq,HIGH,3,,1179,serialize-javascript,7.0.3,2026-02-28,2026-02-27,1,2,0,Fix before advisory,1-7 days
+124,GHSA-5cwg-6vw7-rj6p,MODERATE,2,,987,node-forge,1.4.1,2026-10-30,2026-10-27,3,3,0,Fix before advisory,1-7 days
+127,GHSA-5gfm-wpxj-wjgq,HIGH,3,,987,node-forge,1.3.2,2025-11-26,2025-11-25,1,1,0,Fix before advisory,1-7 days
+129,GHSA-5j59-xgg2-r9c4,HIGH,3,,980,next,14.2.35,2025-12-12,2025-12-11,1,3,0,Fix before advisory,1-7 days
+130,GHSA-5j98-mcp5-4vw2,HIGH,3,,755,glob,10.5.0,2025-11-17,2025-11-18,-1,3,0,Fix after advisory,Fix after advisory
+130,GHSA-5j98-mcp5-4vw2,HIGH,3,,755,glob,11.1.0,2025-11-17,2025-11-17,0,2,0,Same day,0 days
+132,GHSA-5m6q-g25r-mvwx,HIGH,3,,987,node-forge,1.4.0,2026-03-26,2026-03-24,2,2,0,Fix before advisory,1-7 days
+133,GHSA-5p4m-2wfm-xmqj,HIGH,3,,876,js-yaml,3.15.1,2026-08-06,2026-07-31,6,2,0,Fix before advisory,1-7 days
+133,GHSA-5p4m-2wfm-xmqj,HIGH,3,,876,js-yaml,4.3.1,2026-08-06,2026-07-31,6,2,0,Fix before advisory,1-7 days
+134,GHSA-5rq4-664w-9x2c,CRITICAL,4,,489,basic-ftp,5.2.0,2026-02-25,2026-02-23,2,2,0,Fix before advisory,1-7 days
+138,GHSA-5vv4-hvf7-2h46,HIGH,3,,1247,systeminformation,5.31.0,2026-02-18,2026-02-15,3,5,0,Fix before advisory,1-7 days
+139,GHSA-5w89-w975-hf9q,MODERATE,2,,981,nitropack,2.13.4,2026-05-06,2026-04-29,7,5,0,Fix before advisory,1-7 days
+140,GHSA-5x38-2vff-x55p,HIGH,3,,987,node-forge,1.4.1,2026-10-30,2026-10-27,3,3,0,Fix before advisory,1-7 days
+141,GHSA-5xpp-75jx-m839,HIGH,3,,1247,systeminformation,5.31.7,2026-07-15,2026-05-29,47,6,0,Fix before advisory,31-180 days
+142,GHSA-648h-gw55-m2g7,MODERATE,2,,192,@nuxt/vite-builder,4.6.3,2026-10-30,2026-10-27,3,6,0,Fix before advisory,1-7 days
+143,GHSA-64vr-g452-qvp3,MODERATE,2,,1334,vite,4.5.4,2024-09-17,,,1,0,No fix released,No fix
+144,GHSA-65ch-62r8-g69g,MODERATE,2,,987,node-forge,1.3.2,2025-11-26,2025-11-25,1,1,0,Fix before advisory,1-7 days
+147,GHSA-667r-xxjv-c9mm,HIGH,3,,706,fastify,5.12.2,2026-09-30,2026-09-04,26,5,0,Fix before advisory,8-30 days
+148,GHSA-673q-mjm6-r5xr,CRITICAL,4,,980,next,16.4.1,2026-10-22,2026-10-14,8,2,0,Fix before advisory,8-30 days
+149,GHSA-677m-j7p3-52f9,HIGH,3,,1207,socket.io-parser,4.2.6,2026-03-18,2026-03-17,1,1,0,Fix before advisory,1-7 days
+150,GHSA-67hx-6x53-jw92,CRITICAL,4,,49,@babel/traverse,7.23.2,2023-10-16,2023-10-11,5,1,0,Fix before advisory,1-7 days
+151,GHSA-67mh-4wv8-2f99,MODERATE,2,,659,esbuild,0.25.0,2025-02-10,2025-02-08,2,5,0,Fix before advisory,1-7 days
+153,GHSA-68fv-2mgg-jv7q,HIGH,3,,1212,source-map-js,1.2.2,2026-09-18,2026-09-30,-12,2,0,Fix after advisory,Fix after advisory
+154,GHSA-68g3-v927-f742,MODERATE,2,,980,next,15.5.21,2026-07-22,2026-07-21,1,5,0,Fix before advisory,1-7 days
+154,GHSA-68g3-v927-f742,MODERATE,2,,980,next,16.2.11,2026-07-22,2026-07-21,1,1,0,Fix before advisory,1-7 days
+155,GHSA-698v-4r3x-3vcv,MODERATE,2,,898,launch-editor,2.14.2,2026-10-20,2026-10-06,14,5,0,Fix before advisory,8-30 days
+155,GHSA-698v-4r3x-3vcv,MODERATE,2,,1334,vite,6.4.4,2026-10-20,2026-10-06,14,5,0,Fix before advisory,8-30 days
+155,GHSA-698v-4r3x-3vcv,MODERATE,2,,1334,vite,7.3.7,2026-10-20,2026-10-06,14,2,0,Fix before advisory,8-30 days
+155,GHSA-698v-4r3x-3vcv,MODERATE,2,,1334,vite,8.1.6,2026-10-20,2026-10-06,14,1,0,Fix before advisory,8-30 days
+155,GHSA-698v-4r3x-3vcv,MODERATE,2,,1334,vite,8.3.3,2026-10-20,2026-10-06,14,1,0,Fix before advisory,8-30 days
+159,GHSA-6g55-p6wh-862q,HIGH,3,,1071,postcss,8.5.12,2026-07-23,2026-04-26,88,7,0,Fix before advisory,31-180 days
+160,GHSA-6gpp-xcg3-4w24,HIGH,3,,980,next,16.2.11,2026-07-22,2026-07-21,1,1,0,Fix before advisory,1-7 days
+161,GHSA-6gq8-jgmh-3ffp,MODERATE,2,,1010,nuxt,3.21.4,2026-10-22,2026-04-29,176,2,0,Fix before advisory,31-180 days
+161,GHSA-6gq8-jgmh-3ffp,MODERATE,2,,1010,nuxt,4.4.4,2026-10-22,2026-04-29,176,2,0,Fix before advisory,31-180 days
+162,GHSA-6j4f-fj2g-mc7p,HIGH,3,,503,brace-expansion,1.1.19,2026-09-29,2026-09-14,15,2,0,Fix before advisory,8-30 days
+162,GHSA-6j4f-fj2g-mc7p,HIGH,3,,503,brace-expansion,2.1.5,2026-09-29,2026-09-14,15,2,0,Fix before advisory,8-30 days
+162,GHSA-6j4f-fj2g-mc7p,HIGH,3,,503,brace-expansion,5.0.10,2026-09-29,2026-09-14,15,1,0,Fix before advisory,8-30 days
+164,GHSA-6pq8-jhm2-2vcw,MODERATE,2,,1124,qs,6.16.1,2026-10-27,2026-10-14,13,9,0,Fix before advisory,8-30 days
+165,GHSA-6rw7-vpxm-498p,MODERATE,2,,1124,qs,6.14.1,2025-12-30,2025-12-29,1,5,0,Fix before advisory,1-7 days
+166,GHSA-6v7q-wjvx-w8wg,HIGH,3,,489,basic-ftp,5.2.2,2026-04-10,2026-04-09,1,3,0,Fix before advisory,1-7 days
+167,GHSA-6wvx-3r32-xmcg,MODERATE,2,,987,node-forge,1.4.1,2026-10-30,2026-10-27,3,3,0,Fix before advisory,1-7 days
+169,GHSA-72gr-qfp7-vwhw,MODERATE,2,,765,h3,1.15.9,2026-03-20,2026-03-19,1,4,0,Fix before advisory,1-7 days
+171,GHSA-737v-mqg7-c878,HIGH,3,,610,defu,6.1.5,2026-04-04,2026-04-01,3,2,0,Fix before advisory,1-7 days
+172,GHSA-73rr-hh4g-fpgx,LOW,1,,621,diff,8.0.3,2026-01-14,2026-01-12,2,2,0,Fix before advisory,1-7 days
+173,GHSA-73wf-gq98-2v4g,HIGH,3,,506,browserslist,4.28.7,2026-09-01,2026-07-21,42,5,0,Fix before advisory,31-180 days
+175,GHSA-7648-jmwf-vw7j,MODERATE,2,,1247,systeminformation,5.33.13,2026-10-28,2026-09-20,38,6,0,Fix before advisory,31-180 days
+176,GHSA-76p7-773f-r4q5,MODERATE,2,,1179,serialize-javascript,6.0.2,2025-02-10,2024-01-09,398,1,0,Fix before advisory,Over 1 year
+178,GHSA-77vg-94rm-hx3p,HIGH,3,,620,devalue,5.8.1,2026-05-14,2026-05-14,0,1,0,Same day,0 days
+181,GHSA-7fh5-64p2-3v2j,MODERATE,2,,1071,postcss,8.4.31,2023-09-30,2023-09-28,2,2,0,Fix before advisory,1-7 days
+183,GHSA-7gfc-8cq8-jh5f,HIGH,3,,980,next,14.2.15,2024-12-17,2024-10-08,70,2,0,Fix before advisory,31-180 days
+184,GHSA-7hpj-7hhx-2fgx,HIGH,3,,968,msgpackr,1.10.1,2023-12-28,2023-12-28,0,2,0,Same day,0 days
+185,GHSA-7m27-7ghc-44w9,MODERATE,2,,980,next,13.5.8,2025-01-03,2024-12-21,13,1,0,Fix before advisory,8-30 days
+185,GHSA-7m27-7ghc-44w9,MODERATE,2,,980,next,14.2.21,2025-01-03,2024-12-19,15,2,0,Fix before advisory,8-30 days
+187,GHSA-7p8r-x3mc-p8w7,HIGH,3,,704,fast-uri,2.4.4,2026-08-03,2026-07-31,3,2,0,Fix before advisory,1-7 days
+187,GHSA-7p8r-x3mc-p8w7,HIGH,3,,704,fast-uri,3.1.5,2026-08-03,2026-07-31,3,3,0,Fix before advisory,1-7 days
+188,GHSA-7pqw-9j4j-h8q3,HIGH,3,,691,extract-zip,,2026-08-17,,,2,0,No fix released,No fix
+189,GHSA-7q7g-4xm8-89cq,LOW,1,,91,@eslint/plugin-kit,0.2.3,2024-11-15,2024-11-14,1,1,0,Fix before advisory,1-7 days
+190,GHSA-7r86-cg39-jmmj,HIGH,3,,953,minimatch,10.2.3,2026-02-26,2026-02-25,1,2,0,Fix before advisory,1-7 days
+190,GHSA-7r86-cg39-jmmj,HIGH,3,,953,minimatch,3.1.3,2026-02-26,2026-02-22,4,2,0,Fix before advisory,1-7 days
+190,GHSA-7r86-cg39-jmmj,HIGH,3,,953,minimatch,5.1.8,2026-02-26,2026-02-25,1,1,0,Fix before advisory,1-7 days
+190,GHSA-7r86-cg39-jmmj,HIGH,3,,953,minimatch,8.0.6,2026-02-26,2026-02-25,1,1,0,Fix before advisory,1-7 days
+190,GHSA-7r86-cg39-jmmj,HIGH,3,,953,minimatch,9.0.7,2026-02-26,2026-02-25,1,2,0,Fix before advisory,1-7 days
+191,GHSA-7wch-p9px-956x,HIGH,3,,987,node-forge,1.4.1,2026-10-30,2026-10-27,3,3,0,Fix before advisory,1-7 days
+194,GHSA-83g3-92jg-28cx,HIGH,3,,1250,tar,7.5.8,2026-02-18,2026-02-16,2,5,1,Fix before advisory,1-7 days
+195,GHSA-8452-54wp-rmv6,HIGH,3,,1229,storybook,7.6.21,2025-12-18,2025-12-17,1,1,0,Fix before advisory,1-7 days
+195,GHSA-8452-54wp-rmv6,HIGH,3,,1229,storybook,8.6.15,2025-12-18,2025-12-17,1,3,0,Fix before advisory,1-7 days
+195,GHSA-8452-54wp-rmv6,HIGH,3,,1229,storybook,9.1.17,2025-12-18,2025-12-17,1,1,0,Fix before advisory,1-7 days
+196,GHSA-858h-whjf-mvg5,HIGH,3,,1197,simple-git,4.0.0,2026-10-05,2026-09-25,10,4,0,Fix before advisory,8-30 days
+197,GHSA-859w-5945-r5v3,MODERATE,2,,1334,vite,4.5.14,2025-04-30,2025-04-30,0,1,0,Same day,0 days
+197,GHSA-859w-5945-r5v3,MODERATE,2,,1334,vite,5.4.19,2025-04-30,2025-04-30,0,2,0,Same day,0 days
+197,GHSA-859w-5945-r5v3,MODERATE,2,,1334,vite,6.2.7,2025-04-30,2025-04-30,0,1,0,Same day,0 days
+202,GHSA-89xv-2m56-2m9x,HIGH,3,,980,next,15.5.21,2026-07-22,2026-07-21,1,4,0,Fix before advisory,1-7 days
+202,GHSA-89xv-2m56-2m9x,HIGH,3,,980,next,16.2.11,2026-07-22,2026-07-21,1,1,0,Fix before advisory,1-7 days
+204,GHSA-8fgc-7cc6-rx7x,LOW,1,,1357,webpack,5.104.1,2026-02-05,2025-12-18,49,5,0,Fix before advisory,31-180 days
+209,GHSA-8h8q-6873-q5fj,HIGH,3,,980,next,15.5.16,2026-05-11,2026-05-06,5,5,0,Fix before advisory,1-7 days
+209,GHSA-8h8q-6873-q5fj,HIGH,3,,980,next,16.2.5,2026-05-11,2026-05-06,5,1,0,Fix before advisory,1-7 days
+210,GHSA-8hrf-8g6f-7xwp,HIGH,3,,987,node-forge,1.4.1,2026-10-30,2026-10-27,3,3,0,Fix before advisory,1-7 days
+213,GHSA-8jhw-289h-jh2g,MODERATE,2,,1334,vite,4.5.3,2024-04-03,2024-03-24,10,1,0,Fix before advisory,8-30 days
+214,GHSA-8qm3-746x-r74r,LOW,1,,620,devalue,5.6.3,2026-02-19,2026-02-18,1,4,0,Fix before advisory,1-7 days
+215,GHSA-8qq5-rm4j-mr97,HIGH,3,,1250,tar,7.5.3,2026-01-16,2026-01-16,0,5,1,Same day,0 days
+217,GHSA-8r9p-f939-6h3c,HIGH,3,,722,follow-redirects,1.16.1,2026-10-20,2026-10-01,19,1,0,Fix before advisory,8-30 days
+219,GHSA-8x88-c5mf-7j5w,HIGH,3,,1250,tar,7.5.18,2026-07-20,2026-06-27,23,6,1,Fix before advisory,8-30 days
+220,GHSA-92fh-27vv-894w,MODERATE,2,,973,nanotar,,2026-02-11,,,2,0,No fix released,No fix
+221,GHSA-92r3-m2mg-pj97,MODERATE,2,,1334,vite,4.4.12,2023-12-05,2023-12-04,1,1,0,Fix before advisory,1-7 days
+224,GHSA-934w-87qh-qr26,MODERATE,2,,1010,nuxt,3.21.7,2026-06-16,2026-06-02,14,3,0,Fix before advisory,8-30 days
+224,GHSA-934w-87qh-qr26,MODERATE,2,,1010,nuxt,4.4.7,2026-06-16,2026-06-02,14,2,0,Fix before advisory,8-30 days
+225,GHSA-93m4-6634-74q7,MODERATE,2,,1334,vite,5.4.21,2025-10-20,2025-10-20,0,3,0,Same day,0 days
+225,GHSA-93m4-6634-74q7,MODERATE,2,,1334,vite,6.4.1,2025-10-20,2025-10-20,0,1,0,Same day,0 days
+225,GHSA-93m4-6634-74q7,MODERATE,2,,1334,vite,7.1.11,2025-10-20,2025-10-20,0,1,0,Same day,0 days
+227,GHSA-9473-5f9j-94wq,HIGH,3,,1010,nuxt,3.21.10,2026-08-05,2026-07-27,9,3,0,Fix before advisory,8-30 days
+227,GHSA-9473-5f9j-94wq,HIGH,3,,1010,nuxt,4.5.1,2026-08-05,2026-07-27,9,2,0,Fix before advisory,8-30 days
+229,GHSA-952p-6rrq-rcjv,MODERATE,2,,947,micromatch,4.0.8,2024-05-14,2024-08-23,-101,1,0,Fix after advisory,Fix after advisory
+230,GHSA-955p-x3mx-jcvp,MODERATE,2,,980,next,15.5.21,2026-07-22,2026-07-21,1,5,0,Fix before advisory,1-7 days
+230,GHSA-955p-x3mx-jcvp,MODERATE,2,,980,next,16.2.11,2026-07-22,2026-07-21,1,1,0,Fix before advisory,1-7 days
+231,GHSA-95h2-gj7x-gx9w,MODERATE,2,,1306,unhead,2.1.13,2026-04-09,2026-04-05,4,6,0,Fix before advisory,1-7 days
+232,GHSA-95m3-7q98-8xr5,CRITICAL,4,,1185,sha.js,2.4.12,2025-08-21,2025-07-01,51,1,0,Fix before advisory,31-180 days
+233,GHSA-968p-4wvh-cqc8,MODERATE,2,,25,@babel/helpers,7.26.10,2025-03-11,2025-03-11,0,2,0,Same day,0 days
+233,GHSA-968p-4wvh-cqc8,MODERATE,2,,1481,@babel/runtime,7.26.10,2025-03-11,2025-03-11,0,1,0,Same day,0 days
+234,GHSA-96hv-2xvq-fx4p,HIGH,3,,1371,ws,6.2.4,2026-06-15,2026-05-22,24,1,0,Fix before advisory,8-30 days
+234,GHSA-96hv-2xvq-fx4p,HIGH,3,,1371,ws,7.5.11,2026-06-15,2026-05-22,24,2,0,Fix before advisory,8-30 days
+234,GHSA-96hv-2xvq-fx4p,HIGH,3,,1371,ws,8.21.0,2026-06-15,2026-05-22,24,7,0,Fix before advisory,8-30 days
+236,GHSA-9c88-49p5-5ggf,HIGH,3,,1247,systeminformation,5.30.8,2026-02-18,2026-02-14,4,5,0,Fix before advisory,1-7 days
+237,GHSA-9cwx-2883-4wfx,MODERATE,2,,1334,vite,4.5.4,2024-09-17,,,1,0,No fix released,No fix
+238,GHSA-9g9p-9gw9-jx7f,MODERATE,2,,980,next,15.5.10,2026-01-27,2026-01-26,1,5,0,Fix before advisory,1-7 days
+239,GHSA-9ggv-8w38-r7pm,MODERATE,2,,1296,typeorm,0.3.29,2026-06-19,2026-05-08,42,5,0,Fix before advisory,31-180 days
+242,GHSA-9jrq-w75r-8gcw,LOW,1,,1334,vite,6.4.4,2026-10-21,2026-10-06,15,5,0,Fix before advisory,8-30 days
+242,GHSA-9jrq-w75r-8gcw,LOW,1,,1334,vite,7.3.7,2026-10-21,2026-10-06,15,2,0,Fix before advisory,8-30 days
+242,GHSA-9jrq-w75r-8gcw,LOW,1,,1334,vite,8.1.6,2026-10-21,2026-10-06,15,1,0,Fix before advisory,8-30 days
+242,GHSA-9jrq-w75r-8gcw,LOW,1,,1334,vite,8.3.3,2026-10-21,2026-10-06,15,1,0,Fix before advisory,8-30 days
+244,GHSA-9pgf-384g-p7mv,HIGH,3,,1010,nuxt,3.21.10,2026-08-05,2026-07-27,9,3,0,Fix before advisory,8-30 days
+244,GHSA-9pgf-384g-p7mv,HIGH,3,,1010,nuxt,4.5.1,2026-08-05,2026-07-27,9,2,0,Fix before advisory,8-30 days
+245,GHSA-9phm-9p8f-hw5m,MODERATE,2,,981,nitropack,2.13.4,2026-05-06,2026-04-29,7,5,0,Fix before advisory,1-7 days
+246,GHSA-9ppj-qmqm-q256,HIGH,3,,1250,tar,7.5.11,2026-03-10,2026-03-09,1,5,1,Fix before advisory,1-7 days
+247,GHSA-9q9j-q6p8-xq58,HIGH,3,,706,fastify,5.12.2,2026-09-30,2026-09-04,26,5,0,Fix before advisory,8-30 days
+249,GHSA-9qr9-h5gf-34mp,CRITICAL,4,,980,next,15.2.6,2025-12-03,2025-12-03,0,1,0,Same day,0 days
+249,GHSA-9qr9-h5gf-34mp,CRITICAL,4,,980,next,15.5.7,2025-12-03,2025-12-03,0,1,0,Same day,0 days
+251,GHSA-9rgm-9g3h-6x36,MODERATE,2,,620,devalue,5.9.2,2026-09-17,2026-08-27,21,5,0,Fix before advisory,8-30 days
+255,GHSA-9wv6-86v2-598j,HIGH,3,,1047,path-to-regexp,0.1.10,2024-09-09,2024-09-01,8,1,0,Fix before advisory,8-30 days
+256,GHSA-c24v-8rfc-w8vw,HIGH,3,,1334,vite,4.5.2,2024-01-19,2024-01-19,0,1,0,Same day,0 days
+257,GHSA-c27g-q93r-2cwf,HIGH,3,,1334,vite,5.4.9,2026-06-03,2024-10-14,597,2,0,Fix before advisory,Over 1 year
+258,GHSA-c2c7-rcm5-vvqj,HIGH,3,,1054,picomatch,2.3.2,2026-03-25,2026-03-23,2,1,0,Fix before advisory,1-7 days
+258,GHSA-c2c7-rcm5-vvqj,HIGH,3,,1054,picomatch,4.0.4,2026-03-25,2026-03-23,2,3,0,Fix before advisory,1-7 days
+261,GHSA-c475-qrg2-pj4r,HIGH,3,,489,basic-ftp,6.2.1,2026-10-01,2026-08-27,35,4,0,Fix before advisory,31-180 days
+262,GHSA-c4j6-fc7j-m34r,HIGH,3,,980,next,15.5.16,2026-05-11,2026-05-06,5,5,0,Fix before advisory,1-7 days
+262,GHSA-c4j6-fc7j-m34r,HIGH,3,,980,next,16.2.5,2026-05-11,2026-05-06,5,1,0,Fix before advisory,1-7 days
+266,GHSA-c83g-rgw3-j3cx,HIGH,3,,506,browserslist,4.28.7,2026-09-01,2026-07-21,42,5,0,Fix before advisory,31-180 days
+267,GHSA-c96f-x56v-gq3h,HIGH,3,,717,find-my-way,9.7.0,2026-07-23,2026-07-21,2,4,0,Fix before advisory,1-7 days
+268,GHSA-c9cv-mq2m-ppp3,MODERATE,2,,1010,nuxt,3.21.7,2026-06-16,2026-06-02,14,3,0,Fix before advisory,8-30 days
+268,GHSA-c9cv-mq2m-ppp3,MODERATE,2,,1010,nuxt,4.4.7,2026-06-16,2026-06-02,14,2,0,Fix before advisory,8-30 days
+270,GHSA-cfw5-2vxh-hr84,MODERATE,2,,620,devalue,5.6.4,2026-03-12,2026-03-11,1,4,0,Fix before advisory,1-7 days
+272,GHSA-chqc-8p9q-pq6q,HIGH,3,,489,basic-ftp,5.2.1,2026-04-08,2026-04-08,0,1,0,Same day,0 days
+274,GHSA-cjq9-62q9-8jv4,HIGH,3,,980,next,16.3.8,2026-10-07,2026-09-30,7,2,0,Fix before advisory,1-7 days
+275,GHSA-cm22-4g7w-348p,LOW,1,,1181,serve-static,1.16.0,2024-09-10,2024-09-10,0,1,0,Same day,0 days
+279,GHSA-cvv5-9h9w-qp2m,HIGH,3,,1247,systeminformation,5.23.7,2024-12-20,,,2,0,No fix released,No fix
+281,GHSA-cxjh-pqwp-8mfp,MODERATE,2,,722,follow-redirects,1.15.6,2024-03-14,2024-03-14,0,1,0,Same day,0 days
+282,GHSA-f23m-r3pf-42rh,MODERATE,2,,925,lodash,4.18.1,2026-04-01,2026-04-01,0,1,0,Same day,0 days
+283,GHSA-f2ph-cmg5-wxc8,CRITICAL,4,,327,@storybook/core,8.6.19,2026-10-21,2026-10-12,9,3,0,Fix before advisory,8-30 days
+283,GHSA-f2ph-cmg5-wxc8,CRITICAL,4,,1229,storybook,10.6.2,2026-10-21,2026-10-12,9,2,0,Fix before advisory,8-30 days
+283,GHSA-f2ph-cmg5-wxc8,CRITICAL,4,,1229,storybook,8.6.19,2026-10-21,2026-10-12,9,3,0,Fix before advisory,8-30 days
+283,GHSA-f2ph-cmg5-wxc8,CRITICAL,4,,1229,storybook,9.1.21,2026-10-21,2026-10-12,9,1,0,Fix before advisory,8-30 days
+284,GHSA-f5x3-32g6-xq36,MODERATE,2,,1250,tar,6.2.1,2024-03-22,2024-03-21,1,2,1,Fix before advisory,1-7 days
+285,GHSA-f65p-4m7j-42xc,HIGH,3,,704,fast-uri,2.4.5,2026-09-02,2026-08-23,10,1,0,Fix before advisory,8-30 days
+285,GHSA-f65p-4m7j-42xc,HIGH,3,,704,fast-uri,3.1.6,2026-09-02,2026-08-23,10,3,0,Fix before advisory,8-30 days
+286,GHSA-f82v-jwr5-mffw,CRITICAL,4,,980,next,13.5.9,2025-03-21,2025-03-22,-1,1,0,Fix after advisory,Fix after advisory
+286,GHSA-f82v-jwr5-mffw,CRITICAL,4,,980,next,14.2.25,2025-03-21,2025-03-17,4,2,0,Fix before advisory,1-7 days
+287,GHSA-f87g-xv8r-7p7x,MODERATE,2,,980,next,16.3.8,2026-10-07,2026-09-30,7,2,0,Fix before advisory,1-7 days
+288,GHSA-f886-m6hf-6m8v,MODERATE,2,,503,brace-expansion,1.1.13,2026-03-26,2026-03-27,-1,2,0,Fix after advisory,Fix after advisory
+288,GHSA-f886-m6hf-6m8v,MODERATE,2,,503,brace-expansion,2.0.3,2026-03-26,2026-03-27,-1,2,0,Fix after advisory,Fix after advisory
+288,GHSA-f886-m6hf-6m8v,MODERATE,2,,503,brace-expansion,5.0.5,2026-03-26,2026-03-24,2,1,0,Fix before advisory,1-7 days
+293,GHSA-ffhc-5mcf-pf4q,MODERATE,2,,980,next,15.5.16,2026-05-11,2026-05-06,5,5,0,Fix before advisory,1-7 days
+293,GHSA-ffhc-5mcf-pf4q,MODERATE,2,,980,next,16.2.5,2026-05-11,2026-05-06,5,1,0,Fix before advisory,1-7 days
+296,GHSA-fjxv-7rqg-78g4,CRITICAL,4,,727,form-data,2.5.4,2025-07-21,2025-07-17,4,1,0,Fix before advisory,1-7 days
+296,GHSA-fjxv-7rqg-78g4,CRITICAL,4,,727,form-data,4.0.4,2025-07-21,2025-07-17,4,2,0,Fix before advisory,1-7 days
+303,GHSA-fr5h-rqp8-mj6g,HIGH,3,,980,next,14.1.1,2024-05-09,2024-02-29,70,1,0,Fix before advisory,31-180 days
+307,GHSA-fx2h-pf6j-xcff,MODERATE,2,,1334,vite,6.4.3,2026-06-15,2026-06-01,14,5,0,Fix before advisory,8-30 days
+307,GHSA-fx2h-pf6j-xcff,MODERATE,2,,1334,vite,7.3.5,2026-06-15,2026-06-01,14,2,0,Fix before advisory,8-30 days
+307,GHSA-fx2h-pf6j-xcff,MODERATE,2,,1334,vite,8.0.16,2026-06-15,2026-06-01,14,1,0,Fix before advisory,8-30 days
+309,GHSA-fx6j-w5w5-h468,MODERATE,2,,1010,nuxt,3.21.6,2026-05-19,2026-05-18,1,3,0,Fix before advisory,1-7 days
+309,GHSA-fx6j-w5w5-h468,MODERATE,2,,1010,nuxt,4.4.6,2026-05-19,2026-05-18,1,2,0,Fix before advisory,1-7 days
+310,GHSA-fxqj-rqcc-2cmp,MODERATE,2,,1071,postcss,8.5.23,2026-08-03,2026-07-24,10,7,0,Fix before advisory,8-30 days
+312,GHSA-g2pg-6438-jwpf,HIGH,3,,620,devalue,5.6.2,2026-01-15,2026-01-15,0,2,0,Same day,0 days
+313,GHSA-g2v6-rqmx-r4w6,HIGH,3,,404,@vue/server-renderer,3.5.42,2026-10-05,2026-08-27,39,5,0,Fix before advisory,31-180 days
+314,GHSA-g3hv-75wg-m249,MODERATE,2,,953,minimatch,11.0.1,2026-10-30,2026-10-27,3,8,1,Fix before advisory,1-7 days
+315,GHSA-g4jq-h2w9-997c,LOW,1,,1334,vite,5.4.20,2025-09-09,2025-09-08,1,3,0,Fix before advisory,1-7 days
+315,GHSA-g4jq-h2w9-997c,LOW,1,,1334,vite,6.3.6,2025-09-09,2025-09-08,1,1,0,Fix before advisory,1-7 days
+317,GHSA-g4wm-2vf7-vfgr,HIGH,3,,1197,simple-git,4.0.0,2026-10-05,2026-09-25,10,4,0,Fix before advisory,8-30 days
+318,GHSA-g5qg-72qw-gw5v,MODERATE,2,,980,next,14.2.31,2025-08-29,2025-07-30,30,3,0,Fix before advisory,8-30 days
+318,GHSA-g5qg-72qw-gw5v,MODERATE,2,,980,next,15.4.5,2025-08-29,2025-07-29,31,1,0,Fix before advisory,31-180 days
+319,GHSA-g5xx-pwrp-g3fv,MODERATE,2,,1306,unhead,2.1.11,2026-03-12,2026-03-10,2,5,0,Fix before advisory,1-7 days
+320,GHSA-g77x-44xx-532m,MODERATE,2,,980,next,14.2.7,2024-10-14,2024-08-27,48,1,0,Fix before advisory,31-180 days
+323,GHSA-g7r4-m6w7-qqqr,LOW,1,,659,esbuild,0.28.1,2026-06-12,2026-06-11,1,1,0,Fix before advisory,1-7 days
+324,GHSA-g8wj-3cr3-6w7v,LOW,1,,1010,nuxt,3.21.6,2026-05-19,2026-05-18,1,3,0,Fix before advisory,1-7 days
+324,GHSA-g8wj-3cr3-6w7v,LOW,1,,1010,nuxt,4.4.6,2026-05-19,2026-05-18,1,2,0,Fix before advisory,1-7 days
+324,GHSA-g8wj-3cr3-6w7v,LOW,1,,1555,@nuxt/nitro-server,4.4.6,2026-05-19,2026-05-18,1,1,0,Fix before advisory,1-7 days
+328,GHSA-gcx4-mw62-g8wm,HIGH,3,,1161,rollup,3.29.5,2024-09-23,2024-09-21,2,1,0,Fix before advisory,1-7 days
+330,GHSA-gfhx-hw2g-v5hg,LOW,1,,1179,serialize-javascript,7.1.2,2026-09-30,2026-09-23,7,1,0,Fix before advisory,1-7 days
+332,GHSA-ggv3-7p47-pfv8,MODERATE,2,,980,next,15.5.13,2026-03-17,2026-03-16,1,5,0,Fix before advisory,1-7 days
+334,GHSA-gp8f-8m3g-qvj9,HIGH,3,,980,next,13.5.7,2024-09-17,2024-09-17,0,1,0,Same day,0 days
+337,GHSA-gr94-w7qr-f4j3,HIGH,3,,642,engine.io,6.6.7,2026-08-31,2026-04-27,126,4,0,Fix before advisory,31-180 days
+338,GHSA-grv7-fg5c-xmjg,HIGH,3,,504,braces,3.0.3,2024-05-14,2024-05-21,-7,1,0,Fix after advisory,Fix after advisory
+340,GHSA-gvwx-54wh-qm9j,MODERATE,2,,1250,tar,7.5.17,2026-07-20,2026-06-25,25,6,1,Fix before advisory,8-30 days
+341,GHSA-gx5p-jg67-6x7h,MODERATE,2,,980,next,15.5.16,2026-05-11,2026-05-06,5,5,0,Fix before advisory,1-7 days
+341,GHSA-gx5p-jg67-6x7h,MODERATE,2,,980,next,16.2.5,2026-05-11,2026-05-06,5,1,0,Fix before advisory,1-7 days
+344,GHSA-h25m-26qc-wcjf,HIGH,3,,980,next,15.0.8,2026-01-28,2026-01-26,2,3,0,Fix before advisory,1-7 days
+344,GHSA-h25m-26qc-wcjf,HIGH,3,,980,next,15.2.9,2026-01-28,2026-01-26,2,1,0,Fix before advisory,1-7 days
+344,GHSA-h25m-26qc-wcjf,HIGH,3,,980,next,15.5.10,2026-01-28,2026-01-26,2,1,0,Fix before advisory,1-7 days
+347,GHSA-h3mg-xc3c-68pw,MODERATE,2,,805,ip-address,10.7.1,2026-09-29,2026-09-15,14,3,0,Fix before advisory,8-30 days
+348,GHSA-h64f-5h5j-jqjh,MODERATE,2,,980,next,15.5.16,2026-05-11,2026-05-06,5,5,0,Fix before advisory,1-7 days
+348,GHSA-h64f-5h5j-jqjh,MODERATE,2,,980,next,16.2.5,2026-05-11,2026-05-06,5,1,0,Fix before advisory,1-7 days
+349,GHSA-h67p-54hq-rp68,MODERATE,2,,876,js-yaml,3.15.0,2026-06-15,2026-06-26,-11,2,0,Fix after advisory,Fix after advisory
+349,GHSA-h67p-54hq-rp68,MODERATE,2,,876,js-yaml,4.2.0,2026-06-15,2026-05-31,15,2,0,Fix before advisory,8-30 days
+350,GHSA-h694-7cp9-m8p3,MODERATE,2,,980,next,16.3.8,2026-10-22,2026-09-30,22,1,0,Fix before advisory,8-30 days
+352,GHSA-h6cr-wjv9-3cpp,LOW,1,,987,node-forge,1.4.1,2026-10-30,2026-10-27,3,3,0,Fix before advisory,1-7 days
+356,GHSA-hffm-xvc3-vprc,HIGH,3,,1197,simple-git,3.36.0,2026-04-25,2026-04-12,13,3,0,Fix before advisory,8-30 days
+358,GHSA-hg3f-28rg-4jxj,MODERATE,2,,1010,nuxt,3.21.6,2026-05-29,2026-05-18,11,2,0,Fix before advisory,8-30 days
+358,GHSA-hg3f-28rg-4jxj,MODERATE,2,,1010,nuxt,4.4.6,2026-05-29,2026-05-18,11,2,0,Fix before advisory,8-30 days
+358,GHSA-hg3f-28rg-4jxj,MODERATE,2,,1555,@nuxt/nitro-server,4.4.6,2026-05-29,2026-05-18,11,1,0,Fix before advisory,8-30 days
+360,GHSA-hmw2-7cc7-3qxx,HIGH,3,,727,form-data,2.5.6,2026-06-15,2026-06-12,3,1,0,Fix before advisory,1-7 days
+360,GHSA-hmw2-7cc7-3qxx,HIGH,3,,727,form-data,4.0.6,2026-06-15,2026-06-12,3,4,0,Fix before advisory,1-7 days
+362,GHSA-hqq3-7jhf-c5jx,HIGH,3,,987,node-forge,1.4.1,2026-10-30,2026-10-27,3,3,0,Fix before advisory,1-7 days
+364,GHSA-hrr3-gc8f-f4qj,MODERATE,2,,704,fast-uri,2.4.7,2026-09-29,2026-09-15,14,2,0,Fix before advisory,8-30 days
+364,GHSA-hrr3-gc8f-f4qj,MODERATE,2,,704,fast-uri,3.1.8,2026-09-29,2026-09-15,14,3,0,Fix before advisory,8-30 days
+365,GHSA-hvx9-hwr7-wjj9,HIGH,3,,1247,systeminformation,5.31.6,2026-05-13,2026-05-07,6,6,0,Fix before advisory,1-7 days
+367,GHSA-hwr6-493r-vm6h,HIGH,3,,706,fastify,5.12.2,2026-09-30,2026-09-04,26,5,0,Fix before advisory,8-30 days
+368,GHSA-hx4r-w6wj-j8fg,MODERATE,2,,620,devalue,5.9.3,2026-10-01,2026-09-18,13,5,0,Fix before advisory,8-30 days
+370,GHSA-hxcr-hm88-mpq6,HIGH,3,,1010,nuxt,3.21.10,2026-08-05,2026-07-27,9,3,0,Fix before advisory,8-30 days
+370,GHSA-hxcr-hm88-mpq6,HIGH,3,,1010,nuxt,4.5.1,2026-08-05,2026-07-27,9,2,0,Fix before advisory,8-30 days
+375,GHSA-j22f-vq7h-c4qm,HIGH,3,,620,devalue,5.9.3,2026-10-01,2026-09-18,13,3,0,Fix before advisory,8-30 days
+376,GHSA-j3q9-mxjg-w52f,HIGH,3,,1047,path-to-regexp,8.4.0,2026-03-27,2026-03-26,1,3,0,Fix before advisory,1-7 days
+379,GHSA-j6r3-76f7-8jcv,MODERATE,2,,805,ip-address,10.7.1,2026-09-29,2026-09-15,14,3,0,Fix before advisory,8-30 days
+382,GHSA-jc66-7q78-782g,HIGH,3,,987,node-forge,1.4.1,2026-10-30,2026-10-27,3,3,0,Fix before advisory,1-7 days
+385,GHSA-jchw-25xp-jwwc,MODERATE,2,,722,follow-redirects,1.15.4,2024-01-02,2023-12-30,3,1,0,Fix before advisory,1-7 days
+386,GHSA-jcxm-m3jx-f287,HIGH,3,,1197,simple-git,3.32.0,2026-04-13,2026-02-21,51,2,0,Fix before advisory,31-180 days
+388,GHSA-jfc7-64v2-mr8c,MODERATE,2,,312,@sigstore/core,3.2.1,2026-06-26,2026-05-22,35,3,0,Fix before advisory,31-180 days
+394,GHSA-jjm6-p2m9-9w4x,LOW,1,,1010,nuxt,4.6.0,2026-10-22,2026-10-05,17,6,0,Fix before advisory,8-30 days
+397,GHSA-jmr9-qjv8-65gv,HIGH,3,,691,extract-zip,,2026-06-26,,,2,0,No fix released,No fix
+398,GHSA-jqcg-44mw-7w3h,CRITICAL,4,,1117,proxy-addr,2.0.8,2026-10-05,2026-09-15,20,1,0,Fix before advisory,8-30 days
+399,GHSA-jqff-g426-hqxp,HIGH,3,,704,fast-uri,2.4.5,2026-09-02,2026-08-23,10,1,0,Fix before advisory,8-30 days
+399,GHSA-jqff-g426-hqxp,HIGH,3,,704,fast-uri,3.1.6,2026-09-02,2026-08-23,10,3,0,Fix before advisory,8-30 days
+400,GHSA-jqfw-vq24-v9c3,LOW,1,,1334,vite,5.4.20,2025-09-09,2025-09-08,1,3,0,Fix before advisory,1-7 days
+400,GHSA-jqfw-vq24-v9c3,LOW,1,,1334,vite,6.3.6,2025-09-09,2025-09-08,1,1,0,Fix before advisory,1-7 days
+401,GHSA-jvhm-gjrh-3h93,HIGH,3,,1010,nuxt,3.16.0,2025-03-19,2025-03-07,12,2,0,Fix before advisory,8-30 days
+403,GHSA-jx2c-rxcm-jvmq,HIGH,3,,706,fastify,5.7.2,2026-02-02,2026-01-26,7,4,0,Fix before advisory,1-7 days
+404,GHSA-jxxr-4gwj-5jf2,MODERATE,2,,503,brace-expansion,5.0.6,2026-05-18,2026-05-08,10,1,0,Fix before advisory,8-30 days
+406,GHSA-m3q2-p4fw-w38m,LOW,1,,1010,nuxt,3.21.7,2026-06-16,2026-06-02,14,3,0,Fix before advisory,8-30 days
+406,GHSA-m3q2-p4fw-w38m,LOW,1,,1010,nuxt,4.4.7,2026-06-16,2026-06-02,14,2,0,Fix before advisory,8-30 days
+408,GHSA-m5mm-p8h7-m29v,LOW,1,,1179,serialize-javascript,7.1.3,2026-10-23,2026-10-22,1,4,0,Fix before advisory,1-7 days
+409,GHSA-m6fv-jmcg-4jfg,LOW,1,,1178,send,0.19.0,2024-09-10,2024-09-10,0,1,0,Same day,0 days
+410,GHSA-m99w-x7hq-7vfj,HIGH,3,,980,next,15.5.21,2026-07-22,2026-07-21,1,5,0,Fix before advisory,1-7 days
+410,GHSA-m99w-x7hq-7vfj,HIGH,3,,980,next,16.2.11,2026-07-22,2026-07-21,1,1,0,Fix before advisory,1-7 days
+411,GHSA-mcj8-r9mp-w47p,MODERATE,2,,980,next,15.5.27,2026-10-07,2026-09-30,7,2,0,Fix before advisory,1-7 days
+411,GHSA-mcj8-r9mp-w47p,MODERATE,2,,980,next,16.3.8,2026-10-07,2026-09-30,7,2,0,Fix before advisory,1-7 days
+412,GHSA-mcm9-63f2-9j32,HIGH,3,,620,devalue,5.9.3,2026-10-01,2026-09-18,13,5,0,Fix before advisory,8-30 days
+413,GHSA-mg2h-6x62-wpwc,HIGH,3,,706,fastify,5.3.2,2025-04-18,2025-04-18,0,2,0,Same day,0 days
+414,GHSA-mg66-mrh9-m8jx,HIGH,3,,980,next,15.5.16,2026-05-11,2026-05-06,5,2,0,Fix before advisory,1-7 days
+414,GHSA-mg66-mrh9-m8jx,HIGH,3,,980,next,16.2.5,2026-05-11,2026-05-06,5,1,0,Fix before advisory,1-7 days
+415,GHSA-mh29-5h37-fv8m,MODERATE,2,,876,js-yaml,3.14.2,2025-11-14,2025-11-14,0,1,0,Same day,0 days
+415,GHSA-mh29-5h37-fv8m,MODERATE,2,,876,js-yaml,4.1.1,2025-11-14,2025-11-12,2,1,0,Fix before advisory,1-7 days
+416,GHSA-mh99-v99m-4gvg,HIGH,3,,503,brace-expansion,1.1.17,2026-07-24,2026-07-29,-5,2,0,Fix after advisory,Fix after advisory
+416,GHSA-mh99-v99m-4gvg,HIGH,3,,503,brace-expansion,2.1.3,2026-07-24,2026-07-28,-4,2,0,Fix after advisory,Fix after advisory
+416,GHSA-mh99-v99m-4gvg,HIGH,3,,503,brace-expansion,5.0.8,2026-07-24,2026-07-23,1,1,0,Fix before advisory,1-7 days
+417,GHSA-mjf5-7g4m-gx5w,HIGH,3,,1229,storybook,8.6.17,2026-02-26,2026-02-18,8,3,0,Fix before advisory,8-30 days
+417,GHSA-mjf5-7g4m-gx5w,HIGH,3,,1229,storybook,9.1.19,2026-02-26,2026-02-18,8,1,0,Fix before advisory,8-30 days
+418,GHSA-mm7m-92g8-7m47,HIGH,3,,1010,nuxt,3.21.7,2026-06-16,2026-06-02,14,2,0,Fix before advisory,8-30 days
+418,GHSA-mm7m-92g8-7m47,HIGH,3,,1010,nuxt,4.4.7,2026-06-16,2026-06-02,14,2,0,Fix before advisory,8-30 days
+419,GHSA-mp2g-9vg9-f4cg,HIGH,3,,765,h3,1.15.5,2026-01-15,2026-01-15,0,4,0,Same day,0 days
+423,GHSA-mrq3-vjjr-p77c,LOW,1,,706,fastify,5.7.3,2026-02-02,2026-02-02,0,4,0,Same day,0 days
+424,GHSA-mrwp-f3q8-3g9p,HIGH,3,,722,follow-redirects,1.16.2,2026-10-30,2026-10-25,5,1,0,Fix before advisory,1-7 days
+426,GHSA-mw96-cpmx-2vgc,HIGH,3,,1161,rollup,3.30.0,2026-02-25,2026-02-22,3,1,0,Fix before advisory,1-7 days
+426,GHSA-mw96-cpmx-2vgc,HIGH,3,,1161,rollup,4.59.0,2026-02-25,2026-02-22,3,4,0,Fix before advisory,1-7 days
+427,GHSA-mwcw-c2x4-8c55,MODERATE,2,,972,nanoid,3.3.8,2024-12-09,2024-11-26,13,2,0,Fix before advisory,8-30 days
+427,GHSA-mwcw-c2x4-8c55,MODERATE,2,,972,nanoid,5.0.9,2024-12-09,2024-11-26,13,2,0,Fix before advisory,8-30 days
+428,GHSA-mwp4-54f8-5fhr,HIGH,3,,805,ip-address,10.3.1,2026-08-03,2026-07-25,9,3,0,Fix before advisory,8-30 days
+429,GHSA-mwv6-3258-q52c,HIGH,3,,980,next,14.2.34,2025-12-11,2025-12-11,0,3,0,Same day,0 days
+429,GHSA-mwv6-3258-q52c,HIGH,3,,980,next,15.2.7,2025-12-11,2025-12-11,0,1,0,Same day,0 days
+429,GHSA-mwv6-3258-q52c,HIGH,3,,980,next,15.5.8,2025-12-11,2025-12-11,0,1,0,Same day,0 days
+430,GHSA-mwv9-gp5h-frr4,LOW,1,,620,devalue,5.6.4,2026-03-12,2026-03-11,1,4,0,Fix before advisory,1-7 days
+433,GHSA-p293-qw3h-jr36,CRITICAL,4,,980,next,15.5.24,2026-09-08,2026-08-25,14,5,0,Fix before advisory,8-30 days
+433,GHSA-p293-qw3h-jr36,CRITICAL,4,,980,next,16.3.3,2026-09-08,2026-08-25,14,1,0,Fix before advisory,8-30 days
+436,GHSA-p3m5-59mp-jv5r,HIGH,3,,980,next,15.5.28,2026-10-22,2026-10-14,8,5,0,Fix before advisory,8-30 days
+436,GHSA-p3m5-59mp-jv5r,HIGH,3,,980,next,16.4.1,2026-10-22,2026-10-14,8,2,0,Fix before advisory,8-30 days
+437,GHSA-p498-v437-472g,MODERATE,2,,98,@humanfs/node,0.16.8,2026-09-02,2026-04-17,138,2,0,Fix before advisory,31-180 days
+439,GHSA-p68q-wchp-6fh7,HIGH,3,,706,fastify,5.12.2,2026-09-30,2026-09-04,26,5,0,Fix before advisory,8-30 days
+440,GHSA-p6jq-8vc4-79f6,LOW,1,,1010,nuxt,3.19.0,2025-09-17,2025-09-02,15,3,0,Fix before advisory,8-30 days
+441,GHSA-p6mc-m468-83gw,HIGH,3,,1956,lodash.pick,,2020-07-15,,,1,0,No fix released,No fix
+443,GHSA-p9ff-h696-f583,HIGH,3,,1334,vite,6.4.2,2026-04-06,2026-04-06,0,1,0,Same day,0 days
+443,GHSA-p9ff-h696-f583,HIGH,3,,1334,vite,7.3.2,2026-04-06,2026-04-06,0,2,0,Same day,0 days
+443,GHSA-p9ff-h696-f583,HIGH,3,,1334,vite,8.0.5,2026-04-06,2026-04-06,0,1,0,Same day,0 days
+444,GHSA-p9j2-gv94-2wf4,HIGH,3,,980,next,15.5.21,2026-07-22,2026-07-21,1,5,0,Fix before advisory,1-7 days
+444,GHSA-p9j2-gv94-2wf4,HIGH,3,,980,next,16.2.11,2026-07-22,2026-07-21,1,1,0,Fix before advisory,1-7 days
+450,GHSA-ph9p-34f9-6g65,HIGH,3,,1272,tmp,0.2.6,2026-05-27,2026-05-26,1,4,0,Fix before advisory,1-7 days
+454,GHSA-ppp5-5v6c-4jwp,HIGH,3,,987,node-forge,1.4.0,2026-03-26,2026-03-24,2,2,0,Fix before advisory,1-7 days
+455,GHSA-pqg4-j6r4-53mv,CRITICAL,4,,1189,shell-quote,1.11.0,2026-10-06,2026-09-29,7,1,0,Fix before advisory,1-7 days
+457,GHSA-px85-f4q5-jh77,HIGH,3,,327,@storybook/core,8.6.19,2026-10-22,2026-10-12,10,3,0,Fix before advisory,8-30 days
+457,GHSA-px85-f4q5-jh77,HIGH,3,,1229,storybook,10.6.2,2026-10-22,2026-10-12,10,2,0,Fix before advisory,8-30 days
+457,GHSA-px85-f4q5-jh77,HIGH,3,,1229,storybook,8.6.19,2026-10-22,2026-10-12,10,3,0,Fix before advisory,8-30 days
+457,GHSA-px85-f4q5-jh77,HIGH,3,,1229,storybook,9.1.21,2026-10-22,2026-10-12,10,1,0,Fix before advisory,8-30 days
+458,GHSA-pxg6-pf52-xh8x,LOW,1,,570,cookie,0.7.0,2024-10-04,2024-10-02,2,3,0,Fix before advisory,1-7 days
+461,GHSA-q2hr-2g5m-vwhr,MODERATE,2,,503,brace-expansion,1.1.21,2026-09-29,2026-09-14,15,2,0,Fix before advisory,8-30 days
+461,GHSA-q2hr-2g5m-vwhr,MODERATE,2,,503,brace-expansion,2.1.7,2026-09-29,2026-09-14,15,2,0,Fix before advisory,8-30 days
+461,GHSA-q2hr-2g5m-vwhr,MODERATE,2,,503,brace-expansion,5.0.12,2026-09-29,2026-09-14,15,1,0,Fix before advisory,8-30 days
+462,GHSA-q2pj-6v73-8rgj,HIGH,3,,1296,typeorm,0.3.26,2025-10-29,2025-08-18,72,3,0,Fix before advisory,31-180 days
+463,GHSA-q3j6-qgpj-74h6,HIGH,3,,704,fast-uri,2.4.1,2026-05-08,2026-07-17,-70,2,0,Fix after advisory,Fix after advisory
+463,GHSA-q3j6-qgpj-74h6,HIGH,3,,704,fast-uri,3.1.1,2026-05-08,2026-05-04,4,3,0,Fix before advisory,1-7 days
+464,GHSA-q3jh-wrc6-jgq8,HIGH,3,,722,follow-redirects,1.16.1,2026-10-20,2026-10-01,19,1,0,Fix before advisory,8-30 days
+465,GHSA-q4gf-8mx6-v5v3,HIGH,3,,980,next,15.5.15,2026-04-10,2026-04-08,2,5,0,Fix before advisory,1-7 days
+465,GHSA-q4gf-8mx6-v5v3,HIGH,3,,980,next,16.2.3,2026-04-10,2026-04-08,2,1,0,Fix before advisory,1-7 days
+467,GHSA-q67f-28xg-22rw,HIGH,3,,987,node-forge,1.4.0,2026-03-26,2026-03-24,2,2,0,Fix before advisory,1-7 days
+468,GHSA-q8mj-m7cp-5q26,MODERATE,2,,1124,qs,6.15.2,2026-05-22,2026-05-16,6,6,0,Fix before advisory,1-7 days
+470,GHSA-q8wf-6r8g-63ch,MODERATE,2,,980,next,15.5.21,2026-07-22,2026-07-21,1,1,0,Fix before advisory,1-7 days
+470,GHSA-q8wf-6r8g-63ch,MODERATE,2,,980,next,16.2.11,2026-07-22,2026-07-21,1,1,0,Fix before advisory,1-7 days
+472,GHSA-qffp-2rhf-9h96,HIGH,3,,1250,tar,7.5.10,2026-03-05,2026-03-04,1,5,1,Fix before advisory,1-7 days
+474,GHSA-qhr7-859c-m2p7,HIGH,3,,503,brace-expansion,1.1.20,2026-09-29,2026-09-14,15,2,0,Fix before advisory,8-30 days
+474,GHSA-qhr7-859c-m2p7,HIGH,3,,503,brace-expansion,2.1.6,2026-09-29,2026-09-14,15,2,0,Fix before advisory,8-30 days
+474,GHSA-qhr7-859c-m2p7,HIGH,3,,503,brace-expansion,5.0.11,2026-09-29,2026-09-14,15,1,0,Fix before advisory,8-30 days
+476,GHSA-qj8w-gfj5-8c6v,MODERATE,2,,1179,serialize-javascript,7.0.5,2026-03-27,2026-03-25,2,3,0,Fix before advisory,1-7 days
+478,GHSA-qm9p-f9j5-w83w,MODERATE,2,,222,@parcel/reporter-dev-server,2.16.4,2025-09-17,2026-02-02,-138,4,0,Fix after advisory,Fix after advisory
+480,GHSA-qpjv-v59x-3qc4,LOW,1,,980,next,14.2.24,2025-05-15,2025-02-11,93,3,0,Fix before advisory,31-180 days
+487,GHSA-qw65-cvwx-89v3,HIGH,3,,704,fast-uri,2.4.6,2026-09-28,2026-09-02,26,2,0,Fix before advisory,8-30 days
+487,GHSA-qw65-cvwx-89v3,HIGH,3,,704,fast-uri,3.1.7,2026-09-28,2026-09-02,26,3,0,Fix before advisory,8-30 days
+488,GHSA-qw6h-vgh9-j6wx,LOW,1,,686,express,4.20.0,2024-09-10,2024-09-10,0,1,0,Same day,0 days
+490,GHSA-qwcr-r2fm-qrc7,HIGH,3,,501,body-parser,1.20.3,2024-09-10,2024-09-09,1,1,0,Fix before advisory,1-7 days
+491,GHSA-qx2v-qp2m-jg93,MODERATE,2,,1071,postcss,8.5.10,2026-04-24,2026-04-15,9,7,0,Fix before advisory,8-30 days
+492,GHSA-r275-fr43-pm7q,CRITICAL,4,,1197,simple-git,3.32.3,2026-03-10,2026-02-26,12,2,0,Fix before advisory,8-30 days
+493,GHSA-r28c-9q8g-f849,HIGH,3,,1071,postcss,8.5.18,2026-07-24,2026-07-12,12,7,0,Fix before advisory,8-30 days
+494,GHSA-r292-9mhp-454m,HIGH,3,,1250,tar,7.5.21,2026-07-24,2026-07-21,3,6,1,Fix before advisory,1-7 days
+497,GHSA-r4q5-vmmm-2653,MODERATE,2,,722,follow-redirects,1.16.0,2026-04-14,2026-04-13,1,3,0,Fix before advisory,1-7 days
+498,GHSA-r5fr-rjxr-66jc,HIGH,3,,925,lodash,4.18.0,2026-04-01,2026-03-31,1,2,0,Fix before advisory,1-7 days
+500,GHSA-r635-g3xr-vw7x,HIGH,3,,642,engine.io,6.6.7,2026-07-20,2026-04-27,84,4,0,Fix before advisory,31-180 days
+502,GHSA-r6q2-hw4h-h46w,HIGH,3,,1250,tar,7.5.4,2026-01-21,2026-01-19,2,5,1,Fix before advisory,1-7 days
+504,GHSA-r825-w8mm-5pxw,MODERATE,2,,898,launch-editor,2.14.2,2026-10-20,2026-10-06,14,5,0,Fix before advisory,8-30 days
+504,GHSA-r825-w8mm-5pxw,MODERATE,2,,1334,vite,6.4.4,2026-10-20,2026-10-06,14,5,0,Fix before advisory,8-30 days
+504,GHSA-r825-w8mm-5pxw,MODERATE,2,,1334,vite,7.3.7,2026-10-20,2026-10-06,14,2,0,Fix before advisory,8-30 days
+504,GHSA-r825-w8mm-5pxw,MODERATE,2,,1334,vite,8.1.6,2026-10-20,2026-10-06,14,1,0,Fix before advisory,8-30 days
+504,GHSA-r825-w8mm-5pxw,MODERATE,2,,1334,vite,8.3.3,2026-10-20,2026-10-06,14,1,0,Fix before advisory,8-30 days
+505,GHSA-r9w8-h9r3-54w4,HIGH,3,,620,devalue,5.9.3,2026-10-01,2026-09-18,13,5,0,Fix before advisory,8-30 days
+508,GHSA-rf6f-7fwh-wjgh,HIGH,3,,721,flatted,3.4.2,2026-03-19,2026-03-17,2,3,0,Fix before advisory,1-7 days
+509,GHSA-rgw5-rvv9-x895,HIGH,3,,503,brace-expansion,1.1.18,2026-08-03,2026-07-30,4,2,0,Fix before advisory,1-7 days
+509,GHSA-rgw5-rvv9-x895,HIGH,3,,503,brace-expansion,2.1.4,2026-08-03,2026-07-30,4,2,0,Fix before advisory,1-7 days
+509,GHSA-rgw5-rvv9-x895,HIGH,3,,503,brace-expansion,5.0.9,2026-08-03,2026-07-30,4,1,0,Fix before advisory,1-7 days
+510,GHSA-rhx6-c78j-4q9w,HIGH,3,,1047,path-to-regexp,0.1.12,2024-12-05,2024-12-05,0,2,0,Same day,0 days
+511,GHSA-rj75-hqrm-r3gf,MODERATE,2,,1097,postcss-selector-parser,6.1.5,2026-10-05,2026-10-19,-14,2,0,Fix after advisory,Fix after advisory
+511,GHSA-rj75-hqrm-r3gf,MODERATE,2,,1097,postcss-selector-parser,7.1.6,2026-10-05,2026-09-03,32,2,0,Fix before advisory,31-180 days
+512,GHSA-rp42-5vxx-qpwr,HIGH,3,,489,basic-ftp,5.3.0,2026-04-16,2026-04-15,1,3,0,Fix before advisory,1-7 days
+514,GHSA-rpmf-866q-6p89,HIGH,3,,489,basic-ftp,5.3.1,2026-05-06,2026-04-28,8,3,0,Fix before advisory,8-30 days
+515,GHSA-rpw4-54j3-4h4q,MODERATE,2,,805,ip-address,10.5.1,2026-09-28,2026-08-29,30,3,0,Fix before advisory,8-30 days
+516,GHSA-rq7h-c2jc-7f22,MODERATE,2,,1334,vite,6.4.4,2026-10-21,2026-10-06,15,5,0,Fix before advisory,8-30 days
+516,GHSA-rq7h-c2jc-7f22,MODERATE,2,,1334,vite,7.3.7,2026-10-21,2026-10-06,15,2,0,Fix before advisory,8-30 days
+516,GHSA-rq7h-c2jc-7f22,MODERATE,2,,1334,vite,8.1.6,2026-10-21,2026-10-06,15,1,0,Fix before advisory,8-30 days
+516,GHSA-rq7h-c2jc-7f22,MODERATE,2,,1334,vite,8.3.3,2026-10-21,2026-10-06,15,1,0,Fix before advisory,8-30 days
+517,GHSA-rq7w-g337-39qq,LOW,1,,1010,nuxt,4.4.7,2026-06-15,2026-06-02,13,2,0,Fix before advisory,8-30 days
+518,GHSA-rrr8-f88r-h8q6,HIGH,3,,717,find-my-way,8.2.2,2024-09-18,2024-09-17,1,1,0,Fix before advisory,1-7 days
+519,GHSA-rv95-896h-c2vc,MODERATE,2,,686,express,4.19.2,2024-03-25,2024-03-25,0,1,0,Same day,0 days
+520,GHSA-rxp7-6hxx-x8q5,MODERATE,2,,805,ip-address,10.7.4,2026-10-22,2026-10-11,11,4,0,Fix before advisory,8-30 days
+521,GHSA-v2hh-gcrm-f6hx,HIGH,3,,704,fast-uri,2.4.3,2026-07-21,2026-07-19,2,1,0,Fix before advisory,1-7 days
+521,GHSA-v2hh-gcrm-f6hx,HIGH,3,,704,fast-uri,3.1.4,2026-07-21,2026-07-19,2,3,0,Fix before advisory,1-7 days
+522,GHSA-v2v4-37r5-5v8g,MODERATE,2,,805,ip-address,10.1.1,2026-05-05,2026-04-27,8,3,0,Fix before advisory,8-30 days
+523,GHSA-v2wj-q39q-566r,HIGH,3,,1334,vite,7.3.2,2026-04-06,2026-04-06,0,2,0,Same day,0 days
+523,GHSA-v2wj-q39q-566r,HIGH,3,,1334,vite,8.0.5,2026-04-06,2026-04-06,0,1,0,Same day,0 days
+524,GHSA-v39h-62p7-jpjc,HIGH,3,,704,fast-uri,2.4.1,2026-05-08,2026-07-17,-70,2,0,Fix after advisory,Fix after advisory
+524,GHSA-v39h-62p7-jpjc,HIGH,3,,704,fast-uri,3.1.2,2026-05-08,2026-05-05,3,3,0,Fix before advisory,1-7 days
+525,GHSA-v422-hmwv-36x6,LOW,1,,501,body-parser,1.20.6,2026-07-20,2026-07-09,11,2,0,Fix before advisory,8-30 days
+525,GHSA-v422-hmwv-36x6,LOW,1,,501,body-parser,2.3.0,2026-07-20,2026-06-15,35,4,0,Fix before advisory,31-180 days
+526,GHSA-v5rq-49vh-5v5c,CRITICAL,4,,318,@simple-git/argv-parser,2.0.1,2026-10-05,2026-09-26,9,1,0,Fix before advisory,8-30 days
+527,GHSA-v6h2-p8h4-qcjw,LOW,1,,503,brace-expansion,1.1.12,2025-06-09,2025-06-11,-2,1,0,Fix after advisory,Fix after advisory
+527,GHSA-v6h2-p8h4-qcjw,LOW,1,,503,brace-expansion,2.0.2,2025-06-09,2025-06-11,-2,1,0,Fix after advisory,Fix after advisory
+528,GHSA-v6wh-96g9-6wx3,MODERATE,2,,898,launch-editor,2.14.1,2026-06-15,2026-06-01,14,4,0,Fix before advisory,8-30 days
+528,GHSA-v6wh-96g9-6wx3,MODERATE,2,,1334,vite,6.4.3,2026-06-15,2026-06-01,14,5,0,Fix before advisory,8-30 days
+528,GHSA-v6wh-96g9-6wx3,MODERATE,2,,1334,vite,7.3.5,2026-06-15,2026-06-01,14,2,0,Fix before advisory,8-30 days
+528,GHSA-v6wh-96g9-6wx3,MODERATE,2,,1334,vite,8.0.16,2026-06-15,2026-06-01,14,1,0,Fix before advisory,8-30 days
+529,GHSA-v784-fjjh-f8r4,CRITICAL,4,,1010,nuxt,3.12.4,2024-08-05,2024-07-18,18,1,0,Fix before advisory,8-30 days
+531,GHSA-vcvr-r3jv-pc5j,CRITICAL,4,,980,next,16.3.6,2026-09-30,2026-09-22,8,1,0,Fix before advisory,8-30 days
+532,GHSA-vf6r-87q4-2vjf,MODERATE,2,,1010,nuxt,3.12.4,2024-08-05,2024-07-18,18,1,0,Fix before advisory,8-30 days
+534,GHSA-vfpm-58rq-9qcg,MODERATE,2,,1334,vite,8.3.3,2026-10-21,2026-10-06,15,1,0,Fix before advisory,8-30 days
+536,GHSA-vfv6-92ff-j949,LOW,1,,980,next,15.5.16,2026-05-11,2026-05-06,5,5,0,Fix before advisory,1-7 days
+536,GHSA-vfv6-92ff-j949,LOW,1,,980,next,16.2.5,2026-05-11,2026-05-06,5,1,0,Fix before advisory,1-7 days
+537,GHSA-vg6x-rcgg-rjx6,MODERATE,2,,1334,vite,4.5.6,2025-01-21,2025-01-20,1,1,0,Fix before advisory,1-7 days
+537,GHSA-vg6x-rcgg-rjx6,MODERATE,2,,1334,vite,5.4.12,2025-01-21,2025-01-20,1,2,0,Fix before advisory,1-7 days
+539,GHSA-vj54-72f3-p5jv,HIGH,3,,620,devalue,5.3.2,2025-08-26,2025-08-26,0,3,0,Same day,0 days
+540,GHSA-vjh5-4x84-xrqp,MODERATE,2,,1010,nuxt,,2026-10-22,,,4,1,No fix released,No fix
+540,GHSA-vjh5-4x84-xrqp,MODERATE,2,,1010,nuxt,4.6.2,2026-10-22,2026-10-16,6,3,0,Fix before advisory,1-7 days
+540,GHSA-vjh5-4x84-xrqp,MODERATE,2,,1555,@nuxt/nitro-server,,2026-10-22,,,1,1,No fix released,No fix
+540,GHSA-vjh5-4x84-xrqp,MODERATE,2,,1555,@nuxt/nitro-server,4.6.2,2026-10-22,2026-10-16,6,2,0,Fix before advisory,1-7 days
+541,GHSA-vmf3-w455-68vh,MODERATE,2,,1250,tar,7.5.16,2026-06-15,2026-06-01,14,6,1,Fix before advisory,8-30 days
+543,GHSA-vw5p-8cq8-m7mv,HIGH,3,,620,devalue,5.6.2,2026-01-15,2026-01-15,0,1,0,Same day,0 days
+546,GHSA-w27v-7q3p-w38r,HIGH,3,,1245,svgo,2.8.4,2026-09-08,2026-08-24,15,1,0,Fix before advisory,8-30 days
+546,GHSA-w27v-7q3p-w38r,HIGH,3,,1245,svgo,3.3.5,2026-09-08,2026-08-24,15,2,0,Fix before advisory,8-30 days
+546,GHSA-w27v-7q3p-w38r,HIGH,3,,1245,svgo,4.1.0,2026-09-08,2026-08-24,15,2,0,Fix before advisory,8-30 days
+547,GHSA-w2qp-rph6-63g4,MODERATE,2,,706,fastify,5.12.1,2026-09-02,2026-08-18,15,5,0,Fix before advisory,8-30 days
+548,GHSA-w37m-7fhw-fmv9,MODERATE,2,,980,next,15.2.7,2025-12-11,2025-12-11,0,1,0,Same day,0 days
+548,GHSA-w37m-7fhw-fmv9,MODERATE,2,,980,next,15.5.8,2025-12-11,2025-12-11,0,1,0,Same day,0 days
+549,GHSA-w4pp-8pjf-rmxw,HIGH,3,,1034,pacote,21.5.1,2026-05-26,2026-06-09,-14,5,0,Fix after advisory,Fix after advisory
+550,GHSA-w5hq-g745-h8pq,MODERATE,2,,1328,uuid,11.1.1,2026-04-22,2026-04-29,-7,4,0,Fix after advisory,Fix after advisory
+551,GHSA-w5vr-8v7q-w6rv,MODERATE,2,,488,baseline-browser-mapping,2.11.0,2026-08-13,2026-07-21,23,2,0,Fix before advisory,8-30 days
+552,GHSA-w74x-v6f9-j3xg,MODERATE,2,,704,fast-uri,2.4.8,2026-10-23,2026-10-19,4,2,0,Fix before advisory,1-7 days
+552,GHSA-w74x-v6f9-j3xg,MODERATE,2,,704,fast-uri,3.1.9,2026-10-23,2026-10-19,4,4,0,Fix before advisory,1-7 days
+552,GHSA-w74x-v6f9-j3xg,MODERATE,2,,704,fast-uri,4.2.3,2026-10-23,2026-10-19,4,1,0,Fix before advisory,1-7 days
+553,GHSA-w7fw-mjwx-w883,LOW,1,,1124,qs,6.14.2,2026-02-12,2026-02-11,1,5,0,Fix before advisory,1-7 days
+554,GHSA-w7jw-789q-3m8p,CRITICAL,4,,1189,shell-quote,1.8.4,2026-06-09,2026-05-22,18,3,0,Fix before advisory,8-30 days
+558,GHSA-w8wr-v893-vjvp,MODERATE,2,,1250,tar,7.5.18,2026-07-20,2026-06-27,23,6,1,Fix before advisory,8-30 days
+559,GHSA-w9m9-85wc-3x92,LOW,1,,1097,postcss-selector-parser,6.1.3,2026-05-26,2026-06-11,-16,1,0,Fix after advisory,Fix after advisory
+559,GHSA-w9m9-85wc-3x92,LOW,1,,1097,postcss-selector-parser,7.1.3,2026-05-26,2026-06-11,-16,2,0,Fix after advisory,Fix after advisory
+561,GHSA-wf3x-273g-mvxv,LOW,1,,620,devalue,5.9.3,2026-10-01,2026-09-18,13,5,0,Fix before advisory,8-30 days
+562,GHSA-wfc6-r584-vfw7,MODERATE,2,,980,next,15.5.16,2026-05-11,2026-05-06,5,4,0,Fix before advisory,1-7 days
+562,GHSA-wfc6-r584-vfw7,MODERATE,2,,980,next,16.2.5,2026-05-11,2026-05-06,5,1,0,Fix before advisory,1-7 days
+564,GHSA-wjr9-j795-jxcr,MODERATE,2,,704,fast-uri,3.1.9,2026-10-23,2026-10-19,4,1,0,Fix before advisory,1-7 days
+564,GHSA-wjr9-j795-jxcr,MODERATE,2,,704,fast-uri,4.2.3,2026-10-23,2026-10-19,4,1,0,Fix before advisory,1-7 days
+565,GHSA-wm8w-6qjm-cv43,HIGH,3,,1010,nuxt,4.5.1,2026-08-05,2026-07-27,9,1,0,Fix before advisory,8-30 days
+566,GHSA-wphj-fx3q-84ch,HIGH,3,,1247,systeminformation,5.27.14,2025-12-16,2025-12-16,0,5,0,Same day,0 days
+567,GHSA-wqch-xfxh-vrr4,MODERATE,2,,501,body-parser,2.2.1,2025-11-25,2025-11-24,1,1,0,Fix before advisory,1-7 days
+568,GHSA-wr4h-v87w-p3r7,MODERATE,2,,765,h3,1.15.6,2026-03-18,2026-03-08,10,4,0,Fix before advisory,8-30 days
+578,GHSA-x574-m823-4x7w,MODERATE,2,,1334,vite,4.5.10,2025-03-25,2025-03-24,1,1,0,Fix before advisory,1-7 days
+578,GHSA-x574-m823-4x7w,MODERATE,2,,1334,vite,5.4.15,2025-03-25,2025-03-24,1,2,0,Fix before advisory,1-7 days
+578,GHSA-x574-m823-4x7w,MODERATE,2,,1334,vite,6.2.3,2025-03-25,2025-03-24,1,1,0,Fix before advisory,1-7 days
+579,GHSA-x5fp-wj9c-mxmx,MODERATE,2,,1124,qs,6.16.0,2026-09-02,2026-08-29,4,3,0,Fix before advisory,1-7 days
+580,GHSA-x5gf-qvw8-r2rm,LOW,1,,1064,pm2,7.0.0,2025-06-09,2026-05-02,-327,5,0,Fix after advisory,Fix after advisory
+584,GHSA-x6jw-m9v5-85vh,CRITICAL,4,,1197,simple-git,4.0.1,2026-10-05,2026-09-25,10,4,0,Fix before advisory,8-30 days
+587,GHSA-xcj6-pq6g-qj4x,MODERATE,2,,1334,vite,4.5.12,2025-04-04,2025-04-03,1,1,0,Fix before advisory,1-7 days
+587,GHSA-xcj6-pq6g-qj4x,MODERATE,2,,1334,vite,5.4.17,2025-04-04,2025-04-03,1,2,0,Fix before advisory,1-7 days
+587,GHSA-xcj6-pq6g-qj4x,MODERATE,2,,1334,vite,6.2.5,2025-04-04,2025-04-03,1,1,0,Fix before advisory,1-7 days
+589,GHSA-xffm-g5w8-qvg7,LOW,1,,91,@eslint/plugin-kit,0.3.4,2025-07-18,2025-07-21,-3,3,0,Fix after advisory,Fix after advisory
+591,GHSA-xfq5-w38q-pc2x,MODERATE,2,,1010,nuxt,4.6.2,2026-10-22,2026-10-16,6,5,0,Fix before advisory,1-7 days
+592,GHSA-xgjw-pm74-86q4,MODERATE,2,,316,@sigstore/verify,3.1.1,2026-07-01,2026-05-22,40,1,0,Fix before advisory,31-180 days
+593,GHSA-xhq7-xmqj-769h,LOW,1,,704,fast-uri,2.4.8,2026-10-23,2026-10-19,4,2,0,Fix before advisory,1-7 days
+593,GHSA-xhq7-xmqj-769h,LOW,1,,704,fast-uri,3.1.9,2026-10-23,2026-10-19,4,4,0,Fix before advisory,1-7 days
+593,GHSA-xhq7-xmqj-769h,LOW,1,,704,fast-uri,4.2.3,2026-10-23,2026-10-19,4,1,0,Fix before advisory,1-7 days
+594,GHSA-xmq3-q5pm-rp26,MODERATE,2,,186,@nuxt/devtools,2.6.4,2025-11-07,2025-09-19,49,3,0,Fix before advisory,31-180 days
+596,GHSA-xpqw-6gx7-v673,HIGH,3,,1245,svgo,2.8.1,2026-03-04,2026-03-04,0,1,0,Same day,0 days
+596,GHSA-xpqw-6gx7-v673,HIGH,3,,1245,svgo,3.3.3,2026-03-04,2026-03-04,0,2,0,Same day,0 days
+596,GHSA-xpqw-6gx7-v673,HIGH,3,,1245,svgo,4.0.1,2026-03-04,2026-03-04,0,1,0,Same day,0 days
+597,GHSA-xq7p-g2vc-g82p,HIGH,3,,485,base-x,3.0.11,2025-04-30,2025-03-08,53,2,0,Fix before advisory,31-180 days
+598,GHSA-xv57-4mr9-wg8v,MODERATE,2,,980,next,14.2.31,2025-08-29,2025-07-30,30,3,0,Fix before advisory,8-30 days
+598,GHSA-xv57-4mr9-wg8v,MODERATE,2,,980,next,15.4.5,2025-08-29,2025-07-29,31,1,0,Fix before advisory,31-180 days
+601,GHSA-xwg4-73v4-xw9w,HIGH,3,,972,nanoid,3.3.12,2026-09-01,2026-04-30,124,3,0,Fix before advisory,31-180 days
+601,GHSA-xwg4-73v4-xw9w,HIGH,3,,972,nanoid,5.1.11,2026-09-01,2026-04-30,124,4,0,Fix before advisory,31-180 days
+603,GHSA-xxjr-mmjv-4gpg,MODERATE,2,,925,lodash,4.17.23,2026-01-21,2026-01-21,0,1,0,Same day,0 days
+621,GHSA-2vgq-wchc-25w7,LOW,1,,987,node-forge,1.4.1,2026-11-10,2026-10-27,14,3,0,Fix before advisory,8-30 days
+622,GHSA-5pm8-86m8-9m6r,MODERATE,2,,489,basic-ftp,6.2.4,2026-11-12,2026-10-30,13,4,0,Fix before advisory,8-30 days
+623,GHSA-6889-vf6x-f3g5,LOW,1,,987,node-forge,1.4.3,2026-11-10,2026-11-04,6,3,0,Fix before advisory,1-7 days
+624,GHSA-6cv4-p8m7-4r25,MODERATE,2,,987,node-forge,1.4.3,2026-11-10,2026-11-04,6,3,0,Fix before advisory,1-7 days
+625,GHSA-6qrw-m8cv-hcxf,HIGH,3,,987,node-forge,1.4.1,2026-11-10,2026-10-27,14,3,0,Fix before advisory,8-30 days
+626,GHSA-9wg5-mj3p-v49q,LOW,1,,987,node-forge,1.4.1,2026-11-10,2026-10-27,14,3,0,Fix before advisory,8-30 days
+627,GHSA-h46v-rmh6-fq4f,MODERATE,2,,987,node-forge,1.4.1,2026-11-10,2026-10-27,14,3,0,Fix before advisory,8-30 days
+628,GHSA-j8rw-jp99-435v,MODERATE,2,,987,node-forge,1.4.3,2026-11-10,2026-11-04,6,3,0,Fix before advisory,1-7 days
+629,GHSA-r4jh-29pc-gfqr,MODERATE,2,,489,basic-ftp,6.2.3,2026-11-12,2026-10-09,34,4,0,Fix before advisory,31-180 days
+630,GHSA-rhr8-3pm8-cq29,HIGH,3,,987,node-forge,1.4.1,2026-11-10,2026-10-27,14,3,0,Fix before advisory,8-30 days
+631,GHSA-w4xr-hqv8-ch44,MODERATE,2,,987,node-forge,1.4.3,2026-11-10,2026-11-04,6,3,0,Fix before advisory,1-7 days
+633,GHSA-22jm-h49p-29qw,HIGH,3,,1546,@modelcontextprotocol/sdk,1.32.0,2026-10-20,2026-10-02,18,2,0,Fix before advisory,8-30 days
+635,GHSA-26pp-8wgv-hjvm,MODERATE,2,,1927,hono,4.12.12,2026-04-08,2026-04-07,1,2,0,Fix before advisory,1-7 days
+638,GHSA-2gcr-mfcq-wcc3,MODERATE,2,,1927,hono,4.12.21,2026-06-04,2026-05-19,16,2,0,Fix before advisory,8-30 days
+641,GHSA-2m5v-pch6-74hx,HIGH,3,,2080,undici,6.29.1,2026-10-27,2026-10-15,12,2,0,Fix before advisory,8-30 days
+641,GHSA-2m5v-pch6-74hx,HIGH,3,,2080,undici,8.12.2,2026-10-27,2026-10-15,12,1,0,Fix before advisory,8-30 days
+642,GHSA-2mjp-6q6p-2qxm,MODERATE,2,,2080,undici,6.24.0,2026-03-13,2026-03-12,1,2,0,Fix before advisory,1-7 days
+643,GHSA-2p57-rm9w-gvfp,HIGH,3,,1934,ip,,2024-06-02,,,2,0,No fix released,No fix
+644,GHSA-2qvq-rjwj-gvw9,MODERATE,2,,1920,handlebars,4.7.9,2026-03-26,2026-03-26,0,1,0,Same day,0 days
+645,GHSA-2w6w-674q-4c4q,CRITICAL,4,,1920,handlebars,4.7.9,2026-03-27,2026-03-26,1,1,0,Fix before advisory,1-7 days
+646,GHSA-2wm5-q62r-hmrv,MODERATE,2,,1842,colord,2.9.4,2026-09-08,2026-08-19,20,1,0,Fix before advisory,8-30 days
+647,GHSA-345p-7cg4-v4c7,HIGH,3,,1546,@modelcontextprotocol/sdk,1.26.0,2026-02-04,2026-02-04,0,1,0,Same day,0 days
+650,GHSA-35p6-xmwp-9g52,LOW,1,,2080,undici,6.27.0,2026-06-19,2026-06-15,4,2,0,Fix before advisory,1-7 days
+652,GHSA-3787-6prv-h9w3,LOW,1,,2080,undici,5.28.3,2024-02-16,2024-02-05,11,1,0,Fix before advisory,8-30 days
+653,GHSA-38f7-945m-qr2g,HIGH,3,,1880,effect,3.20.0,2026-03-20,2026-03-16,4,2,0,Fix before advisory,1-7 days
+659,GHSA-3f6p-5ww8-9rcr,HIGH,3,,1975,mysql2,3.22.0,2026-09-01,2026-04-10,144,1,0,Fix before advisory,31-180 days
+660,GHSA-3g43-6gmg-66jw,HIGH,3,,1820,axios,0.31.1,2026-05-29,2026-04-19,40,1,0,Fix before advisory,31-180 days
+662,GHSA-3gg2-335m-rxc6,LOW,1,,1927,hono,4.13.16,2026-11-12,2026-11-01,11,3,0,Fix before advisory,8-30 days
+663,GHSA-3hrh-pfw6-9m5x,MODERATE,2,,1927,hono,4.12.21,2026-06-04,2026-05-19,16,2,0,Fix before advisory,8-30 days
+667,GHSA-3mfm-83xf-c92r,HIGH,3,,1920,handlebars,4.7.9,2026-03-27,2026-03-26,1,1,0,Fix before advisory,1-7 days
+669,GHSA-3p68-rc4w-qgx5,MODERATE,2,,1820,axios,0.31.0,2026-04-09,2026-04-12,-3,1,0,Fix after advisory,Fix after advisory
+681,GHSA-43fc-jf86-j433,HIGH,3,,1820,axios,0.30.3,2026-02-09,2026-02-18,-9,1,0,Fix after advisory,Fix after advisory
+682,GHSA-442j-39wm-28r2,LOW,1,,1920,handlebars,4.7.9,2026-03-29,2026-03-26,3,1,0,Fix before advisory,1-7 days
+685,GHSA-458j-xx4x-4375,MODERATE,2,,1927,hono,4.12.14,2026-04-16,2026-04-15,1,2,0,Fix before advisory,1-7 days
+687,GHSA-46jr-4wx8-v453,HIGH,3,,1546,@modelcontextprotocol/sdk,1.32.0,2026-10-20,2026-10-02,18,3,0,Fix before advisory,8-30 days
+689,GHSA-46wx-v44x-9hh2,MODERATE,2,,1927,hono,4.13.16,2026-11-12,2026-11-01,11,3,0,Fix before advisory,8-30 days
+690,GHSA-4992-7rv2-5pvq,MODERATE,2,,2080,undici,6.24.0,2026-03-13,2026-03-12,1,2,0,Fix before advisory,1-7 days
+693,GHSA-4h7h-rv7c-7m2v,MODERATE,2,,1927,hono,4.13.16,2026-11-12,2026-11-01,11,3,0,Fix before advisory,8-30 days
+696,GHSA-4m76-xfj5-7975,MODERATE,2,,1927,hono,4.13.16,2026-11-12,2026-11-01,11,3,0,Fix before advisory,8-30 days
+698,GHSA-4qv8-2p9j-2685,MODERATE,2,,2080,undici,8.12.2,2026-10-23,2026-10-15,8,1,0,Fix before advisory,8-30 days
+702,GHSA-4w7w-5xrc-9h26,HIGH,3,,2080,undici,8.12.2,2026-10-27,2026-10-15,12,1,0,Fix before advisory,8-30 days
+705,GHSA-54fx-42gc-7vw4,MODERATE,2,,1927,hono,4.12.34,2026-08-07,2026-08-03,4,1,0,Fix before advisory,1-7 days
+708,GHSA-55wc-3pg8-jfw6,MODERATE,2,,2080,undici,8.12.2,2026-10-27,2026-10-15,12,1,0,Fix before advisory,8-30 days
+710,GHSA-5c9x-8gcm-mpgx,MODERATE,2,,1820,axios,0.31.1,2026-05-05,2026-04-19,16,1,0,Fix before advisory,8-30 days
+711,GHSA-5pq2-9x2x-5p6w,MODERATE,2,,1927,hono,4.12.4,2026-03-04,2026-03-03,1,1,0,Fix before advisory,1-7 days
+712,GHSA-5qjj-4xww-7phc,MODERATE,2,,2093,valibot,1.4.2,2026-07-24,2026-06-28,26,1,0,Fix before advisory,8-30 days
+713,GHSA-5r4p-p66f-jhc7,MODERATE,2,,1927,hono,4.13.11,2026-10-20,2026-09-29,21,2,0,Fix before advisory,8-30 days
+717,GHSA-62hf-57xw-28j9,MODERATE,2,,1820,axios,0.31.1,2026-05-05,2026-04-19,16,1,0,Fix before advisory,8-30 days
+723,GHSA-69xw-7hcm-h432,MODERATE,2,,1927,hono,4.12.16,2026-05-06,2026-04-30,6,2,0,Fix before advisory,1-7 days
+724,GHSA-6chq-wfr3-2hj9,HIGH,3,,1820,axios,0.31.1,2026-05-05,2026-04-19,16,1,0,Fix before advisory,8-30 days
+728,GHSA-6prh-2h8m-c8cw,MODERATE,2,,1546,@modelcontextprotocol/sdk,1.32.0,2026-10-20,2026-10-02,18,3,0,Fix before advisory,8-30 days
+729,GHSA-6qxp-vccf-f47h,HIGH,3,,1546,@modelcontextprotocol/sdk,1.31.0,2026-10-06,2026-09-28,8,3,0,Fix before advisory,8-30 days
+731,GHSA-6wqw-2p9w-4vw4,MODERATE,2,,1927,hono,4.11.7,2026-01-27,2026-01-27,0,1,0,Same day,0 days
+734,GHSA-76c9-3jph-rj3q,LOW,1,,1989,on-headers,1.1.0,2025-07-17,2025-07-17,0,1,0,Same day,0 days
+737,GHSA-78xj-cgh5-2h22,LOW,1,,1934,ip,1.1.9,2024-02-08,2024-02-19,-11,1,0,Fix after advisory,Fix after advisory
+737,GHSA-78xj-cgh5-2h22,LOW,1,,1934,ip,2.0.1,2024-02-08,2024-02-19,-11,1,0,Fix after advisory,Fix after advisory
+738,GHSA-79qm-7rj5-m7r9,LOW,1,,1927,hono,4.12.34,2026-08-07,2026-08-03,4,2,0,Fix before advisory,1-7 days
+740,GHSA-7h2j-956f-4vf2,HIGH,3,,1538,@isaacs/brace-expansion,5.0.1,2026-02-03,2026-02-03,0,1,0,Same day,0 days
+741,GHSA-7q8q-rj6j-mhjq,MODERATE,2,,1820,axios,0.33.0,2026-07-20,2026-06-14,36,1,0,Fix before advisory,31-180 days
+742,GHSA-7rv5-mrxv-xcr9,HIGH,3,,2049,seroval,1.6.8,2026-10-28,2026-09-29,29,2,0,Fix before advisory,8-30 days
+743,GHSA-7rx3-28cr-v5wh,MODERATE,2,,1920,handlebars,4.7.9,2026-03-29,2026-03-26,3,1,0,Fix before advisory,1-7 days
+744,GHSA-82fw-gwwq-j7x9,MODERATE,2,,1788,@vitest/mocker,4.1.11,2026-09-08,2026-08-18,21,1,0,Fix before advisory,8-30 days
+746,GHSA-88fw-hqm2-52qc,HIGH,3,,1927,hono,4.12.25,2026-06-16,2026-06-09,7,2,0,Fix before advisory,1-7 days
+747,GHSA-898c-q2cr-xwhg,MODERATE,2,,1820,axios,0.32.0,2026-05-29,2026-05-04,25,1,0,Fix before advisory,8-30 days
+748,GHSA-8cj5-5rvv-wf4v,HIGH,3,,2067,tar-fs,2.1.3,2025-06-03,2025-05-22,12,1,0,Fix before advisory,8-30 days
+749,GHSA-8g77-54rh-46hx,HIGH,3,,1998,parse-git-config,,2025-03-12,,,1,0,No fix released,No fix
+751,GHSA-8j4g-w8fx-2239,MODERATE,2,,1927,hono,4.12.34,2026-08-03,2026-08-03,0,2,0,Same day,0 days
+753,GHSA-8r5x-fm3f-whwj,CRITICAL,4,,1920,handlebars,4.7.10,2026-10-08,2026-10-05,3,1,0,Fix before advisory,1-7 days
+754,GHSA-8r9q-7v3j-jr4g,HIGH,3,,1546,@modelcontextprotocol/sdk,1.25.2,2026-01-05,2026-01-07,-2,1,0,Fix after advisory,Fix after advisory
+756,GHSA-8xcm-r25x-g524,MODERATE,2,,2080,undici,6.28.0,2026-08-03,2026-07-24,10,2,0,Fix before advisory,8-30 days
+757,GHSA-92pp-h63x-v22m,MODERATE,2,,1505,@hono/node-server,1.19.13,2026-04-08,2026-04-07,1,2,0,Fix before advisory,1-7 days
+759,GHSA-97r2-qh9m-474h,HIGH,3,,2049,seroval,1.6.8,2026-10-28,2026-09-29,29,2,0,Fix before advisory,8-30 days
+760,GHSA-9cx6-37pm-9jff,HIGH,3,,1920,handlebars,4.7.9,2026-03-27,2026-03-26,1,1,0,Fix before advisory,1-7 days
+762,GHSA-9fm3-97px-rjf6,MODERATE,2,,2080,undici,6.29.1,2026-10-27,2026-10-15,12,2,0,Fix before advisory,8-30 days
+762,GHSA-9fm3-97px-rjf6,MODERATE,2,,2080,undici,8.12.2,2026-10-27,2026-10-15,12,1,0,Fix before advisory,8-30 days
+769,GHSA-9qxr-qj54-h672,LOW,1,,2080,undici,5.28.4,2024-04-04,2024-04-02,2,1,0,Fix before advisory,1-7 days
+770,GHSA-9r54-q6cx-xmh5,MODERATE,2,,1927,hono,4.11.7,2026-01-28,2026-01-27,1,1,0,Fix before advisory,1-7 days
+771,GHSA-9vqf-7f2p-gf9v,MODERATE,2,,1927,hono,4.12.16,2026-05-06,2026-04-30,6,2,0,Fix before advisory,1-7 days
+773,GHSA-9wx9-5pv9-3349,MODERATE,2,,2049,seroval,1.6.10,2026-10-28,2026-10-18,10,1,0,Fix before advisory,8-30 days
+775,GHSA-c76h-2ccp-4975,MODERATE,2,,2080,undici,5.28.5,2025-01-21,2025-01-16,5,2,0,Fix before advisory,1-7 days
+780,GHSA-crvj-82cr-hjcx,MODERATE,2,,1927,hono,4.13.5,2026-09-08,2026-08-26,13,2,0,Fix before advisory,8-30 days
+782,GHSA-cxrh-j4jr-qwg3,LOW,1,,2080,undici,5.29.0,2025-05-15,2025-03-19,57,2,0,Fix before advisory,31-180 days
+783,GHSA-f23p-vx2j-j53r,MODERATE,2,,1927,hono,4.12.34,2026-08-07,2026-08-03,4,2,0,Fix before advisory,1-7 days
+790,GHSA-f577-qrjj-4474,MODERATE,2,,1927,hono,4.12.21,2026-06-04,2026-05-19,16,2,0,Fix before advisory,8-30 days
+793,GHSA-f72v-6w45-q472,MODERATE,2,,2080,undici,8.12.2,2026-10-23,2026-10-15,8,1,0,Fix before advisory,8-30 days
+795,GHSA-f86p-h4j2-7qgj,MODERATE,2,,2049,seroval,1.6.11,2026-10-28,2026-10-18,10,1,0,Fix before advisory,8-30 days
+796,GHSA-f88m-g3jw-g9cj,HIGH,3,,2052,sharp,0.35.0,2026-07-21,2026-06-10,41,3,0,Fix before advisory,31-180 days
+797,GHSA-f897-62hf-6gxq,HIGH,3,,1546,@modelcontextprotocol/sdk,1.30.1,2026-10-27,2026-09-23,34,3,0,Fix before advisory,31-180 days
+803,GHSA-frvp-7c67-39w9,MODERATE,2,,1505,@hono/node-server,1.19.15,2026-07-21,2026-07-24,-3,2,0,Fix after advisory,Fix after advisory
+804,GHSA-fv7c-fp4j-7gwp,HIGH,3,,1450,@babel/plugin-transform-modules-systemjs,7.29.4,2026-05-08,2026-05-05,3,1,0,Fix before advisory,1-7 days
+805,GHSA-fvcv-3m26-pcqx,MODERATE,2,,1820,axios,0.31.0,2026-04-10,2026-04-12,-2,1,0,Fix after advisory,Fix after advisory
+808,GHSA-g6gw-c38x-mqfc,MODERATE,2,,1927,hono,4.13.5,2026-09-08,2026-08-26,13,2,0,Fix before advisory,8-30 days
+811,GHSA-g8m3-5g58-fq7m,LOW,1,,2080,undici,6.27.0,2026-06-19,2026-06-15,4,2,0,Fix before advisory,1-7 days
+812,GHSA-g9mf-h72j-4rw9,MODERATE,2,,2080,undici,6.23.0,2026-01-14,2026-01-05,9,2,0,Fix before advisory,8-30 days
+815,GHSA-ggr8-5vv4-36mx,HIGH,3,,1868,deepmerge-ts,8.0.0,2026-08-17,2026-08-16,1,1,0,Fix before advisory,1-7 days
+817,GHSA-ghr5-ch3p-vcr6,MODERATE,2,,1881,ejs,3.1.10,2024-04-28,2024-04-12,16,1,0,Fix before advisory,8-30 days
+819,GHSA-gq3j-xvxp-8hrf,LOW,1,,1927,hono,4.11.10,2026-02-19,2026-02-18,1,1,0,Fix before advisory,1-7 days
+820,GHSA-gqvv-2mrq-wpjv,MODERATE,2,,1927,hono,4.13.5,2026-09-08,2026-08-26,13,2,0,Fix before advisory,8-30 days
+821,GHSA-gxm5-99cw-xjw9,MODERATE,2,,1501,@fastify/busboy,3.2.2,2026-10-05,2026-08-21,45,1,0,Fix before advisory,31-180 days
+822,GHSA-h7mg-cq63-vhpq,MODERATE,2,,1927,hono,4.13.16,2026-11-12,2026-11-01,11,3,0,Fix before advisory,8-30 days
+824,GHSA-hfxv-24rg-xrqf,HIGH,3,,1820,axios,0.32.0,2026-06-04,2026-05-04,31,1,0,Fix before advisory,31-180 days
+832,GHSA-hm8q-7f3q-5f36,LOW,1,,1927,hono,4.12.18,2026-05-09,2026-05-06,3,2,0,Fix before advisory,1-7 days
+835,GHSA-hvrm-45r6-mjfj,MODERATE,2,,1927,hono,4.12.27,2026-07-21,2026-06-23,28,1,0,Fix before advisory,8-30 days
+839,GHSA-hxh3-vqpv-xpqv,MODERATE,2,,1927,hono,4.13.7,2026-09-30,2026-09-04,26,2,0,Fix before advisory,8-30 days
+840,GHSA-j5f8-grm9-p9fc,HIGH,3,,1820,axios,0.32.0,2026-06-04,2026-05-04,31,1,0,Fix before advisory,31-180 days
+841,GHSA-j6c9-x7qj-28xf,MODERATE,2,,1927,hono,4.12.25,2026-06-16,2026-06-09,7,2,0,Fix before advisory,1-7 days
+845,GHSA-jp82-f5mq-hwhp,HIGH,3,,2049,seroval,1.6.3,2026-10-05,2026-08-22,44,1,0,Fix before advisory,31-180 days
+847,GHSA-jpvv-r467-5p4w,MODERATE,2,,1505,@hono/node-server,1.19.18,2026-11-12,2026-11-02,10,2,0,Fix before advisory,8-30 days
+847,GHSA-jpvv-r467-5p4w,MODERATE,2,,1505,@hono/node-server,2.1.6,2026-11-12,2026-11-02,10,1,0,Fix before advisory,8-30 days
+850,GHSA-jr5f-v2jv-69x6,HIGH,3,,1820,axios,0.30.0,2025-03-07,2025-03-26,-19,1,0,Fix after advisory,Fix after advisory
+852,GHSA-m4v8-wqvr-p9f7,LOW,1,,2080,undici,5.28.4,2024-04-04,2024-04-02,2,1,0,Fix before advisory,1-7 days
+854,GHSA-m7pr-hjqh-92cm,MODERATE,2,,1820,axios,0.31.1,2026-05-05,2026-04-19,16,1,0,Fix before advisory,8-30 days
+856,GHSA-m8rv-5g2x-5cg5,MODERATE,2,,2080,undici,6.28.0,2026-08-03,2026-07-24,10,2,0,Fix before advisory,8-30 days
+857,GHSA-m95q-7qp3-xv42,MODERATE,2,,2108,zod,3.22.3,2023-09-28,2023-10-03,-5,1,0,Fix after advisory,Fix after advisory
+859,GHSA-mmx7-hfxf-jppx,MODERATE,2,,1820,axios,0.33.0,2026-07-20,2026-06-14,36,1,0,Fix before advisory,31-180 days
+861,GHSA-mrhx-c7xc-m3w5,HIGH,3,,2108,zod,4.6.6,2026-10-01,2026-10-11,-10,4,0,Fix after advisory,Fix after advisory
+862,GHSA-mv8w-475r-vwqw,CRITICAL,4,,2049,seroval,1.5.3,2026-07-24,2026-05-04,81,1,0,Fix before advisory,31-180 days
+865,GHSA-p36q-q72m-gchr,MODERATE,2,,2058,srvx,0.11.13,2026-03-26,2026-03-23,3,1,0,Fix before advisory,1-7 days
+866,GHSA-p6vx-979v-rg4c,CRITICAL,4,,2049,seroval,1.6.2,2026-10-05,2026-08-04,62,1,0,Fix before advisory,31-180 days
+867,GHSA-p6xx-57qc-3wxr,MODERATE,2,,1927,hono,4.12.4,2026-03-04,2026-03-03,1,1,0,Fix before advisory,1-7 days
+868,GHSA-p77w-8qqv-26rm,MODERATE,2,,1927,hono,4.12.18,2026-05-09,2026-05-06,3,2,0,Fix before advisory,1-7 days
+869,GHSA-p88m-4jfj-68fv,MODERATE,2,,2080,undici,6.27.0,2026-06-19,2026-06-15,4,2,0,Fix before advisory,1-7 days
+870,GHSA-p8wg-vrv2-v86f,CRITICAL,4,,1920,handlebars,4.7.10,2026-10-08,2026-10-05,3,1,0,Fix before advisory,1-7 days
+871,GHSA-p92q-9vqr-4j8v,HIGH,3,,1820,axios,0.32.0,2026-06-04,2026-05-04,31,1,0,Fix before advisory,31-180 days
+872,GHSA-pf86-5x62-jrwf,HIGH,3,,1820,axios,0.31.1,2026-05-05,2026-04-19,16,1,0,Fix before advisory,8-30 days
+876,GHSA-pjwm-pj3p-43mv,HIGH,3,,1820,axios,0.32.0,2026-05-29,2026-05-04,25,1,0,Fix before advisory,8-30 days
+880,GHSA-pmwg-cvhr-8vh7,HIGH,3,,1820,axios,0.31.1,2026-05-05,2026-04-19,16,1,0,Fix before advisory,8-30 days
+881,GHSA-pq67-2wwv-3xjx,HIGH,3,,2067,tar-fs,2.1.2,2025-03-27,2025-01-12,74,1,0,Fix before advisory,31-180 days
+888,GHSA-q5qw-h33p-qvwr,HIGH,3,,1927,hono,4.12.4,2026-03-04,2026-03-03,1,1,0,Fix before advisory,1-7 days
+894,GHSA-qp7p-654g-cw7p,MODERATE,2,,1927,hono,4.12.18,2026-05-09,2026-05-06,3,2,0,Fix before advisory,1-7 days
+895,GHSA-qq8j-7v2v-3rwp,HIGH,3,,2080,undici,8.11.2,2026-10-27,2026-09-24,33,1,0,Fix before advisory,31-180 days
+897,GHSA-qrxm-fqhp-jwvm,HIGH,3,,2080,undici,6.29.1,2026-10-27,2026-10-15,12,2,0,Fix before advisory,8-30 days
+897,GHSA-qrxm-fqhp-jwvm,HIGH,3,,2080,undici,8.12.2,2026-10-27,2026-10-15,12,1,0,Fix before advisory,8-30 days
+898,GHSA-qv5m-9pm6-hqp3,MODERATE,2,,1505,@hono/node-server,2.1.6,2026-11-12,2026-11-02,10,1,0,Fix before advisory,8-30 days
+899,GHSA-qxg6-89mg-rqv8,MODERATE,2,,1788,@vitest/mocker,4.1.12,2026-10-21,2026-10-15,6,1,0,Fix before advisory,1-7 days
+900,GHSA-r354-f388-2fhh,MODERATE,2,,1927,hono,4.11.7,2026-01-27,2026-01-27,0,1,0,Same day,0 days
+902,GHSA-r53p-7pc4-xj5r,LOW,1,,2080,undici,6.28.1,2026-09-29,2026-09-04,25,2,0,Fix before advisory,8-30 days
+903,GHSA-r5rp-j6wh-rvv4,MODERATE,2,,1927,hono,4.12.12,2026-04-08,2026-04-07,1,2,0,Fix before advisory,1-7 days
+907,GHSA-rgj7-g3m4-5g8c,HIGH,3,,2052,sharp,0.35.4,2026-09-08,2026-08-26,13,3,0,Fix before advisory,8-30 days
+908,GHSA-rgwj-5xj2-c3m3,MODERATE,2,,1975,mysql2,3.23.1,2026-08-31,2026-07-19,43,1,0,Fix before advisory,31-180 days
+911,GHSA-rmxm-3fg6-px4f,MODERATE,2,,1505,@hono/node-server,2.1.3,2026-10-28,2026-09-29,29,2,0,Fix before advisory,8-30 days
+914,GHSA-rv63-4mwf-qqc2,MODERATE,2,,1927,hono,4.12.25,2026-06-16,2026-06-09,7,2,0,Fix before advisory,1-7 days
+915,GHSA-rvq5-wwqv-78pq,MODERATE,2,,1546,@modelcontextprotocol/sdk,1.32.0,2026-10-20,2026-10-02,18,3,0,Fix before advisory,8-30 days
+917,GHSA-v3r7-h72x-cjcm,MODERATE,2,,2080,undici,6.28.0,2026-08-03,2026-07-24,10,2,0,Fix before advisory,8-30 days
+918,GHSA-v8w9-8mx6-g223,MODERATE,2,,1927,hono,4.12.7,2026-03-11,2026-03-10,1,1,0,Fix before advisory,1-7 days
+919,GHSA-v9p9-hfj2-hcw8,HIGH,3,,2080,undici,6.24.0,2026-03-13,2026-03-12,1,2,0,Fix before advisory,1-7 days
+920,GHSA-vc2v-76pw-4v95,HIGH,3,,1845,compression,1.8.2,2026-10-05,2026-09-11,24,1,0,Fix before advisory,8-30 days
+921,GHSA-vf2m-468p-8v99,MODERATE,2,,1820,axios,0.31.1,2026-05-05,2026-04-19,16,1,0,Fix before advisory,8-30 days
+923,GHSA-vj76-c3g6-qr5v,HIGH,3,,2067,tar-fs,2.1.4,2025-09-24,2025-09-16,8,1,0,Fix before advisory,8-30 days
+926,GHSA-vpq2-c234-7xj6,LOW,1,,1716,@tootallnate/once,2.0.1,2026-03-03,2026-05-03,-61,1,0,Fix after advisory,Fix after advisory
+928,GHSA-vrm6-8vpv-qv8q,HIGH,3,,2080,undici,6.24.0,2026-03-13,2026-03-12,1,2,0,Fix before advisory,1-7 days
+929,GHSA-vxpw-j846-p89q,HIGH,3,,2080,undici,6.27.0,2026-06-19,2026-06-15,4,2,0,Fix before advisory,1-7 days
+931,GHSA-w332-q679-j88p,MODERATE,2,,1927,hono,4.11.7,2026-01-27,2026-01-27,0,1,0,Same day,0 days
+933,GHSA-w48q-cv73-mx4w,HIGH,3,,1546,@modelcontextprotocol/sdk,1.24.0,2025-12-02,2025-12-02,0,1,0,Same day,0 days
+934,GHSA-w62v-xxxg-mg59,MODERATE,2,,1927,hono,4.12.27,2026-07-21,2026-06-23,28,2,0,Fix before advisory,8-30 days
+935,GHSA-w9j2-pvgh-6h63,MODERATE,2,,1820,axios,0.31.1,2026-05-05,2026-04-19,16,1,0,Fix before advisory,8-30 days
+936,GHSA-wc8c-qw6v-h7f6,HIGH,3,,1505,@hono/node-server,1.19.10,2026-03-04,2026-03-03,1,1,0,Fix before advisory,1-7 days
+937,GHSA-wf5p-g6vw-rhxx,MODERATE,2,,1820,axios,0.28.0,2023-11-08,2024-02-12,-96,1,0,Fix after advisory,Fix after advisory
+938,GHSA-wgpf-jwqj-8h8p,MODERATE,2,,1927,hono,4.12.25,2026-06-16,2026-06-09,7,2,0,Fix before advisory,1-7 days
+939,GHSA-wmmm-f939-6g9c,MODERATE,2,,1927,hono,4.12.12,2026-04-08,2026-04-07,1,2,0,Fix before advisory,1-7 days
+940,GHSA-wp97-x4hv-qvhp,HIGH,3,,2049,seroval,1.6.8,2026-10-28,2026-09-29,29,2,0,Fix before advisory,8-30 days
+941,GHSA-wq5f-xc86-pv6w,HIGH,3,,2052,sharp,0.35.5,2026-10-06,2026-09-27,9,4,0,Fix before advisory,8-30 days
+942,GHSA-wqq4-5wpv-mx2g,LOW,1,,2080,undici,5.26.2,2023-10-16,2023-10-11,5,1,0,Fix before advisory,1-7 days
+943,GHSA-wwfh-h76j-fc44,MODERATE,2,,1927,hono,4.12.25,2026-06-16,2026-06-09,7,2,0,Fix before advisory,1-7 days
+945,GHSA-x8mw-p69m-v3mx,HIGH,3,,1501,@fastify/busboy,3.2.1,2026-10-02,2026-08-12,51,1,0,Fix before advisory,31-180 days
+947,GHSA-xf4j-xp2r-rqqx,MODERATE,2,,1927,hono,4.12.12,2026-04-08,2026-04-07,1,2,0,Fix before advisory,1-7 days
+948,GHSA-xgm2-5f3f-mvvc,MODERATE,2,,1927,hono,4.12.27,2026-07-21,2026-06-23,28,2,0,Fix before advisory,8-30 days
+950,GHSA-xhjh-pmcv-23jw,LOW,1,,1820,axios,0.31.1,2026-05-05,2026-04-19,16,1,0,Fix before advisory,8-30 days
+951,GHSA-xhpv-hc6g-r9c6,HIGH,3,,1920,handlebars,4.7.9,2026-03-27,2026-03-26,1,1,0,Fix before advisory,1-7 days
+954,GHSA-xjj6-f33q-929c,HIGH,3,,2080,undici,8.12.2,2026-10-23,2026-10-15,8,1,0,Fix before advisory,8-30 days
+955,GHSA-xjpj-3mr7-gcpf,HIGH,3,,1920,handlebars,4.7.9,2026-03-27,2026-03-26,1,1,0,Fix before advisory,1-7 days
+957,GHSA-xpcf-pg52-r92g,MODERATE,2,,1927,hono,4.12.12,2026-04-08,2026-04-07,1,2,0,Fix before advisory,1-7 days
+958,GHSA-xrhx-7g5j-rcj5,MODERATE,2,,1927,hono,4.12.21,2026-06-04,2026-05-19,16,2,0,Fix before advisory,8-30 days
+959,GHSA-xw65-4hp5-5hc7,MODERATE,2,,1920,handlebars,4.7.10,2026-10-08,2026-10-05,3,1,0,Fix before advisory,1-7 days
+960,GHSA-xx6v-rp6x-q39c,MODERATE,2,,1820,axios,0.31.1,2026-05-05,2026-04-19,16,1,0,Fix before advisory,8-30 days
+974,GHSA-mjrq-cffv-q4qc,MODERATE,2,,190,@nuxt/schema,4.6.4,2026-11-13,2026-11-02,11,7,0,Fix before advisory,8-30 days
+976,GHSA-7589-6fvf-x4pw,HIGH,3,,1880,effect,3.22.1,2026-11-19,2026-07-30,112,3,1,Fix before advisory,31-180 days
+977,GHSA-7qx7-33qx-rqx2,MODERATE,2,,980,next,15.5.29,2026-11-19,2026-11-03,16,2,0,Fix before advisory,8-30 days
+977,GHSA-7qx7-33qx-rqx2,MODERATE,2,,980,next,16.4.5,2026-11-19,2026-11-03,16,2,0,Fix before advisory,8-30 days
+978,GHSA-96x6-fvhx-49hg,MODERATE,2,,1010,nuxt,,2026-11-16,,,4,1,No fix released,No fix
+978,GHSA-96x6-fvhx-49hg,MODERATE,2,,1010,nuxt,4.6.4,2026-11-16,2026-11-02,14,3,0,Fix before advisory,8-30 days
+979,GHSA-f3mh-rxg3-f5g2,MODERATE,2,,980,next,15.5.29,2026-11-19,2026-11-03,16,2,0,Fix before advisory,8-30 days
+979,GHSA-f3mh-rxg3-f5g2,MODERATE,2,,980,next,16.4.5,2026-11-19,2026-11-03,16,2,0,Fix before advisory,8-30 days
+980,GHSA-f3x9-2chm-73c8,MODERATE,2,,1010,nuxt,,2026-11-16,,,4,1,No fix released,No fix
+980,GHSA-f3x9-2chm-73c8,MODERATE,2,,1010,nuxt,4.6.4,2026-11-16,2026-11-02,14,3,0,Fix before advisory,8-30 days
+980,GHSA-f3x9-2chm-73c8,MODERATE,2,,1555,@nuxt/nitro-server,,2026-11-16,,,1,1,No fix released,No fix
+980,GHSA-f3x9-2chm-73c8,MODERATE,2,,1555,@nuxt/nitro-server,4.6.4,2026-11-16,2026-11-02,14,2,0,Fix before advisory,8-30 days
+982,GHSA-hf59-9xwc-2g4p,LOW,1,,1010,nuxt,,2026-11-16,,,3,1,No fix released,No fix
+982,GHSA-hf59-9xwc-2g4p,LOW,1,,1010,nuxt,4.6.4,2026-11-16,2026-11-02,14,1,0,Fix before advisory,8-30 days
+982,GHSA-hf59-9xwc-2g4p,LOW,1,,1555,@nuxt/nitro-server,,2026-11-16,,,2,1,No fix released,No fix
+982,GHSA-hf59-9xwc-2g4p,LOW,1,,1555,@nuxt/nitro-server,4.6.4,2026-11-16,2026-11-02,14,1,0,Fix before advisory,8-30 days
+983,GHSA-mfr8-8qww-v76h,MODERATE,2,,980,next,16.4.5,2026-11-16,2026-11-03,13,1,0,Fix before advisory,8-30 days
+984,GHSA-pc58-hwjq-p385,MODERATE,2,,980,next,15.5.29,2026-11-19,2026-11-03,16,5,0,Fix before advisory,8-30 days
+984,GHSA-pc58-hwjq-p385,MODERATE,2,,980,next,16.4.5,2026-11-19,2026-11-03,16,2,0,Fix before advisory,8-30 days
+986,GHSA-rhh4-g77r-r9qj,MODERATE,2,,980,next,16.4.5,2026-11-19,2026-11-03,16,2,0,Fix before advisory,8-30 days
+987,GHSA-vc7v-qv4w-wrv8,MODERATE,2,,980,next,16.4.5,2026-11-17,2026-11-03,14,2,0,Fix before advisory,8-30 days
+989,GHSA-25mm-r35j-6hgm,HIGH,3,,1250,tar,8.0.0,2026-12-01,2026-11-28,3,1,1,Fix before advisory,1-7 days
+990,GHSA-2g46-22mc-6gwp,HIGH,3,,987,node-forge,1.4.1,2026-12-01,2026-10-27,35,3,0,Fix before advisory,31-180 days
+991,GHSA-37g9-w4hg-h9qr,HIGH,3,,1371,ws,6.2.7,2026-12-01,2026-11-12,19,1,0,Fix before advisory,8-30 days
+991,GHSA-37g9-w4hg-h9qr,HIGH,3,,1371,ws,7.5.14,2026-12-01,2026-11-12,19,3,1,Fix before advisory,8-30 days
+991,GHSA-37g9-w4hg-h9qr,HIGH,3,,1371,ws,8.23.0,2026-12-01,2026-11-12,19,11,1,Fix before advisory,8-30 days
+992,GHSA-3wwj-8j6r-q339,HIGH,3,,1250,tar,8.0.0,2026-12-02,2026-11-28,4,2,1,Fix before advisory,1-7 days
+993,GHSA-4pf9-5fpx-xmr6,HIGH,3,,1250,tar,8.0.0,2026-12-02,2026-11-28,4,2,1,Fix before advisory,1-7 days
+994,GHSA-6jpm-p5cq-9q44,MODERATE,2,,1255,terser,5.51.3,2026-12-01,2026-11-20,11,6,1,Fix before advisory,8-30 days
+995,GHSA-6wwr-g865-f46r,HIGH,3,,1250,tar,8.0.0,2026-12-02,2026-11-28,4,1,1,Fix before advisory,1-7 days
+996,GHSA-72fp-85cc-g945,HIGH,3,,1250,tar,8.0.0,2026-12-02,2026-11-28,4,1,1,Fix before advisory,1-7 days
+997,GHSA-7c32-79xj-j3jp,HIGH,3,,1250,tar,8.0.2,2026-12-02,2026-11-28,4,7,1,Fix before advisory,1-7 days
+998,GHSA-98v3-7xjr-fg83,HIGH,3,,1250,tar,8.0.0,2026-12-02,2026-11-28,4,1,1,Fix before advisory,1-7 days
+999,GHSA-c859-jr93-m5j4,MODERATE,2,,953,minimatch,11.0.8,2026-12-01,2026-11-11,20,9,1,Fix before advisory,8-30 days
+1000,GHSA-cf2h-pxjq-68xw,HIGH,3,,953,minimatch,11.0.7,2026-12-01,2026-11-10,21,1,1,Fix before advisory,8-30 days
+1001,GHSA-ffhw-4r4q-5cwv,HIGH,3,,1250,tar,8.0.0,2026-12-02,2026-11-28,4,7,1,Fix before advisory,1-7 days
+1002,GHSA-ghv9-86vm-4v8m,CRITICAL,4,,583,cross-spawn,7.1.0,2026-12-01,2026-11-28,3,2,1,Fix before advisory,1-7 days
+1003,GHSA-gvrf-jx37-rjv5,HIGH,3,,1250,tar,8.0.0,2026-12-02,2026-11-28,4,7,1,Fix before advisory,1-7 days
+1004,GHSA-hqgx-p3r3-2cfg,HIGH,3,,1250,tar,8.0.0,2026-12-02,2026-11-28,4,7,1,Fix before advisory,1-7 days
+1005,GHSA-hqmv-qgp3-jx75,MODERATE,2,,953,minimatch,11.0.8,2026-12-01,2026-11-11,20,1,1,Fix before advisory,8-30 days
+1006,GHSA-jmj2-9c5q-vw73,HIGH,3,,1250,tar,8.0.0,2026-12-02,2026-11-28,4,2,1,Fix before advisory,1-7 days
+1007,GHSA-mhqm-9wj8-w7r4,HIGH,3,,1250,tar,8.0.0,2026-12-02,2026-11-28,4,7,1,Fix before advisory,1-7 days
+1008,GHSA-mpg7-vg3p-wc3m,HIGH,3,,1250,tar,8.0.0,2026-12-02,2026-11-28,4,7,1,Fix before advisory,1-7 days
+1009,GHSA-p96f-8xj2-g85p,MODERATE,2,,1250,tar,8.0.0,2026-12-02,2026-11-28,4,4,1,Fix before advisory,1-7 days
+1010,GHSA-ph3c-p786-j4rp,HIGH,3,,1250,tar,7.5.24,2026-12-02,2026-11-26,6,4,1,Fix before advisory,1-7 days
+1012,GHSA-qv2w-fc3h-pm27,HIGH,3,,1250,tar,8.0.0,2026-12-02,2026-11-28,4,7,1,Fix before advisory,1-7 days
+1013,GHSA-qxr8-q827-836c,MODERATE,2,,755,glob,14.0.6,2026-12-01,2026-11-12,19,2,1,Fix before advisory,8-30 days
+1014,GHSA-rgjp-p5j7-w36x,HIGH,3,,1250,tar,8.0.0,2026-12-02,2026-11-28,4,2,1,Fix before advisory,1-7 days
+1015,GHSA-v775-f652-7rv6,HIGH,3,,642,engine.io,6.6.12,2026-12-01,2026-11-19,12,6,1,Fix before advisory,8-30 days
+1016,GHSA-w73w-hhm4-q25p,LOW,1,,987,node-forge,1.4.4,2026-12-01,2026-11-23,8,4,1,Fix before advisory,8-30 days
+1017,GHSA-wpwg-r92p-fjjh,HIGH,3,,1250,tar,8.0.0,2026-12-02,2026-11-28,4,7,1,Fix before advisory,1-7 days
+1018,GHSA-9hmx-4f52-v64x,HIGH,3,,1250,tar,8.0.0,2026-12-02,2026-11-28,4,7,1,Fix before advisory,1-7 days
+1019,GHSA-xm6h-2993-3ch9,HIGH,3,,1250,tar,8.0.0,2026-12-02,2026-11-28,4,7,1,Fix before advisory,1-7 days
+1020,GHSA-m6qr-m48x-3xhh,HIGH,3,,583,cross-spawn,7.1.0,2026-12-04,2026-11-28,6,1,1,Fix before advisory,1-7 days
+1022,GHSA-9239-v992-p74f,HIGH,3,,1250,tar,8.0.0,2026-12-05,2026-11-28,7,7,1,Fix before advisory,1-7 days
+1023,GHSA-c6wh-w8c3-cv3g,MODERATE,2,,755,glob,14.0.6,2026-12-04,2026-11-12,22,12,1,Fix before advisory,8-30 days
+1024,GHSA-c8pq-854x-25q2,HIGH,3,,642,engine.io,6.6.13,2026-12-04,2026-11-23,11,6,1,Fix before advisory,8-30 days
+1025,GHSA-w3gc-668g-rf8f,HIGH,3,,583,cross-spawn,7.1.1,2026-12-04,2026-11-28,6,2,1,Fix before advisory,1-7 days
+1026,GHSA-343g-5v7x-x325,HIGH,3,,1250,tar,8.0.0,2026-12-07,2026-11-28,9,7,1,Fix before advisory,8-30 days
+1027,GHSA-5qxq-cgm8-6j7r,HIGH,3,,1250,tar,8.0.0,2026-12-07,2026-11-28,9,7,1,Fix before advisory,8-30 days
+1028,GHSA-2xp8-p559-r942,MODERATE,2,,588,css-what,8.1.0,2026-12-10,,,3,0,No fix released,No fix
+1029,GHSA-4x64-245j-54h4,MODERATE,2,,588,css-what,8.1.0,2026-12-10,,,3,0,No fix released,No fix
+1030,GHSA-9j36-46c5-8qff,MODERATE,2,,588,css-what,8.1.0,2026-12-10,,,3,0,No fix released,No fix
