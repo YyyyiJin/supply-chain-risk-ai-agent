@@ -7,7 +7,7 @@ which dependency path, whether a fix can be reached, and what to do next, with a
 > **Team course project.** This was built as a group project (Group 4, *Software Supply-Chain Risk
 > Intelligence*) for the NEU MSIS program.
 >
-> **My role (Jiang, [@YyyyiJin](https://github.com/YyyyiJin)):** I was responsible for the
+> **My role ([@YyyyiJin](https://github.com/YyyyiJin)):** I was responsible for the
 > **AI agent / chatbot** ([`chatbot/`](chatbot/)) and the **Tableau dashboard** ([`tableau/`](tableau/)).
 > The rest of the team project (architecture design, the Azure data platform and ingestion pipelines,
 > and the written reports) was done together with my teammates; that code lives in the team's
